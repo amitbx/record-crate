@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amit's Record Crate</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<header class="top band">
+  <div class="brand">
+    <h1>Amit's record crate</h1>
+    <p class="stats" id="stats">Loading the crate…</p>
+  </div>
+  <div class="controls">
+    <label class="search">
+      <span class="sr">Search records</span>
+      <input id="q" type="search" placeholder="Search artist, album, label" autocomplete="off">
+    </label>
+    <select id="sort" aria-label="Sort records">
+      <option value="added">Recently added</option>
+      <option value="artist">Artist A–Z</option>
+      <option value="new">Newest release</option>
+      <option value="old">Oldest release</option>
+    </select>
+    <div class="seg" role="group" aria-label="View">
+      <button id="v-crate" class="on" type="button">Crate</button>
+      <button id="v-grid" type="button">Wall</button>
+    </div>
+    <button id="shuffle" class="pill accent" type="button" title="Pull a random record (R)">Random pull</button>
+  </div>
+  <div class="chips scroll" id="chips" role="group" aria-label="Filters"></div>
+</header>
+
+<main>
+  <section id="crate-view" class="view">
+    <div class="crate-wrap">
+      <button class="nav prev" id="prev" type="button" aria-label="Previous record">‹</button>
+      <div class="crate" id="crate" tabindex="0" aria-label="Record crate. Use arrow keys to flip, Enter to open."></div>
+      <button class="nav next" id="next" type="button" aria-label="Next record">›</button>
+    </div>
+    <div class="now" id="now" aria-live="polite"></div>
+    <input type="range" id="scrub" min="0" max="0" value="0" aria-label="Scrub through the crate">
+  </section>
+
+  <section id="grid-view" class="view band" hidden>
+    <div class="wall" id="wall"></div>
+  </section>
+
+  <p class="empty" id="empty" hidden>No records match that. Try clearing the search or filters.</p>
+  <p class="note" id="note"></p>
+</main>
+
+<div class="sheet" id="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="d-title">
+  <div class="sheet-bg" data-close></div>
+  <article class="sheet-card" id="card">
+    <button class="x" type="button" data-close aria-label="Close">×</button>
+    <div class="deck">
+      <div class="turntable" id="tt">
+        <div class="platter"><div class="disc big" id="d-disc"></div></div>
+        <div class="arm" id="arm"><span class="arm-head"></span></div>
+      </div>
+      <div class="sleeve big" id="d-sleeve"></div>
+    </div>
+    <div class="info">
+      <p class="artist" id="d-artist"></p>
+      <h2 id="d-title"></h2>
+      <div class="badges" id="d-badges"></div>
+      <div class="actions">
+        <button class="pill accent" id="needle" type="button">Drop the needle</button>
+        <button class="pill" id="d-prev" type="button" aria-label="Previous record">‹ Prev</button>
+        <button class="pill" id="d-next" type="button" aria-label="Next record">Next ›</button>
+      </div>
+      <dl class="facts" id="d-facts"></dl>
+      <div id="d-notes"></div>
+      <div class="tracks" id="d-tracks"></div>
+      <a class="discogs" id="d-link" target="_blank" rel="noopener">View on Discogs ↗</a>
+    </div>
+  </article>
+</div>
+
+<script src="assets/demo-data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

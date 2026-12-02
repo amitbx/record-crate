@@ -1,0 +1,4 @@
+{
+  "_help": "Keys are Discogs release IDs (the number in the release URL). Any field here wins over Discogs. Examples: signed, notes, color (hex), colorName.",
+  "_example_123456": { "signed": true, "notes": "Signed at the Vancouver show", "color": "#f28bb3", "colorName": "Baby pink" }
+}
