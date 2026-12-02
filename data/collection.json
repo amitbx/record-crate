@@ -1,0 +1,5271 @@
+{
+ "username": "amitbx",
+ "updated": "2026-12-02T22:14:30.057Z",
+ "records": [
+  {
+   "id": 4883505,
+   "artist": "Arctic Monkeys",
+   "title": "AM",
+   "year": 2013,
+   "label": "Domino",
+   "catno": "WIGLP317",
+   "formatText": "Gatefold, 180 Gram",
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "genres": [
+    "Rock"
+   ],
+   "styles": [
+    "Alternative Rock",
+    "Indie Rock"
+   ],
+   "cover": "covers/4883505.jpg",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-12-01T18:04:07-08:00",
+   "tracklist": [
+    {
+     "position": "A1",
+     "title": "Do I Wanna Know?",
+     "duration": "4:32"
+    },
+    {
+     "position": "A2",
+     "title": "R U Mine?",
+     "duration": "3:21"
+    },
+    {
+     "position": "A3",
+     "title": "One For The Road",
+     "duration": "3:26"
+    },
+    {
+     "position": "A4",
+     "title": "Arabella",
+     "duration": "3:27"
+    },
+    {
+     "position": "A5",
+     "title": "I Want It All",
+     "duration": "3:05"
+    },
+    {
+     "position": "A6",
+     "title": "No.1 Party Anthem",
+     "duration": "4:03"
+    },
+    {
+     "position": "B1",
+     "title": "Mad Sounds",
+     "duration": "3:25"
+    },
+    {
+     "position": "B2",
+     "title": "Fireside",
+     "duration": "3:01"
+    },
+    {
+     "position": "B3",
+     "title": "Why'd You Only Call Me When You're High?",
+     "duration": "2:41"
+    },
+    {
+     "position": "B4",
+     "title": "Snap Out Of It ",
+     "duration": "3:13"
+    },
+    {
+     "position": "B5",
+     "title": "Knee Socks",
+     "duration": "4:17"
+    },
+    {
+     "position": "B6",
+     "title": "I Wanna Be Yours",
+     "duration": "3:04"
+    }
+   ],
+   "country": "Europe",
+   "released": "09 Sep 2013",
+   "uri": "https://www.discogs.com/release/4883505-Arctic-Monkeys-AM"
+  },
+  {
+   "id": 31786514,
+   "artist": "Glass Animals",
+   "title": "I Love You So F***ing Much",
+   "year": 2024,
+   "label": "Polydor",
+   "catno": "none",
+   "formatText": "",
+   "descriptions": [
+    "LP",
+    "Limited Edition"
+   ],
+   "genres": [
+    "Electronic",
+    "Rock",
+    "Pop"
+   ],
+   "styles": [
+    "Indie Rock",
+    "Indie Pop",
+    "Alt-Pop"
+   ],
+   "cover": "covers/31786514.jpg",
+   "signed": false,
+   "notes": "",
+   "rating": 5,
+   "added": "2026-12-01T17:16:59-08:00",
+   "tracklist": [
+    {
+     "position": "1",
+     "title": "Show Pony",
+     "duration": "4:16"
+    },
+    {
+     "position": "2",
+     "title": "Whatthehellishappening?",
+     "duration": "3:45"
+    },
+    {
+     "position": "3",
+     "title": "Creatures In Heaven",
+     "duration": "3:42"
+    },
+    {
+     "position": "4",
+     "title": "Wonderful Nothing",
+     "duration": "4:24"
+    },
+    {
+     "position": "5",
+     "title": "A Tear In Space (Airlock)",
+     "duration": "3:24"
+    },
+    {
+     "position": "6",
+     "title": "I Can't Make You Fall In Love Again",
+     "duration": "4:49"
+    },
+    {
+     "position": "7",
+     "title": "How I Learned To Love The Bomb",
+     "duration": "4:09"
+    },
+    {
+     "position": "8",
+     "title": "White Roses",
+     "duration": "3:38"
+    },
+    {
+     "position": "9",
+     "title": "On The Run",
+     "duration": "4:34"
+    },
+    {
+     "position": "10",
+     "title": "Lost In The Ocean",
+     "duration": "4:06"
+    }
+   ],
+   "country": "",
+   "released": "19 Jul 2024",
+   "uri": "https://www.discogs.com/release/31786514-Glass-Animals-I-Love-You-So-Fing-Much"
+  },
+  {
+   "id": 38070444,
+   "artist": "Ethel Cain",
+   "title": "Preacher’s Daughter",
+   "year": 2026,
+   "label": "Daughters Of Cain Records",
+   "catno": "DOCCD01",
+   "formatText": "",
+   "descriptions": [
+    "Album",
+    "Reissue"
+   ],
+   "genres": [
+    "Rock"
+   ],
+   "styles": [
+    "Slowcore",
+    "Dream Pop",
+    "Ethereal",
+    "Indie Rock"
+   ],
+   "cover": "covers/38070444.jpg",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-12-01T17:08:32-08:00",
+   "tracklist": [
+    {
+     "position": "1",
+     "title": "Family Tree (Intro)",
+     "duration": "3:42"
+    },
+    {
+     "position": "2",
+     "title": "American Teenager",
+     "duration": "4:19"
+    },
+    {
+     "position": "3",
+     "title": "A House In Nebraska",
+     "duration": "7:47"
+    },
+    {
+     "position": "4",
+     "title": "Western Nights",
+     "duration": "6:05"
+    },
+    {
+     "position": "5",
+     "title": "Family Tree",
+     "duration": "7:11"
+    },
+    {
+     "position": "6",
+     "title": "Hard Times",
+     "duration": "5:03"
+    },
+    {
+     "position": "7",
+     "title": "Thoroughfare",
+     "duration": "9:28"
+    },
+    {
+     "position": "8",
+     "title": "Gibson Girl",
+     "duration": "5:42"
+    },
+    {
+     "position": "9",
+     "title": "Ptolomaea",
+     "duration": "6:24"
+    },
+    {
+     "position": "10",
+     "title": "August Underground ",
+     "duration": "3:41"
+    },
+    {
+     "position": "11",
+     "title": "Televangelism",
+     "duration": "3:04"
+    },
+    {
+     "position": "12",
+     "title": "Sun Bleached Flies",
+     "duration": "7:36"
+    },
+    {
+     "position": "13",
+     "title": "Strangers",
+     "duration": "5:44"
+    }
+   ],
+   "country": "Worldwide",
+   "released": "2026",
+   "uri": "https://www.discogs.com/release/38070444-Ethel-Cain-Preachers-Daughter"
+  },
+  {
+   "id": 15961158,
+   "artist": "The Weeknd",
+   "title": "After Hours",
+   "year": 2020,
+   "label": "XO",
+   "catno": "00602508818400",
+   "formatText": "",
+   "descriptions": [
+    "2×Vinyl",
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "genres": [
+    "Electronic",
+    "Hip Hop",
+    "Funk / Soul",
+    "Pop"
+   ],
+   "styles": [
+    "Contemporary R&B",
+    "Synthwave",
+    "New Wave",
+    "Pop Rap",
+    "Disco",
+    "Synth-pop",
+    "Electro",
+    "Dream Pop",
+    "Trap",
+    "Drum n Bass",
+    "Dance-pop",
+    "Electro House"
+   ],
+   "cover": "covers/15961158.jpg",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-12-01T17:05:29-08:00",
+   "tracklist": [
+    {
+     "position": "A1",
+     "title": "Alone Again",
+     "duration": "4:10"
+    },
+    {
+     "position": "A2",
+     "title": "Too Late",
+     "duration": "3:59"
+    },
+    {
+     "position": "A3",
+     "title": "Hardest To Love",
+     "duration": "3:31"
+    },
+    {
+     "position": "A4",
+     "title": "Scared To Live",
+     "duration": "3:11"
+    },
+    {
+     "position": "B1",
+     "title": "Snow Child",
+     "duration": "4:07"
+    },
+    {
+     "position": "B2",
+     "title": "Escape From LA",
+     "duration": "5:55"
+    },
+    {
+     "position": "B3",
+     "title": "Heartless",
+     "duration": "3:21"
+    },
+    {
+     "position": "B4",
+     "title": "Faith",
+     "duration": "4:43"
+    },
+    {
+     "position": "C1",
+     "title": "Blinding Lights",
+     "duration": "3:21"
+    },
+    {
+     "position": "C2",
+     "title": "In Your Eyes",
+     "duration": "3:57"
+    },
+    {
+     "position": "C3",
+     "title": "Save Your Tears",
+     "duration": "3:35"
+    },
+    {
+     "position": "D1",
+     "title": "Repeat After Me (Interlude)",
+     "duration": "3:15"
+    },
+    {
+     "position": "D2",
+     "title": "After Hours",
+     "duration": "6:01"
+    },
+    {
+     "position": "D3",
+     "title": "Until I Bleed Out",
+     "duration": "3:12"
+    }
+   ],
+   "country": "Europe",
+   "released": "25 Sep 2020",
+   "uri": "https://www.discogs.com/release/15961158-The-Weeknd-After-Hours"
+  },
+  {
+   "id": 37576149,
+   "artist": "Ariana Grande",
+   "title": "Eternal Sunshine Deluxe: Brighter Days Ahead",
+   "year": 2026,
+   "label": "Republic Records",
+   "catno": "199957529747",
+   "formatText": "Opaque Blue Marble, Lenticular Cover",
+   "descriptions": [
+    "2×Vinyl",
+    "LP",
+    "Album",
+    "Deluxe Edition",
+    "Reissue",
+    "Repress"
+   ],
+   "genres": [
+    "Pop"
+   ],
+   "styles": [
+    "Contemporary R&B",
+    "Trap",
+    "Dance-pop"
+   ],
+   "cover": "covers/37576149.jpg",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-12-01T17:04:50-08:00",
+   "tracklist": [
+    {
+     "position": "A1",
+     "title": "Intro (End Of The World)",
+     "duration": ""
+    },
+    {
+     "position": "A2",
+     "title": "Bye",
+     "duration": ""
+    },
+    {
+     "position": "A3",
+     "title": "Don't Wanna Break Up Again",
+     "duration": ""
+    },
+    {
+     "position": "A4",
+     "title": "Saturn Returns Interlude",
+     "duration": ""
+    },
+    {
+     "position": "A5",
+     "title": "Eternal Sunshine",
+     "duration": ""
+    },
+    {
+     "position": "A6",
+     "title": "Supernatural",
+     "duration": ""
+    },
+    {
+     "position": "A7",
+     "title": "True Story",
+     "duration": ""
+    },
+    {
+     "position": "B8",
+     "title": "The Boy Is Mine",
+     "duration": ""
+    },
+    {
+     "position": "B9",
+     "title": "Yes, And?",
+     "duration": ""
+    },
+    {
+     "position": "B10",
+     "title": "We Can't Be Friends (Wait For Your Love)",
+     "duration": ""
+    },
+    {
+     "position": "B11",
+     "title": "I Wish I Hated You",
+     "duration": ""
+    },
+    {
+     "position": "B12",
+     "title": "Imperfect For You",
+     "duration": ""
+    },
+    {
+     "position": "B13",
+     "title": "Ordinary Things",
+     "duration": ""
+    },
+    {
+     "position": "C14",
+     "title": "Intro (End Of The World) (Extended)",
+     "duration": ""
+    },
+    {
+     "position": "C15",
+     "title": "Yes, And? (Remix)",
+     "duration": ""
+    },
+    {
+     "position": "C16",
+     "title": "Supernatural (Remix)",
+     "duration": ""
+    },
+    {
+     "position": "C17",
+     "title": "The Boy Is Mine (Remix)",
+     "duration": ""
+    },
+    {
+     "position": "D18",
+     "title": "Twilight Zone",
+     "duration": ""
+    },
+    {
+     "position": "D19",
+     "title": "Warm",
+     "duration": ""
+    },
+    {
+     "position": "D20",
+     "title": "Dandelion",
+     "duration": ""
+    },
+    {
+     "position": "D21",
+     "title": "Past Life",
+     "duration": ""
+    },
+    {
+     "position": "D22",
+     "title": "Hampstead",
+     "duration": ""
+    }
+   ],
+   "country": "UK & US",
+   "released": "04 Jun 2026",
+   "uri": "https://www.discogs.com/release/37576149-Ariana-Grande-Eternal-Sunshine-Deluxe-Brighter-Days-Ahead"
+  },
+  {
+   "id": 15662763,
+   "artist": "The 1975",
+   "title": "I Like It When You Sleep, For You Are So Beautiful Yet So Unaware Of It",
+   "year": 2016,
+   "label": "Dirty Hit",
+   "catno": "DH00117",
+   "formatText": "Signed",
+   "descriptions": [
+    "LP",
+    "Album",
+    "Limited Edition"
+   ],
+   "genres": [
+    "Electronic",
+    "Rock",
+    "Pop"
+   ],
+   "styles": [
+    "Ambient",
+    "Indie Pop",
+    "Indie Rock",
+    "New Wave",
+    "Synth-pop",
+    "Britpop"
+   ],
+   "cover": "covers/15662763.jpg",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-12-01T15:12:04-08:00",
+   "tracklist": [
+    {
+     "position": "A1",
+     "title": "The 1975",
+     "duration": "1:23"
+    },
+    {
+     "position": "A2",
+     "title": "Love Me ",
+     "duration": "3:42"
+    },
+    {
+     "position": "A3",
+     "title": "Ugh",
+     "duration": "3:00"
+    },
+    {
+     "position": "A4",
+     "title": "A Change Of Heart",
+     "duration": "4:44"
+    },
+    {
+     "position": "A5",
+     "title": "She’s American",
+     "duration": "4:30"
+    },
+    {
+     "position": "B1",
+     "title": "If I Believe You",
+     "duration": "6:20"
+    },
+    {
+     "position": "B2",
+     "title": "Please Be Naked ",
+     "duration": "4:26"
+    },
+    {
+     "position": "B3",
+     "title": "Lostmyhead ",
+     "duration": "5:20"
+    },
+    {
+     "position": "B4",
+     "title": "The Ballad Of Me And My Brain ",
+     "duration": "2:52"
+    },
+    {
+     "position": "C1",
+     "title": "Somebody Else ",
+     "duration": "5:48"
+    },
+    {
+     "position": "C2",
+     "title": "Loving Someone",
+     "duration": "4:21"
+    },
+    {
+     "position": "C3",
+     "title": "I Like It When You Sleep, For You Are So Beautiful Yet So Unaware Of It",
+     "duration": "6:26"
+    },
+    {
+     "position": "C4",
+     "title": "The Sound",
+     "duration": "4:09"
+    },
+    {
+     "position": "D1",
+     "title": "This Must Be My Dream",
+     "duration": "4:13"
+    },
+    {
+     "position": "D2",
+     "title": "Paris",
+     "duration": "4:53"
+    },
+    {
+     "position": "D3",
+     "title": "Nana",
+     "duration": "3:57"
+    },
+    {
+     "position": "D4",
+     "title": "She Lays Down",
+     "duration": "3:59"
+    }
+   ],
+   "country": "UK",
+   "released": "26 Feb 2016",
+   "uri": "https://www.discogs.com/release/15662763-The-1975-I-Like-It-When-You-Sleep-For-You-Are-So-Beautiful-Yet-So-Unaware-Of-It"
+  },
+  {
+   "id": 32591889,
+   "artist": "Ethel Cain",
+   "title": "Preacher's Daughter ",
+   "year": 2025,
+   "label": "Daughters Of Cain Records",
+   "catno": "DOCLP01",
+   "formatText": "",
+   "descriptions": [
+    "2×Vinyl",
+    "LP",
+    "Album",
+    "Reissue"
+   ],
+   "genres": [
+    "Rock",
+    "Pop"
+   ],
+   "styles": [
+    "Alt-Pop",
+    "Ethereal",
+    "Dream Pop",
+    "Indie Pop",
+    "Slowcore"
+   ],
+   "cover": "covers/32591889.jpg",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-12-01T15:08:56-08:00",
+   "tracklist": [
+    {
+     "position": "A1",
+     "title": "Family Tree (Intro)",
+     "duration": "3:41"
+    },
+    {
+     "position": "A2",
+     "title": "American Teenager",
+     "duration": "4:18"
+    },
+    {
+     "position": "A3",
+     "title": "A House In Nebraska ",
+     "duration": "7:46"
+    },
+    {
+     "position": "A4",
+     "title": "Western Nights",
+     "duration": "6:05"
+    },
+    {
+     "position": "B1",
+     "title": "Family Tree",
+     "duration": "7:11"
+    },
+    {
+     "position": "B2",
+     "title": "Hard Times",
+     "duration": "5:03"
+    },
+    {
+     "position": "B3",
+     "title": "Thoroughfare",
+     "duration": "9:28"
+    },
+    {
+     "position": "C1",
+     "title": "Gibson Girl",
+     "duration": "5:42"
+    },
+    {
+     "position": "C2",
+     "title": "Ptolemaea",
+     "duration": "6:24"
+    },
+    {
+     "position": "C3",
+     "title": "August Underground ",
+     "duration": "3:40"
+    },
+    {
+     "position": "C4",
+     "title": "Televangelism ",
+     "duration": "3:03"
+    },
+    {
+     "position": "D1",
+     "title": "Sun Bleached Flies",
+     "duration": "7:36"
+    },
+    {
+     "position": "D2",
+     "title": "Strangers",
+     "duration": "5:44"
+    }
+   ],
+   "country": "",
+   "released": "04 Apr 2025",
+   "uri": "https://www.discogs.com/release/32591889-Ethel-Cain-Preachers-Daughter-"
+  },
+  {
+   "id": 39195897,
+   "artist": "Ariana Grande",
+   "title": "Petal ",
+   "year": 2026,
+   "label": "Republic Records",
+   "catno": "none",
+   "formatText": "Flower Filled Crystal Clear",
+   "descriptions": [
+    "LP",
+    "Album",
+    "Reissue",
+    "Stereo"
+   ],
+   "genres": [
+    "Pop"
+   ],
+   "styles": [
+    "Alt-Pop",
+    "Contemporary R&B",
+    "Synth-pop"
+   ],
+   "cover": "covers/39195897.jpg",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-12-01T15:07:16-08:00",
+   "tracklist": [
+    {
+     "position": "A1",
+     "title": "Kiss Me",
+     "duration": ""
+    },
+    {
+     "position": "A2",
+     "title": "Hate That I Made You Love Me",
+     "duration": ""
+    },
+    {
+     "position": "A3",
+     "title": "Petal ",
+     "duration": ""
+    },
+    {
+     "position": "A4",
+     "title": "Stay ",
+     "duration": ""
+    },
+    {
+     "position": "A5",
+     "title": "Oh Well",
+     "duration": ""
+    },
+    {
+     "position": "A6",
+     "title": "Big Feelings",
+     "duration": ""
+    },
+    {
+     "position": "B1",
+     "title": "Freak",
+     "duration": ""
+    },
+    {
+     "position": "B2",
+     "title": "Warning Signs (interlude)",
+     "duration": ""
+    },
+    {
+     "position": "B3",
+     "title": "Like I Do",
+     "duration": ""
+    },
+    {
+     "position": "B4",
+     "title": "Never Get Over Me",
+     "duration": ""
+    },
+    {
+     "position": "B5",
+     "title": "Bad Thing (Bunny Hop)",
+     "duration": ""
+    },
+    {
+     "position": "B6",
+     "title": "Nowhere, Nobody",
+     "duration": ""
+    }
+   ],
+   "country": "UK",
+   "released": "27 Nov 2026",
+   "uri": "https://www.discogs.com/release/39195897-Ariana-Grande-Petal-"
+  },
+  {
+   "id": 34067986,
+   "artist": "The 1975",
+   "title": "Still... At Their Very Best (Live From The AO Arena, Manchester, 17.02.24)",
+   "year": 2025,
+   "label": "Dirty Hit",
+   "catno": "DH02204",
+   "formatText": "Clear",
+   "descriptions": [
+    "3×Vinyl",
+    "LP",
+    "Album",
+    "Limited Edition"
+   ],
+   "genres": [
+    "Rock",
+    "Pop"
+   ],
+   "styles": [
+    "Indie Rock"
+   ],
+   "cover": "covers/34067986.jpg",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-12-01T15:05:55-08:00",
+   "tracklist": [
+    {
+     "position": "A1",
+     "title": "Intro",
+     "duration": ""
+    },
+    {
+     "position": "A2",
+     "title": "The 1975",
+     "duration": ""
+    },
+    {
+     "position": "A3",
+     "title": "Looking For Somebody To Love",
+     "duration": ""
+    },
+    {
+     "position": "A4",
+     "title": "Happiness",
+     "duration": ""
+    },
+    {
+     "position": "A5",
+     "title": "Part Of The Band",
+     "duration": ""
+    },
+    {
+     "position": "A6",
+     "title": "Oh Caroline",
+     "duration": ""
+    },
+    {
+     "position": "B1",
+     "title": "I'm In Love With You",
+     "duration": ""
+    },
+    {
+     "position": "B2",
+     "title": "Change Of Heart",
+     "duration": ""
+    },
+    {
+     "position": "B3",
+     "title": "An Encounter",
+     "duration": ""
+    },
+    {
+     "position": "B4",
+     "title": "Robbers",
+     "duration": ""
+    },
+    {
+     "position": "B5",
+     "title": "Me",
+     "duration": ""
+    },
+    {
+     "position": "C1",
+     "title": "You",
+     "duration": ""
+    },
+    {
+     "position": "C2",
+     "title": "Fallingforyou",
+     "duration": ""
+    },
+    {
+     "position": "C3",
+     "title": "About You",
+     "duration": ""
+    },
+    {
+     "position": "C4",
+     "title": "When We Are Together",
+     "duration": ""
+    },
+    {
+     "position": "D1",
+     "title": "Consumption",
+     "duration": ""
+    },
+    {
+     "position": "D2",
+     "title": "I Like America & America Likes Me",
+     "duration": ""
+    },
+    {
+     "position": "D3",
+     "title": "Jesus Christ 2005 God Bless America",
+     "duration": ""
+    },
+    {
+     "position": "D4",
+     "title": "If You're Too Shy (Let Me Know)",
+     "duration": ""
+    },
+    {
+     "position": "D5",
+     "title": "TOOTIMETOOTIMETOOTIME",
+     "duration": ""
+    },
+    {
+     "position": "E1",
+     "title": "It's Not Living (If It's Not With You)",
+     "duration": ""
+    },
+    {
+     "position": "E2",
+     "title": "Menswear",
+     "duration": ""
+    },
+    {
+     "position": "E3",
+     "title": "Chocolate",
+     "duration": ""
+    },
+    {
+     "position": "E4",
+     "title": "The Sound",
+     "duration": ""
+    },
+    {
+     "position": "E5",
+     "title": "Somebody Else",
+     "duration": ""
+    },
+    {
+     "position": "F1",
+     "title": "Guys",
+     "duration": ""
+    },
+    {
+     "position": "F2",
+     "title": "I Always Wanna Die (Sometimes)",
+     "duration": ""
+    },
+    {
+     "position": "F3",
+     "title": "Love It If We Made It",
+     "duration": ""
+    },
+    {
+     "position": "F4",
+     "title": "Sex",
+     "duration": ""
+    },
+    {
+     "position": "F5",
+     "title": "People",
+     "duration": ""
+    }
+   ],
+   "country": "UK",
+   "released": "30 May 2025",
+   "uri": "https://www.discogs.com/release/34067986-The-1975-Still-At-Their-Very-Best-Live-From-The-AO-Arena-Manchester-170224"
+  },
+  {
+   "id": 7706519,
+   "artist": "The Paper Kites",
+   "title": "Twelvefour",
+   "year": 2015,
+   "label": "Sony Music",
+   "catno": "LICK015",
+   "formatText": "Gatefold",
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "genres": [
+    "Rock"
+   ],
+   "styles": [],
+   "cover": "covers/7706519.jpg",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-11-15T13:08:43-08:00",
+   "tracklist": [
+    {
+     "position": "A1",
+     "title": "Electric Indigo",
+     "duration": ""
+    },
+    {
+     "position": "A2",
+     "title": "Renegade",
+     "duration": ""
+    },
+    {
+     "position": "A3",
+     "title": "Bleed Confusion",
+     "duration": ""
+    },
+    {
+     "position": "A4",
+     "title": "Revelator Eyes",
+     "duration": ""
+    },
+    {
+     "position": "A5",
+     "title": "Neon Crimson",
+     "duration": ""
+    },
+    {
+     "position": "B1",
+     "title": "I'm Lying To You Cause I'm Lost",
+     "duration": ""
+    },
+    {
+     "position": "B2",
+     "title": "A Silent Cause",
+     "duration": ""
+    },
+    {
+     "position": "B3",
+     "title": "Woke Up From A Dream",
+     "duration": ""
+    },
+    {
+     "position": "B4",
+     "title": "Turns Within Me, Turns Without Me",
+     "duration": ""
+    },
+    {
+     "position": "B5",
+     "title": "Too Late",
+     "duration": ""
+    }
+   ],
+   "country": "US",
+   "released": "28 Aug 2015",
+   "uri": "https://www.discogs.com/release/7706519-The-Paper-Kites-Twelvefour"
+  },
+  {
+   "id": 10865502,
+   "artist": "The 1975",
+   "title": "I Like It When You Sleep, For You Are So Beautiful Yet So Unaware Of It",
+   "year": 2016,
+   "label": "Dirty Hit",
+   "catno": "B002433202",
+   "formatText": "",
+   "descriptions": [
+    "Album"
+   ],
+   "genres": [
+    "Electronic",
+    "Rock"
+   ],
+   "styles": [
+    "Indie Rock"
+   ],
+   "cover": "covers/10865502.jpg",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-11-08T22:55:17-08:00",
+   "tracklist": [
+    {
+     "position": "1",
+     "title": "The 1975",
+     "duration": ""
+    },
+    {
+     "position": "2",
+     "title": "Love Me",
+     "duration": ""
+    },
+    {
+     "position": "3",
+     "title": "Ugh!",
+     "duration": ""
+    },
+    {
+     "position": "4",
+     "title": "A Change Of Heart",
+     "duration": ""
+    },
+    {
+     "position": "5",
+     "title": "She's American",
+     "duration": ""
+    },
+    {
+     "position": "6",
+     "title": "If I Believe You",
+     "duration": ""
+    },
+    {
+     "position": "7",
+     "title": "Please Be Naked",
+     "duration": ""
+    },
+    {
+     "position": "8",
+     "title": "Lostmyhead",
+     "duration": ""
+    },
+    {
+     "position": "9",
+     "title": "The Ballad Of Me And My Brain",
+     "duration": ""
+    },
+    {
+     "position": "10",
+     "title": "Somebody Else",
+     "duration": ""
+    },
+    {
+     "position": "11",
+     "title": "Loving Someone",
+     "duration": ""
+    },
+    {
+     "position": "12",
+     "title": "I Like It When You Sleep, For You Are So Beautiful Yet So Unaware Of It",
+     "duration": ""
+    },
+    {
+     "position": "13",
+     "title": "The Sound",
+     "duration": ""
+    },
+    {
+     "position": "14",
+     "title": "This Must Be My Dream",
+     "duration": ""
+    },
+    {
+     "position": "15",
+     "title": "Paris",
+     "duration": ""
+    },
+    {
+     "position": "16",
+     "title": "Nana",
+     "duration": ""
+    },
+    {
+     "position": "17",
+     "title": "She Lays Down",
+     "duration": ""
+    }
+   ],
+   "country": "Canada",
+   "released": "2016",
+   "uri": "https://www.discogs.com/release/10865502-The-1975-I-Like-It-When-You-Sleep-For-You-Are-So-Beautiful-Yet-So-Unaware-Of-It"
+  },
+  {
+   "id": 38818044,
+   "artist": "Olivia Rodrigo",
+   "title": "Sour",
+   "year": 2026,
+   "label": "Geffen Records",
+   "catno": "00881061209416",
+   "formatText": "Charoite Purple",
+   "descriptions": [
+    "LP",
+    "Album",
+    "Limited Edition",
+    "Reissue",
+    "Repress"
+   ],
+   "genres": [
+    "Rock",
+    "Pop"
+   ],
+   "styles": [
+    "Pop Rock"
+   ],
+   "cover": "covers/38818044.jpg",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-10-26T07:53:19-07:00",
+   "tracklist": [
+    {
+     "position": "A1",
+     "title": "Brutal",
+     "duration": ""
+    },
+    {
+     "position": "A2",
+     "title": "Traitor",
+     "duration": ""
+    },
+    {
+     "position": "A3",
+     "title": "Drivers License",
+     "duration": ""
+    },
+    {
+     "position": "A4",
+     "title": "1 Step Forward, 3 Steps Back",
+     "duration": ""
+    },
+    {
+     "position": "A5",
+     "title": "Deja Vu",
+     "duration": ""
+    },
+    {
+     "position": "A6",
+     "title": "Good 4 U",
+     "duration": ""
+    },
+    {
+     "position": "B1",
+     "title": "Enough For You",
+     "duration": ""
+    },
+    {
+     "position": "B2",
+     "title": "Happier",
+     "duration": ""
+    },
+    {
+     "position": "B3",
+     "title": "Jealousy, Jealousy ",
+     "duration": ""
+    },
+    {
+     "position": "B4",
+     "title": "Favorite Crime",
+     "duration": ""
+    },
+    {
+     "position": "B5",
+     "title": "Hope Ur Ok",
+     "duration": ""
+    }
+   ],
+   "country": "USA & Europe",
+   "released": "23 Oct 2026",
+   "uri": "https://www.discogs.com/release/38818044-Olivia-Rodrigo-Sour"
+  },
+  {
+   "id": 38560056,
+   "artist": "The Neighbourhood",
+   "title": "I Love You.",
+   "year": 2026,
+   "label": "Columbia Records",
+   "catno": "114605017",
+   "formatText": "Clear Smoke",
+   "descriptions": [
+    "2×Vinyl",
+    "LP",
+    "Album",
+    "Limited Edition",
+    "Reissue"
+   ],
+   "genres": [
+    "Pop"
+   ],
+   "styles": [
+    "Alt-Pop"
+   ],
+   "cover": "covers/38560056.jpg",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-10-23T10:24:01-07:00",
+   "tracklist": [
+    {
+     "position": "A1",
+     "title": "How",
+     "duration": ""
+    },
+    {
+     "position": "A2",
+     "title": "Afraid",
+     "duration": ""
+    },
+    {
+     "position": "B1",
+     "title": "Everybody's Watching Me (Uh Oh)",
+     "duration": ""
+    },
+    {
+     "position": "B2",
+     "title": "Sweater Weather",
+     "duration": ""
+    },
+    {
+     "position": "B3",
+     "title": "Let It Go",
+     "duration": ""
+    },
+    {
+     "position": "C1",
+     "title": "Alleyways",
+     "duration": ""
+    },
+    {
+     "position": "C2",
+     "title": "W.D.Y.W.F.M?",
+     "duration": ""
+    },
+    {
+     "position": "C3",
+     "title": "Flawless",
+     "duration": ""
+    },
+    {
+     "position": "D1",
+     "title": "Female Robbery",
+     "duration": ""
+    },
+    {
+     "position": "D2",
+     "title": "Staying Up",
+     "duration": ""
+    },
+    {
+     "position": "D3",
+     "title": "Float",
+     "duration": ""
+    }
+   ],
+   "country": "US",
+   "released": "2026",
+   "uri": "https://www.discogs.com/release/38560056-The-Neighbourhood-3-I-Love-You"
+  },
+  {
+   "id": 1174296,
+   "artist": "Radiohead",
+   "title": "In Rainbows",
+   "year": 2007,
+   "label": "XL Recordings",
+   "catno": "XLLP 324",
+   "formatText": "180g",
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "genres": [
+    "Electronic",
+    "Rock"
+   ],
+   "styles": [
+    "Alternative Rock",
+    "Art Rock",
+    "Experimental",
+    "Indie Rock"
+   ],
+   "cover": "covers/1174296.jpg",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-09-17T22:43:58-07:00",
+   "tracklist": [
+    {
+     "position": "A1",
+     "title": "15 Step",
+     "duration": "3:57"
+    },
+    {
+     "position": "A2",
+     "title": "Bodysnatchers",
+     "duration": "4:02"
+    },
+    {
+     "position": "A3",
+     "title": "Nude",
+     "duration": "4:15"
+    },
+    {
+     "position": "A4",
+     "title": "Weird Fishes/Arpeggi",
+     "duration": "5:18"
+    },
+    {
+     "position": "A5",
+     "title": "All I Need",
+     "duration": "3:49"
+    },
+    {
+     "position": "B1",
+     "title": "Faust Arp",
+     "duration": "2:10"
+    },
+    {
+     "position": "B2",
+     "title": "Reckoner",
+     "duration": "4:50"
+    },
+    {
+     "position": "B3",
+     "title": "House Of Cards",
+     "duration": "5:28"
+    },
+    {
+     "position": "B4",
+     "title": "Jigsaw Falling Into Place",
+     "duration": "4:09"
+    },
+    {
+     "position": "B5",
+     "title": "Videotape",
+     "duration": "4:40"
+    }
+   ],
+   "country": "Europe",
+   "released": "31 Dec 2007",
+   "uri": "https://www.discogs.com/release/1174296-Radiohead-In-Rainbows"
+  },
+  {
+   "id": 24906068,
+   "artist": "The 1975",
+   "title": "Being Funny In A Foreign Language",
+   "year": 2022,
+   "label": "Dirty Hit",
+   "catno": "DH01568",
+   "formatText": "",
+   "descriptions": [
+    "Album"
+   ],
+   "genres": [
+    "Electronic",
+    "Rock",
+    "Pop"
+   ],
+   "styles": [
+    "Alternative Rock",
+    "Indie Rock",
+    "Indie Pop"
+   ],
+   "cover": "covers/24906068.jpg",
+   "signed": true,
+   "notes": "Signed on Cover",
+   "rating": 0,
+   "added": "2026-09-02T23:56:12-07:00",
+   "tracklist": [
+    {
+     "position": "1",
+     "title": "The 1975",
+     "duration": "4:10"
+    },
+    {
+     "position": "2",
+     "title": "Happiness",
+     "duration": "5:03"
+    },
+    {
+     "position": "3",
+     "title": "Looking For Somebody (To Love)",
+     "duration": "2:58"
+    },
+    {
+     "position": "4",
+     "title": "Part Of The Band",
+     "duration": "4:20"
+    },
+    {
+     "position": "5",
+     "title": "Oh Caroline",
+     "duration": "3:32"
+    },
+    {
+     "position": "6",
+     "title": "I'm In Love With You",
+     "duration": "4:22"
+    },
+    {
+     "position": "7",
+     "title": "All I Need To Hear",
+     "duration": "3:30"
+    },
+    {
+     "position": "8",
+     "title": "Wintering",
+     "duration": "2:45"
+    },
+    {
+     "position": "9",
+     "title": "Human Too",
+     "duration": "3:44"
+    },
+    {
+     "position": "10",
+     "title": "About You",
+     "duration": "5:26"
+    },
+    {
+     "position": "11",
+     "title": "When We Are Together",
+     "duration": "3:36"
+    }
+   ],
+   "country": "UK",
+   "released": "14 Oct 2022",
+   "uri": "https://www.discogs.com/release/24906068-The-1975-Being-Funny-In-A-Foreign-Language"
+  },
+  {
+   "id": 38223060,
+   "artist": "In Color",
+   "title": "HEADLIGHTS / JET LAG MOUTH",
+   "year": 0,
+   "label": "Big Loud Rock",
+   "catno": "BLR07179",
+   "formatText": "",
+   "descriptions": [
+    "7\"",
+    "45 RPM"
+   ],
+   "genres": [
+    "Rock"
+   ],
+   "styles": [
+    "Alternative Rock"
+   ],
+   "cover": "covers/38223060.jpg",
+   "signed": true,
+   "notes": "Signed on Cover",
+   "rating": 5,
+   "added": "2026-08-25T20:43:56-07:00",
+   "tracklist": [
+    {
+     "position": "A",
+     "title": "HEADLIGHTS",
+     "duration": "2:49"
+    },
+    {
+     "position": "B",
+     "title": "JET LAG MOUTH",
+     "duration": "2:32"
+    }
+   ],
+   "country": "US",
+   "released": "",
+   "uri": "https://www.discogs.com/release/38223060-In-Color-HEADLIGHTS-JET-LAG-MOUTH"
+  },
+  {
+   "id": 38093415,
+   "artist": "Phoebe Bridgers",
+   "title": "Lost Weekend",
+   "year": 2026,
+   "label": "Dead Oceans",
+   "catno": "DOC400",
+   "formatText": "Green Glow In The Dark Splatter, Rogue Planet Edition",
+   "descriptions": [
+    "2×Vinyl",
+    "LP",
+    "Album",
+    "Limited Edition"
+   ],
+   "genres": [
+    "Rock",
+    "Folk, World, & Country"
+   ],
+   "styles": [
+    "Folk",
+    "Folk Rock",
+    "Alternative Rock",
+    "Indie Pop"
+   ],
+   "cover": "covers/38093415.jpg",
+   "signed": true,
+   "notes": "Signed on Cover",
+   "rating": 0,
+   "added": "2026-08-24T13:08:00-07:00",
+   "tracklist": [
+    {
+     "position": "A1",
+     "title": "The Outside",
+     "duration": "3:57"
+    },
+    {
+     "position": "A2",
+     "title": "Lost Boys",
+     "duration": "4:14"
+    },
+    {
+     "position": "A3",
+     "title": "Kill Me",
+     "duration": "4:41"
+    },
+    {
+     "position": "A4",
+     "title": "The Governor's Waltz",
+     "duration": "3:27"
+    },
+    {
+     "position": "A5",
+     "title": "Bobby",
+     "duration": "3:59"
+    },
+    {
+     "position": "B6",
+     "title": "Lost Weekend",
+     "duration": "3:38"
+    },
+    {
+     "position": "B7",
+     "title": "Haunted",
+     "duration": "3:34"
+    },
+    {
+     "position": "B8",
+     "title": "Panorama",
+     "duration": "2:46"
+    },
+    {
+     "position": "B9",
+     "title": "Still Standing",
+     "duration": "3:56"
+    },
+    {
+     "position": "B10",
+     "title": "Liberty Tree",
+     "duration": "3:17"
+    },
+    {
+     "position": "C11",
+     "title": "Never Going Back!",
+     "duration": "1:42"
+    },
+    {
+     "position": "C12",
+     "title": "Other Plans",
+     "duration": "2:20"
+    },
+    {
+     "position": "C13",
+     "title": "Lost Parade",
+     "duration": "0:55"
+    },
+    {
+     "position": "C14",
+     "title": "I Can't Wait",
+     "duration": "3:37"
+    },
+    {
+     "position": "C15",
+     "title": "As Above",
+     "duration": "4:24"
+    },
+    {
+     "position": "C16",
+     "title": "Lost Weekend (Reprise)",
+     "duration": "1:59"
+    },
+    {
+     "position": "D17",
+     "title": "Best Dressed",
+     "duration": "3:54"
+    }
+   ],
+   "country": "USA & Europe",
+   "released": "14 Aug 2026",
+   "uri": "https://www.discogs.com/release/38093415-Phoebe-Bridgers-Lost-Weekend"
+  },
+  {
+   "id": 38141250,
+   "artist": "Phoebe Bridgers",
+   "title": "Lost Weekend",
+   "year": 2026,
+   "label": "Dead Oceans",
+   "catno": "DOC400",
+   "formatText": "",
+   "descriptions": [
+    "2×Vinyl",
+    "LP",
+    "Album"
+   ],
+   "genres": [
+    "Rock",
+    "Folk, World, & Country"
+   ],
+   "styles": [
+    "Folk",
+    "Folk Rock",
+    "Alternative Rock",
+    "Indie Pop"
+   ],
+   "cover": "covers/38141250.jpg",
+   "signed": true,
+   "notes": "Signed on Cover",
+   "rating": 0,
+   "added": "2026-08-16T16:54:51-07:00",
+   "tracklist": [
+    {
+     "position": "A1",
+     "title": "The Outside",
+     "duration": "3:57"
+    },
+    {
+     "position": "A2",
+     "title": "Lost Boys",
+     "duration": "4:14"
+    },
+    {
+     "position": "A3",
+     "title": "Kill Me",
+     "duration": "4:41"
+    },
+    {
+     "position": "A4",
+     "title": "The Governor's Waltz",
+     "duration": "3:27"
+    },
+    {
+     "position": "A5",
+     "title": "Bobby",
+     "duration": "3:59"
+    },
+    {
+     "position": "B6",
+     "title": "Lost Weekend",
+     "duration": "3:38"
+    },
+    {
+     "position": "B7",
+     "title": "Haunted",
+     "duration": "3:34"
+    },
+    {
+     "position": "B8",
+     "title": "Panorama",
+     "duration": "2:46"
+    },
+    {
+     "position": "B9",
+     "title": "Still Standing",
+     "duration": "3:56"
+    },
+    {
+     "position": "B10",
+     "title": "Liberty Tree",
+     "duration": "3:17"
+    },
+    {
+     "position": "C11",
+     "title": "Never Going Back!",
+     "duration": "1:42"
+    },
+    {
+     "position": "C12",
+     "title": "Other Plans",
+     "duration": "2:20"
+    },
+    {
+     "position": "C13",
+     "title": "Lost Parade",
+     "duration": "0:55"
+    },
+    {
+     "position": "C14",
+     "title": "I Can't Wait",
+     "duration": "3:37"
+    },
+    {
+     "position": "C15",
+     "title": "As Above",
+     "duration": "4:24"
+    },
+    {
+     "position": "C16",
+     "title": "Lost Weekend (Reprise)",
+     "duration": "1:59"
+    },
+    {
+     "position": "D1",
+     "title": "Best Dressed",
+     "duration": ""
+    }
+   ],
+   "country": "Worldwide",
+   "released": "14 Aug 2026",
+   "uri": "https://www.discogs.com/release/38141250-Phoebe-Bridgers-Lost-Weekend"
+  },
+  {
+   "id": 38096334,
+   "artist": "ROLE MODEL",
+   "title": "Chuck Timely & The Hourglass",
+   "year": 2026,
+   "label": "Interscope Records",
+   "catno": "008106111833",
+   "formatText": "Honey Dew Melon Cream",
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "genres": [
+    "Pop"
+   ],
+   "styles": [
+    "Indie Pop",
+    "Alt-Pop",
+    "Pop Rock"
+   ],
+   "cover": "covers/38096334.jpg",
+   "signed": true,
+   "notes": "Signed Insert",
+   "rating": 0,
+   "added": "2026-08-15T01:51:53-07:00",
+   "tracklist": [
+    {
+     "position": "A1",
+     "title": "Chuck’s Mantra",
+     "duration": ""
+    },
+    {
+     "position": "A2",
+     "title": "High Hopes 3000",
+     "duration": ""
+    },
+    {
+     "position": "A3",
+     "title": "Song Is All You Get",
+     "duration": ""
+    },
+    {
+     "position": "A4",
+     "title": "Love I You",
+     "duration": ""
+    },
+    {
+     "position": "A5",
+     "title": "Chasing Midnight",
+     "duration": ""
+    },
+    {
+     "position": "A6",
+     "title": "Good Thing",
+     "duration": ""
+    },
+    {
+     "position": "B1",
+     "title": "Joy",
+     "duration": ""
+    },
+    {
+     "position": "B2",
+     "title": "Service Receipt",
+     "duration": ""
+    },
+    {
+     "position": "B3",
+     "title": "Honeydew",
+     "duration": ""
+    },
+    {
+     "position": "B4",
+     "title": "Stain",
+     "duration": ""
+    },
+    {
+     "position": "B5",
+     "title": "The Wedding",
+     "duration": ""
+    },
+    {
+     "position": "B6",
+     "title": "Harmony",
+     "duration": ""
+    }
+   ],
+   "country": "Canada",
+   "released": "07 Aug 2026",
+   "uri": "https://www.discogs.com/release/38096334-ROLE-MODEL-2-Chuck-Timely-The-Hourglass"
+  },
+  {
+   "id": 38135790,
+   "artist": "Phoebe Bridgers",
+   "title": "Lost Weekend ",
+   "year": 2026,
+   "label": "Dead Oceans",
+   "catno": "DOC400LP-C3-V1",
+   "formatText": "Clear With White Iridescent Swirl [Zodiacal Light]",
+   "descriptions": [
+    "2×Vinyl",
+    "LP",
+    "Album",
+    "Limited Edition",
+    "Stereo"
+   ],
+   "genres": [
+    "Rock",
+    "Folk, World, & Country"
+   ],
+   "styles": [
+    "Folk",
+    "Folk Rock",
+    "Indie Rock"
+   ],
+   "cover": "covers/38135790.jpg",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-08-13T23:27:14-07:00",
+   "tracklist": [
+    {
+     "position": "A1",
+     "title": "The Outside",
+     "duration": "3:57"
+    },
+    {
+     "position": "A2",
+     "title": "Lost Boys",
+     "duration": "4:14"
+    },
+    {
+     "position": "A3",
+     "title": "Kill Me",
+     "duration": "4:41"
+    },
+    {
+     "position": "A4",
+     "title": "The Governor's Waltz",
+     "duration": "3:27"
+    },
+    {
+     "position": "A5",
+     "title": "Bobby",
+     "duration": "3:59"
+    },
+    {
+     "position": "B6",
+     "title": "Lost Weekend",
+     "duration": "3:38"
+    },
+    {
+     "position": "B7",
+     "title": "Haunted",
+     "duration": "3:34"
+    },
+    {
+     "position": "B8",
+     "title": "Panorama",
+     "duration": "2:46"
+    },
+    {
+     "position": "B9",
+     "title": "Still Standing",
+     "duration": "3:56"
+    },
+    {
+     "position": "B10",
+     "title": "Liberty Tree",
+     "duration": "3:17"
+    },
+    {
+     "position": "C11",
+     "title": "Never Going Back!",
+     "duration": "1:42"
+    },
+    {
+     "position": "C12",
+     "title": "Other Plans",
+     "duration": "2:20"
+    },
+    {
+     "position": "C13",
+     "title": "Lost Parade",
+     "duration": "0:55"
+    },
+    {
+     "position": "C14",
+     "title": "I Can't Wait",
+     "duration": "3:37"
+    },
+    {
+     "position": "C15",
+     "title": "As Above",
+     "duration": "4:24"
+    },
+    {
+     "position": "C16",
+     "title": "Lost Weekend (Reprise)",
+     "duration": "1:59"
+    },
+    {
+     "position": "D17",
+     "title": "Best Dressed",
+     "duration": "3:52"
+    }
+   ],
+   "country": "Worldwide",
+   "released": "14 Aug 2026",
+   "uri": "https://www.discogs.com/release/38135790-Phoebe-Bridgers-Lost-Weekend-"
+  },
+  {
+   "id": 37026387,
+   "artist": "Holly Humberstone",
+   "title": "Cruel World",
+   "year": 2026,
+   "label": "Polydor",
+   "catno": "8811373",
+   "formatText": "Blue Marble, Alternative Artwork",
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "genres": [
+    "Pop"
+   ],
+   "styles": [
+    "Indie Pop"
+   ],
+   "cover": "covers/37026387.jpg",
+   "signed": true,
+   "notes": "Signed Insert",
+   "rating": 0,
+   "added": "2026-07-28T19:33:39-07:00",
+   "tracklist": [
+    {
+     "position": "A1",
+     "title": "So It Starts...",
+     "duration": ""
+    },
+    {
+     "position": "A2",
+     "title": "Make It All Better",
+     "duration": ""
+    },
+    {
+     "position": "A3",
+     "title": "To Love Somebody",
+     "duration": ""
+    },
+    {
+     "position": "A4",
+     "title": "Cruel World",
+     "duration": ""
+    },
+    {
+     "position": "A5",
+     "title": "Die Happy",
+     "duration": ""
+    },
+    {
+     "position": "A6",
+     "title": "White Noise",
+     "duration": ""
+    },
+    {
+     "position": "B1",
+     "title": "Lucy",
+     "duration": ""
+    },
+    {
+     "position": "B2",
+     "title": "Red Chevy",
+     "duration": ""
+    },
+    {
+     "position": "B3",
+     "title": "Drunk Dialling",
+     "duration": ""
+    },
+    {
+     "position": "B4",
+     "title": "Peachy",
+     "duration": ""
+    },
+    {
+     "position": "B5",
+     "title": "Blue Dream",
+     "duration": ""
+    },
+    {
+     "position": "B6",
+     "title": "Beauty Pageant",
+     "duration": ""
+    }
+   ],
+   "country": "Europe",
+   "released": "10 Apr 2026",
+   "uri": "https://www.discogs.com/release/37026387-Holly-Humberstone-Cruel-World"
+  },
+  {
+   "id": 34285957,
+   "artist": "SZA",
+   "title": "SOS Deluxe: Lana",
+   "year": 2025,
+   "label": "Top Dawg Entertainment",
+   "catno": "192802-89201-1",
+   "formatText": "Green Translucent",
+   "descriptions": [
+    "4×Vinyl",
+    "LP",
+    "Album",
+    "Deluxe Edition"
+   ],
+   "genres": [
+    "Hip Hop",
+    "Funk / Soul",
+    "Pop"
+   ],
+   "styles": [
+    "Contemporary R&B"
+   ],
+   "cover": "covers/34285957.jpg",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-07-26T12:43:53-07:00",
+   "tracklist": [
+    {
+     "position": "A1",
+     "title": "No More Hiding",
+     "duration": ""
+    },
+    {
+     "position": "A2",
+     "title": "What Do I Do",
+     "duration": ""
+    },
+    {
+     "position": "A3",
+     "title": "30 For 30",
+     "duration": ""
+    },
+    {
+     "position": "A4",
+     "title": "Diamond Boy (DTM)",
+     "duration": ""
+    },
+    {
+     "position": "A5",
+     "title": "BMF",
+     "duration": ""
+    },
+    {
+     "position": "B1",
+     "title": "Scorsese Baby Daddy",
+     "duration": ""
+    },
+    {
+     "position": "B2",
+     "title": "Love Me 4 Me",
+     "duration": ""
+    },
+    {
+     "position": "B3",
+     "title": "Chill Baby",
+     "duration": ""
+    },
+    {
+     "position": "B4",
+     "title": "My Turn",
+     "duration": ""
+    },
+    {
+     "position": "B5",
+     "title": "Crybaby",
+     "duration": ""
+    },
+    {
+     "position": "C1",
+     "title": "Kitchen",
+     "duration": ""
+    },
+    {
+     "position": "C2",
+     "title": "Get Behind Me (Interlude)",
+     "duration": ""
+    },
+    {
+     "position": "C3",
+     "title": "Drive",
+     "duration": ""
+    },
+    {
+     "position": "C4",
+     "title": "Another Life",
+     "duration": ""
+    },
+    {
+     "position": "C5",
+     "title": "Saturn",
+     "duration": ""
+    },
+    {
+     "position": "D1",
+     "title": "Joni",
+     "duration": ""
+    },
+    {
+     "position": "D2",
+     "title": "Take You Down",
+     "duration": ""
+    },
+    {
+     "position": "D3",
+     "title": "Open Arms (Just SZA)",
+     "duration": ""
+    },
+    {
+     "position": "D4",
+     "title": "PSA",
+     "duration": ""
+    },
+    {
+     "position": "E1",
+     "title": "SOS",
+     "duration": ""
+    },
+    {
+     "position": "E2",
+     "title": "Kill Bill",
+     "duration": ""
+    },
+    {
+     "position": "E3",
+     "title": "Seek & Destroy",
+     "duration": ""
+    },
+    {
+     "position": "E4",
+     "title": "Low",
+     "duration": ""
+    },
+    {
+     "position": "E5",
+     "title": "Love Language",
+     "duration": ""
+    },
+    {
+     "position": "E6",
+     "title": "Blind",
+     "duration": ""
+    },
+    {
+     "position": "F1",
+     "title": "Used",
+     "duration": ""
+    },
+    {
+     "position": "F2",
+     "title": "Snooze",
+     "duration": ""
+    },
+    {
+     "position": "F3",
+     "title": "Notice Me",
+     "duration": ""
+    },
+    {
+     "position": "F4",
+     "title": "Gone Girl",
+     "duration": ""
+    },
+    {
+     "position": "F5",
+     "title": "Smoking On My Ex Pack",
+     "duration": ""
+    },
+    {
+     "position": "F6",
+     "title": "Ghost In The Machine",
+     "duration": ""
+    },
+    {
+     "position": "G1",
+     "title": "F2F",
+     "duration": ""
+    },
+    {
+     "position": "G2",
+     "title": "Nobody Gets Me",
+     "duration": ""
+    },
+    {
+     "position": "G3",
+     "title": "Conceited",
+     "duration": ""
+    },
+    {
+     "position": "G4",
+     "title": "Special",
+     "duration": ""
+    },
+    {
+     "position": "G5",
+     "title": "Too Late",
+     "duration": ""
+    },
+    {
+     "position": "G6",
+     "title": "Far",
+     "duration": ""
+    },
+    {
+     "position": "H1",
+     "title": "Shirt",
+     "duration": ""
+    },
+    {
+     "position": "H2",
+     "title": "Open Arms",
+     "duration": ""
+    },
+    {
+     "position": "H3",
+     "title": "I Hate U",
+     "duration": ""
+    },
+    {
+     "position": "H4",
+     "title": "Good Days",
+     "duration": ""
+    },
+    {
+     "position": "H5",
+     "title": "Forgiveless",
+     "duration": ""
+    }
+   ],
+   "country": "US",
+   "released": "Jun 2025",
+   "uri": "https://www.discogs.com/release/34285957-SZA-2-SOS-Deluxe-Lana"
+  },
+  {
+   "id": 22978313,
+   "artist": "Glass Animals With, Albert Hammond Jr.",
+   "title": "I Don't Wanna Talk (I Just Wanna Dance)",
+   "year": 2022,
+   "label": "Wolf Tone Records",
+   "catno": "4529287",
+   "formatText": "",
+   "descriptions": [
+    "12\"",
+    "45 RPM",
+    "Record Store Day",
+    "Limited Edition",
+    "Numbered",
+    "Picture Disc"
+   ],
+   "genres": [
+    "Electronic",
+    "Pop"
+   ],
+   "styles": [
+    "Synth-pop"
+   ],
+   "cover": "covers/22978313.jpg",
+   "signed": false,
+   "notes": "",
+   "rating": 5,
+   "added": "2026-07-18T18:27:48-07:00",
+   "tracklist": [
+    {
+     "position": "A",
+     "title": "I Don't Wanna Talk (I Just Wanna Dance)",
+     "duration": "3:15"
+    },
+    {
+     "position": "B",
+     "title": "I Don't Wanna Talk (I Just Wanna Dance)",
+     "duration": "3:15"
+    }
+   ],
+   "country": "UK, Europe & US",
+   "released": "23 Apr 2022",
+   "uri": "https://www.discogs.com/release/22978313-Glass-Animals-With-Albert-Hammond-Jr-I-Dont-Wanna-Talk-I-Just-Wanna-Dance"
+  },
+  {
+   "id": 16021477,
+   "artist": "LANY",
+   "title": "mama's boy",
+   "year": 2020,
+   "label": "Polydor",
+   "catno": "736744",
+   "formatText": "Silver",
+   "descriptions": [
+    "2×Vinyl",
+    "LP",
+    "Album",
+    "Limited Edition"
+   ],
+   "genres": [
+    "Electronic",
+    "Pop"
+   ],
+   "styles": [
+    "Ambient",
+    "Indie Pop"
+   ],
+   "cover": "covers/16021477.jpg",
+   "signed": true,
+   "notes": "Signed on Cover",
+   "rating": 0,
+   "added": "2026-07-12T18:17:31-07:00",
+   "tracklist": [
+    {
+     "position": "1",
+     "title": "You!",
+     "duration": "4:34"
+    },
+    {
+     "position": "2",
+     "title": "Cowboy In LA",
+     "duration": "3:34"
+    },
+    {
+     "position": "3",
+     "title": "Heart Won't Let Me",
+     "duration": "3:20"
+    },
+    {
+     "position": "4",
+     "title": "If This Is The Last Time",
+     "duration": "3:24"
+    },
+    {
+     "position": "5",
+     "title": "I Still Talk To Jesus",
+     "duration": "4:16"
+    },
+    {
+     "position": "6",
+     "title": "Paper",
+     "duration": "4:04"
+    },
+    {
+     "position": "7",
+     "title": "Good Guys",
+     "duration": "3:45"
+    },
+    {
+     "position": "8",
+     "title": "Sharing You",
+     "duration": "3:29"
+    },
+    {
+     "position": "9",
+     "title": "Bad New",
+     "duration": "3:31"
+    },
+    {
+     "position": "10",
+     "title": "When You're Drunk",
+     "duration": "3:32"
+    },
+    {
+     "position": "11",
+     "title": "anything 4 u",
+     "duration": "3:15"
+    },
+    {
+     "position": "12",
+     "title": "Sad",
+     "duration": "3:20"
+    },
+    {
+     "position": "13",
+     "title": "(What I Wish Just One Person Would Say To Me)",
+     "duration": "3:34"
+    },
+    {
+     "position": "14",
+     "title": "Nobody Else",
+     "duration": "3:17"
+    }
+   ],
+   "country": "US",
+   "released": "2020",
+   "uri": "https://www.discogs.com/release/16021477-LANY-2-mamas-boy"
+  },
+  {
+   "id": 37127778,
+   "artist": "Wolf Alice",
+   "title": "Play It Out (Live)",
+   "year": 2026,
+   "label": "RCA",
+   "catno": "19958403437",
+   "formatText": "Fixed Centre Hole",
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Record Store Day",
+    "Single",
+    "Limited Edition",
+    "Stereo"
+   ],
+   "genres": [
+    "Rock"
+   ],
+   "styles": [
+    "Indie Rock",
+    "Alternative Rock"
+   ],
+   "cover": "covers/37127778.jpg",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-06-29T11:06:01-07:00",
+   "tracklist": [
+    {
+     "position": "A",
+     "title": "Play It Out (Live)",
+     "duration": "3:58"
+    },
+    {
+     "position": "B",
+     "title": "Midnight Song (Live)",
+     "duration": "3:37"
+    }
+   ],
+   "country": "USA & Canada",
+   "released": "18 Apr 2026",
+   "uri": "https://www.discogs.com/release/37127778-Wolf-Alice-Play-It-Out-Live"
+  },
+  {
+   "id": 29358349,
+   "artist": "The 1975",
+   "title": "Medicine",
+   "year": 2023,
+   "label": "Dirty Hit",
+   "catno": "DH00100",
+   "formatText": "Orange [Opaque]",
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single",
+    "Reissue"
+   ],
+   "genres": [
+    "Rock"
+   ],
+   "styles": [
+    "Alternative Rock",
+    "Indie Rock",
+    "Pop Rock"
+   ],
+   "cover": "covers/29358349.jpg",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-06-29T11:05:02-07:00",
+   "tracklist": [
+    {
+     "position": "A",
+     "title": "Medicine",
+     "duration": ""
+    },
+    {
+     "position": "B",
+     "title": "Medicine (Reprise)",
+     "duration": ""
+    }
+   ],
+   "country": "UK",
+   "released": "22 Dec 2023",
+   "uri": "https://www.discogs.com/release/29358349-The-1975-Medicine"
+  },
+  {
+   "id": 37113360,
+   "artist": "Charli XCX",
+   "title": "Party 4 U",
+   "year": 2026,
+   "label": "Atlantic",
+   "catno": "5026854087580",
+   "formatText": "Ultra Clear",
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single Sided",
+    "Record Store Day",
+    "Single",
+    "Etched"
+   ],
+   "genres": [
+    "Pop"
+   ],
+   "styles": [],
+   "cover": "covers/37113360.jpg",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-06-29T11:04:28-07:00",
+   "tracklist": [
+    {
+     "position": "A",
+     "title": "Party 4 U",
+     "duration": ""
+    }
+   ],
+   "country": "US",
+   "released": "18 Apr 2026",
+   "uri": "https://www.discogs.com/release/37113360-Charli-XCX-Party-4-U"
+  },
+  {
+   "id": 9415336,
+   "artist": "The 1975",
+   "title": "Milk",
+   "year": 2016,
+   "label": "Dirty Hit",
+   "catno": "DH00160",
+   "formatText": "White",
+   "descriptions": [
+    "7\"",
+    "Single"
+   ],
+   "genres": [
+    "Pop"
+   ],
+   "styles": [
+    "Indie Pop"
+   ],
+   "cover": "covers/9415336.jpg",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-06-28T23:33:59-07:00",
+   "tracklist": [
+    {
+     "position": "A",
+     "title": "Milk",
+     "duration": "2:12"
+    },
+    {
+     "position": "B",
+     "title": "Milk",
+     "duration": "2:12"
+    }
+   ],
+   "country": "UK",
+   "released": "26 Nov 2016",
+   "uri": "https://www.discogs.com/release/9415336-The-1975-Milk"
+  },
+  {
+   "id": 32204487,
+   "artist": "Olivia Rodrigo",
+   "title": "Can't Catch Me Now",
+   "year": 2024,
+   "label": "Geffen Records",
+   "catno": "602458598315",
+   "formatText": "Maroon",
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single Sided",
+    "Single",
+    "Etched",
+    "Limited Edition",
+    "Reissue",
+    "Repress"
+   ],
+   "genres": [
+    "Pop",
+    "Stage & Screen"
+   ],
+   "styles": [
+    "Soundtrack"
+   ],
+   "cover": "covers/32204487.jpg",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-06-28T23:33:23-07:00",
+   "tracklist": [
+    {
+     "position": "A",
+     "title": "Can't Catch Me Now",
+     "duration": ""
+    }
+   ],
+   "country": "USA & Europe",
+   "released": "Nov 2024",
+   "uri": "https://www.discogs.com/release/32204487-Olivia-Rodrigo-Cant-Catch-Me-Now"
+  },
+  {
+   "id": 12726351,
+   "artist": "Cigarettes After Sex",
+   "title": "Crush",
+   "year": 2018,
+   "label": "Partisan Records",
+   "catno": "PTKF1150-7",
+   "formatText": "",
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Stereo"
+   ],
+   "genres": [
+    "Pop"
+   ],
+   "styles": [
+    "Indie Pop",
+    "Vocal"
+   ],
+   "cover": "covers/12726351.jpg",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-06-28T23:33:04-07:00",
+   "tracklist": [
+    {
+     "position": "A",
+     "title": "Crush",
+     "duration": ""
+    },
+    {
+     "position": "B",
+     "title": "Sesame Syrup",
+     "duration": ""
+    }
+   ],
+   "country": "USA & Europe",
+   "released": "2018",
+   "uri": "https://www.discogs.com/release/12726351-Cigarettes-After-Sex-Crush"
+  },
+  {
+   "id": 32710929,
+   "artist": "Cigarettes After Sex",
+   "title": "Affection",
+   "year": 0,
+   "label": "Spanish Prayers",
+   "catno": "SP-002",
+   "formatText": "",
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single",
+    "Repress"
+   ],
+   "genres": [
+    "Rock"
+   ],
+   "styles": [
+    "Post-Punk",
+    "Goth Rock",
+    "New Wave"
+   ],
+   "cover": "covers/32710929.jpg",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-06-28T23:32:44-07:00",
+   "tracklist": [
+    {
+     "position": "A",
+     "title": "Affection",
+     "duration": "5:11"
+    },
+    {
+     "position": "B",
+     "title": "Keep On Loving You",
+     "duration": "3:53"
+    }
+   ],
+   "country": "UK, Europe & US",
+   "released": "",
+   "uri": "https://www.discogs.com/release/32710929-Cigarettes-After-Sex-Affection"
+  },
+  {
+   "id": 31301713,
+   "artist": "Jeremy Zucker, Chelsea Cutler",
+   "title": "You Were Good To Me / This Is How You Fall In Love",
+   "year": 0,
+   "label": "Mercury",
+   "catno": "none",
+   "formatText": "Green",
+   "descriptions": [
+    "7\"",
+    "45 RPM"
+   ],
+   "genres": [
+    "Pop",
+    "Folk, World, & Country"
+   ],
+   "styles": [],
+   "cover": "covers/31301713.jpg",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-06-28T23:31:42-07:00",
+   "tracklist": [
+    {
+     "position": "A",
+     "title": "You Were Good To Me",
+     "duration": "3:39"
+    },
+    {
+     "position": "B",
+     "title": "This Is How You Fall In Love",
+     "duration": "2:54"
+    }
+   ],
+   "country": "US",
+   "released": "",
+   "uri": "https://www.discogs.com/release/31301713-Jeremy-Zucker-Chelsea-Cutler-You-Were-Good-To-Me-This-Is-How-You-Fall-In-Love"
+  },
+  {
+   "id": 31538098,
+   "artist": "Sabrina Carpenter",
+   "title": "Please Please Please",
+   "year": 2024,
+   "label": "Island Records",
+   "catno": "602465995091",
+   "formatText": "Glow In The Dark [Day Glow]",
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single"
+   ],
+   "genres": [
+    "Pop"
+   ],
+   "styles": [],
+   "cover": "covers/31538098.jpg",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-06-28T23:31:27-07:00",
+   "tracklist": [
+    {
+     "position": "A",
+     "title": "Please Please Please",
+     "duration": "3:06"
+    },
+    {
+     "position": "B",
+     "title": "Please Please Please (Acoustic Version)",
+     "duration": "3:01"
+    }
+   ],
+   "country": "USA & Europe",
+   "released": "23 Aug 2024",
+   "uri": "https://www.discogs.com/release/31538098-Sabrina-Carpenter-Please-Please-Please"
+  },
+  {
+   "id": 10280962,
+   "artist": "The 1975",
+   "title": "Loving Someone / Somebody Else",
+   "year": 2017,
+   "label": "Dirty Hit",
+   "catno": "DH00163",
+   "formatText": "",
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single"
+   ],
+   "genres": [
+    "Pop"
+   ],
+   "styles": [],
+   "cover": "covers/10280962.jpg",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-06-28T23:31:06-07:00",
+   "tracklist": [
+    {
+     "position": "A",
+     "title": "Loving Someone",
+     "duration": ""
+    },
+    {
+     "position": "B",
+     "title": "Somebody Else",
+     "duration": ""
+    }
+   ],
+   "country": "UK",
+   "released": "11 May 2017",
+   "uri": "https://www.discogs.com/release/10280962-The-1975-Loving-Someone-Somebody-Else"
+  },
+  {
+   "id": 33666705,
+   "artist": "Taylor Swift Featuring, Post Malone",
+   "title": "Fortnight",
+   "year": 2025,
+   "label": "Republic Records",
+   "catno": "00602475825326",
+   "formatText": "White",
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Record Store Day",
+    "Single"
+   ],
+   "genres": [
+    "Electronic",
+    "Pop"
+   ],
+   "styles": [
+    "Synth-pop",
+    "Indie Pop",
+    "Dance-pop"
+   ],
+   "cover": "covers/33666705.jpg",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-06-28T23:30:48-07:00",
+   "tracklist": [
+    {
+     "position": "A",
+     "title": "Fortnight",
+     "duration": ""
+    },
+    {
+     "position": "B",
+     "title": "Fortnight (Blond:ish Remix)",
+     "duration": ""
+    }
+   ],
+   "country": "US",
+   "released": "12 Apr 2025",
+   "uri": "https://www.discogs.com/release/33666705-Taylor-Swift-Featuring-Post-Malone-Fortnight"
+  },
+  {
+   "id": 7815717,
+   "artist": "The 1975",
+   "title": "Fallingforyou",
+   "year": 2015,
+   "label": "Dirty Hit",
+   "catno": "DH00110",
+   "formatText": "Transparent ",
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single",
+    "Repress"
+   ],
+   "genres": [
+    "Rock"
+   ],
+   "styles": [
+    "Indie Rock"
+   ],
+   "cover": "covers/7815717.jpg",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-06-28T23:30:22-07:00",
+   "tracklist": [
+    {
+     "position": "A",
+     "title": "Fallingforyou",
+     "duration": "4:00"
+    },
+    {
+     "position": "B",
+     "title": "Haunt // Bed",
+     "duration": "5:05"
+    }
+   ],
+   "country": "UK",
+   "released": "28 Nov 2015",
+   "uri": "https://www.discogs.com/release/7815717-The-1975-Fallingforyou"
+  },
+  {
+   "id": 29183506,
+   "artist": "The 1975",
+   "title": "Live From Real World Studios ",
+   "year": 2023,
+   "label": "Dirty Hit",
+   "catno": "DH01791",
+   "formatText": "White",
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single"
+   ],
+   "genres": [
+    "Rock",
+    "Pop"
+   ],
+   "styles": [
+    "Indie Rock",
+    "Soft Rock"
+   ],
+   "cover": "covers/29183506.jpg",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-06-28T23:29:54-07:00",
+   "tracklist": [
+    {
+     "position": "A",
+     "title": "All I Need To Hear",
+     "duration": "3:23"
+    },
+    {
+     "position": "B",
+     "title": "I Like America & America Likes Me",
+     "duration": "3:44"
+    }
+   ],
+   "country": "UK",
+   "released": "05 Dec 2023",
+   "uri": "https://www.discogs.com/release/29183506-The-1975-Live-From-Real-World-Studios-"
+  },
+  {
+   "id": 31761569,
+   "artist": "Knox",
+   "title": "Not The 1975 / Change Your Mind",
+   "year": 2024,
+   "label": "Atlantic",
+   "catno": "none",
+   "formatText": "Green (Spring)",
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single"
+   ],
+   "genres": [
+    "Pop"
+   ],
+   "styles": [
+    "Indie Pop"
+   ],
+   "cover": "covers/31761569.jpg",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-06-28T23:29:27-07:00",
+   "tracklist": [
+    {
+     "position": "A",
+     "title": "Not The 1975",
+     "duration": ""
+    },
+    {
+     "position": "B",
+     "title": "Change Your Mind",
+     "duration": ""
+    }
+   ],
+   "country": "US",
+   "released": "2024",
+   "uri": "https://www.discogs.com/release/31761569-Knox-30-Not-The-1975-Change-Your-Mind"
+  },
+  {
+   "id": 31785263,
+   "artist": "Olivia Rodrigo",
+   "title": "Bad Idea Right?",
+   "year": 2024,
+   "label": "Geffen Records",
+   "catno": "602475027614",
+   "formatText": "Blue Translucent [Light Blue]",
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single",
+    "Limited Edition",
+    "Reissue",
+    "Repress"
+   ],
+   "genres": [
+    "Rock",
+    "Pop"
+   ],
+   "styles": [
+    "Power Pop",
+    "Garage Rock",
+    "Pop Rock"
+   ],
+   "cover": "covers/31785263.jpg",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-06-28T23:29:00-07:00",
+   "tracklist": [
+    {
+     "position": "A",
+     "title": "Bad Idea Right? ",
+     "duration": "3:03"
+    },
+    {
+     "position": "B",
+     "title": "Bad Idea Right? (Demo)",
+     "duration": "0:59"
+    }
+   ],
+   "country": "US",
+   "released": "20 Sep 2024",
+   "uri": "https://www.discogs.com/release/31785263-Olivia-Rodrigo-Bad-Idea-Right"
+  },
+  {
+   "id": 29353852,
+   "artist": "Lorde",
+   "title": "Pure Heroine",
+   "year": 2023,
+   "label": "Lava",
+   "catno": "B0019254-01",
+   "formatText": "Vantiva Pressing",
+   "descriptions": [
+    "LP",
+    "Album",
+    "Reissue",
+    "Stereo"
+   ],
+   "genres": [
+    "Pop"
+   ],
+   "styles": [
+    "Indie Pop",
+    "Synth-pop",
+    "Alt-Pop"
+   ],
+   "cover": "covers/29353852.jpg",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-06-28T23:26:51-07:00",
+   "tracklist": [
+    {
+     "position": "A1",
+     "title": "Tennis Court",
+     "duration": ""
+    },
+    {
+     "position": "A2",
+     "title": "400 Lux",
+     "duration": ""
+    },
+    {
+     "position": "A3",
+     "title": "Royals",
+     "duration": ""
+    },
+    {
+     "position": "A4",
+     "title": "Ribs",
+     "duration": ""
+    },
+    {
+     "position": "A5",
+     "title": "Buzzcut Season",
+     "duration": ""
+    },
+    {
+     "position": "B1",
+     "title": "Team",
+     "duration": ""
+    },
+    {
+     "position": "B2",
+     "title": "Glory And Gore",
+     "duration": ""
+    },
+    {
+     "position": "B3",
+     "title": "Still Sane",
+     "duration": ""
+    },
+    {
+     "position": "B4",
+     "title": "White Teeth Teens",
+     "duration": ""
+    },
+    {
+     "position": "B5",
+     "title": "A World Alone",
+     "duration": ""
+    }
+   ],
+   "country": "US",
+   "released": "2023",
+   "uri": "https://www.discogs.com/release/29353852-Lorde-Pure-Heroine"
+  },
+  {
+   "id": 9806166,
+   "artist": "The 1975",
+   "title": "The 1975",
+   "year": 2014,
+   "label": "Interscope Records",
+   "catno": "3740515",
+   "formatText": "Clear",
+   "descriptions": [
+    "2×Vinyl",
+    "LP",
+    "Album"
+   ],
+   "genres": [
+    "Rock",
+    "Pop"
+   ],
+   "styles": [
+    "Alternative Rock",
+    "Indie Rock"
+   ],
+   "cover": "covers/9806166.jpg",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-06-28T23:26:23-07:00",
+   "tracklist": [
+    {
+     "position": "A1",
+     "title": "The 1975",
+     "duration": "1:20"
+    },
+    {
+     "position": "A2",
+     "title": "The City",
+     "duration": "3:27"
+    },
+    {
+     "position": "A3",
+     "title": "M.O.N.E.Y.",
+     "duration": "3:37"
+    },
+    {
+     "position": "A4",
+     "title": "Chocolate",
+     "duration": "3:47"
+    },
+    {
+     "position": "B1",
+     "title": "Sex",
+     "duration": "3:27"
+    },
+    {
+     "position": "B2",
+     "title": "Talk!",
+     "duration": "2:48"
+    },
+    {
+     "position": "B3",
+     "title": "An Encounter",
+     "duration": "1:15"
+    },
+    {
+     "position": "B4",
+     "title": "Heart Out",
+     "duration": "3:22"
+    },
+    {
+     "position": "C1",
+     "title": "Settle Down",
+     "duration": "4:00"
+    },
+    {
+     "position": "C2",
+     "title": "Robbers",
+     "duration": "4:15"
+    },
+    {
+     "position": "C3",
+     "title": "Girls",
+     "duration": "4:15"
+    },
+    {
+     "position": "C4",
+     "title": "12",
+     "duration": "1:20"
+    },
+    {
+     "position": "D1",
+     "title": "She Way Out",
+     "duration": "3:59"
+    },
+    {
+     "position": "D2",
+     "title": "Menswear",
+     "duration": "3:27"
+    },
+    {
+     "position": "D3",
+     "title": "Pressure",
+     "duration": "3:41"
+    },
+    {
+     "position": "D4",
+     "title": "Is There Somebody Who Can Watch You",
+     "duration": "2:54"
+    }
+   ],
+   "country": "US",
+   "released": "2014",
+   "uri": "https://www.discogs.com/release/9806166-The-1975-The-1975"
+  },
+  {
+   "id": 29005111,
+   "artist": "The 1975",
+   "title": "At Their Very Best (Madison Square Garden)",
+   "year": 2023,
+   "label": "Dirty Hit",
+   "catno": "DH01802",
+   "formatText": "Clear",
+   "descriptions": [
+    "2×Vinyl",
+    "LP",
+    "Album",
+    "Limited Edition"
+   ],
+   "genres": [
+    "Rock",
+    "Pop",
+    "Stage & Screen"
+   ],
+   "styles": [
+    "Arena Rock",
+    "Indie Pop",
+    "Indie Rock",
+    "Pop Rock"
+   ],
+   "cover": "covers/29005111.jpg",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-06-28T23:25:46-07:00",
+   "tracklist": [
+    {
+     "position": "A1",
+     "title": "The 1975",
+     "duration": "2:24"
+    },
+    {
+     "position": "A2",
+     "title": "Looking For Somebody (To Love)",
+     "duration": "3:36"
+    },
+    {
+     "position": "A3",
+     "title": "Happiness ",
+     "duration": "4:42"
+    },
+    {
+     "position": "A4",
+     "title": "Part Of The Band",
+     "duration": "4:17"
+    },
+    {
+     "position": "A5",
+     "title": "Oh Caroline",
+     "duration": "3:45"
+    },
+    {
+     "position": "A6",
+     "title": "I’m In Love With You",
+     "duration": "4:25"
+    },
+    {
+     "position": "A7",
+     "title": "All I Need To Hear",
+     "duration": "3:28"
+    },
+    {
+     "position": "B1",
+     "title": "Roadkill",
+     "duration": "3:04"
+    },
+    {
+     "position": "B2",
+     "title": "Fallingforyou",
+     "duration": "4:01"
+    },
+    {
+     "position": "B3",
+     "title": "I Like America & America Likes Me",
+     "duration": "5:01"
+    },
+    {
+     "position": "B4",
+     "title": "About You",
+     "duration": "5:28"
+    },
+    {
+     "position": "B5",
+     "title": "When We Are Together",
+     "duration": "6:01"
+    },
+    {
+     "position": "C1",
+     "title": "If You’re Too Shy (Let Me Know)",
+     "duration": "4:34"
+    },
+    {
+     "position": "C2",
+     "title": "Tootimetootimetootime",
+     "duration": "3:48"
+    },
+    {
+     "position": "C3",
+     "title": "Me & You Together Song",
+     "duration": "3:36"
+    },
+    {
+     "position": "C4",
+     "title": "It’s Not Living (If It’s Not With You)",
+     "duration": "4:14"
+    },
+    {
+     "position": "C5",
+     "title": "Paris",
+     "duration": "5:01"
+    },
+    {
+     "position": "C6",
+     "title": "Robbers",
+     "duration": "6:12"
+    },
+    {
+     "position": "D1",
+     "title": "Somebody Else",
+     "duration": "5:34"
+    },
+    {
+     "position": "D2",
+     "title": "I Always Wanna Die (Sometimes)",
+     "duration": "5:25"
+    },
+    {
+     "position": "D3",
+     "title": "Love It If We Made It",
+     "duration": "4:16"
+    },
+    {
+     "position": "D4",
+     "title": "The Sound",
+     "duration": "4:30"
+    },
+    {
+     "position": "D5",
+     "title": "Sex",
+     "duration": "3:39"
+    },
+    {
+     "position": "D6",
+     "title": "Give Yourself A Try",
+     "duration": "6:08"
+    }
+   ],
+   "country": "Worldwide",
+   "released": "24 Nov 2023",
+   "uri": "https://www.discogs.com/release/29005111-The-1975-At-Their-Very-Best-Madison-Square-Garden"
+  },
+  {
+   "id": 24821324,
+   "artist": "The 1975",
+   "title": "Being Funny In A Foreign Language",
+   "year": 2022,
+   "label": "Dirty Hit",
+   "catno": "DH01501",
+   "formatText": "Transparent Blue",
+   "descriptions": [
+    "LP",
+    "Album",
+    "Limited Edition"
+   ],
+   "genres": [
+    "Rock",
+    "Pop"
+   ],
+   "styles": [
+    "Indie Pop",
+    "Pop Rock"
+   ],
+   "cover": "covers/24821324.jpg",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-06-28T23:25:17-07:00",
+   "tracklist": [
+    {
+     "position": "A1",
+     "title": "The 1975",
+     "duration": "4:11"
+    },
+    {
+     "position": "A2",
+     "title": "Happiness",
+     "duration": "5:04"
+    },
+    {
+     "position": "A3",
+     "title": "Looking For Somebody (To Love) ",
+     "duration": "2:59"
+    },
+    {
+     "position": "A4",
+     "title": "Part of the Band ",
+     "duration": "4:20"
+    },
+    {
+     "position": "A5",
+     "title": "Oh Caroline",
+     "duration": "3:25"
+    },
+    {
+     "position": "B1",
+     "title": "I’m In Love With You ",
+     "duration": "4:23"
+    },
+    {
+     "position": "B2",
+     "title": "All I Need To Hear ",
+     "duration": "3:31"
+    },
+    {
+     "position": "B3",
+     "title": "Wintering ",
+     "duration": "2:46"
+    },
+    {
+     "position": "B4",
+     "title": "Human Too",
+     "duration": "3:44"
+    },
+    {
+     "position": "B5",
+     "title": "About You ",
+     "duration": "5:27"
+    },
+    {
+     "position": "B6",
+     "title": "When We Are Together ",
+     "duration": "3:37"
+    }
+   ],
+   "country": "UK & Ireland",
+   "released": "14 Oct 2022",
+   "uri": "https://www.discogs.com/release/24821324-The-1975-Being-Funny-In-A-Foreign-Language"
+  },
+  {
+   "id": 11256175,
+   "artist": "Taylor Swift",
+   "title": "Reputation",
+   "year": 2017,
+   "label": "Big Machine Records",
+   "catno": "BMRCO0600F",
+   "formatText": "",
+   "descriptions": [
+    "2×Vinyl",
+    "LP",
+    "Album",
+    "Picture Disc"
+   ],
+   "genres": [
+    "Electronic",
+    "Pop"
+   ],
+   "styles": [
+    "Dance-pop",
+    "Synth-pop",
+    "Vocal"
+   ],
+   "cover": "covers/11256175.jpg",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-06-28T23:21:33-07:00",
+   "tracklist": [
+    {
+     "position": "A1",
+     "title": "...Ready For It?",
+     "duration": ""
+    },
+    {
+     "position": "A2",
+     "title": "End Game ",
+     "duration": ""
+    },
+    {
+     "position": "A3",
+     "title": "I Did Something Bad",
+     "duration": ""
+    },
+    {
+     "position": "A4",
+     "title": "Don't Blame Me",
+     "duration": ""
+    },
+    {
+     "position": "B5",
+     "title": "Delicate",
+     "duration": ""
+    },
+    {
+     "position": "B6",
+     "title": "Look What You Made Me Do",
+     "duration": ""
+    },
+    {
+     "position": "B7",
+     "title": "So It Goes...",
+     "duration": ""
+    },
+    {
+     "position": "B8",
+     "title": "Gorgeous",
+     "duration": ""
+    },
+    {
+     "position": "C9",
+     "title": "Getaway Car ",
+     "duration": ""
+    },
+    {
+     "position": "C10",
+     "title": "King Of My Heart",
+     "duration": ""
+    },
+    {
+     "position": "C11",
+     "title": "Dancing With Our Hands Tied",
+     "duration": ""
+    },
+    {
+     "position": "C12",
+     "title": "Dress",
+     "duration": ""
+    },
+    {
+     "position": "D13",
+     "title": "This Is Why We Can't Have Nice Things",
+     "duration": ""
+    },
+    {
+     "position": "D14",
+     "title": "Call It What You Want",
+     "duration": ""
+    },
+    {
+     "position": "D15",
+     "title": "New Year’s Day",
+     "duration": ""
+    }
+   ],
+   "country": "USA & Europe",
+   "released": "08 Dec 2017",
+   "uri": "https://www.discogs.com/release/11256175-Taylor-Swift-Reputation"
+  },
+  {
+   "id": 12802829,
+   "artist": "The 1975",
+   "title": "A Brief Inquiry Into Online Relationships",
+   "year": 2018,
+   "label": "Interscope Records",
+   "catno": "B0029122-01",
+   "formatText": "",
+   "descriptions": [
+    "2×Vinyl",
+    "LP",
+    "Album"
+   ],
+   "genres": [
+    "Electronic",
+    "Rock",
+    "Pop"
+   ],
+   "styles": [
+    "Alternative Rock",
+    "Britpop",
+    "Synth-pop",
+    "Experimental"
+   ],
+   "cover": "covers/12802829.jpg",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-06-28T23:20:46-07:00",
+   "tracklist": [
+    {
+     "position": "A1",
+     "title": "The 1975",
+     "duration": "1:34"
+    },
+    {
+     "position": "A2",
+     "title": "Give Yourself A Try",
+     "duration": "3:17"
+    },
+    {
+     "position": "A3",
+     "title": "TOOTIMETOOTIMETOOTIME",
+     "duration": "3:28"
+    },
+    {
+     "position": "A4",
+     "title": "How To Draw / Petrichor",
+     "duration": "5:49"
+    },
+    {
+     "position": "B1",
+     "title": "Love It If We Made It",
+     "duration": "4:13"
+    },
+    {
+     "position": "B2",
+     "title": "Be My Mistake",
+     "duration": "4:16"
+    },
+    {
+     "position": "B3",
+     "title": "Sincerity Is Scary",
+     "duration": "3:45"
+    },
+    {
+     "position": "B4",
+     "title": "I Like America & America Likes Me",
+     "duration": "3:26"
+    },
+    {
+     "position": "C1",
+     "title": "The Man Who Married A Robot / Love Theme",
+     "duration": "3:33"
+    },
+    {
+     "position": "C2",
+     "title": "Inside Your Mind",
+     "duration": "3:50"
+    },
+    {
+     "position": "C3",
+     "title": "It's Not Living (If It's Not With You)",
+     "duration": "4:08"
+    },
+    {
+     "position": "C4",
+     "title": "Surrounded By Heads And Bodies",
+     "duration": "3:56"
+    },
+    {
+     "position": "D1",
+     "title": "Mine",
+     "duration": "4:06"
+    },
+    {
+     "position": "D2",
+     "title": "I Couldn't Be More In Love",
+     "duration": "3:51"
+    },
+    {
+     "position": "D3",
+     "title": "I Always Wanna Die (Sometimes)",
+     "duration": "5:14"
+    }
+   ],
+   "country": "US",
+   "released": "30 Nov 2018",
+   "uri": "https://www.discogs.com/release/12802829-The-1975-A-Brief-Inquiry-Into-Online-Relationships"
+  },
+  {
+   "id": 17004009,
+   "artist": "Ashnikko",
+   "title": "Demidevil",
+   "year": 2021,
+   "label": "Parlophone",
+   "catno": "0190295193218",
+   "formatText": "Blue",
+   "descriptions": [
+    "LP",
+    "Mixtape"
+   ],
+   "genres": [
+    "Hip Hop",
+    "Pop"
+   ],
+   "styles": [],
+   "cover": "covers/17004009.jpg",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-06-28T23:19:11-07:00",
+   "tracklist": [
+    {
+     "position": "A1",
+     "title": "Daisy",
+     "duration": "2:26"
+    },
+    {
+     "position": "A2",
+     "title": "Toxic",
+     "duration": "2:42"
+    },
+    {
+     "position": "A3",
+     "title": "Deal With It",
+     "duration": "3:11"
+    },
+    {
+     "position": "A4",
+     "title": "Slumber Party",
+     "duration": "2:58"
+    },
+    {
+     "position": "A5",
+     "title": "Drunk With My Friends",
+     "duration": "2:08"
+    },
+    {
+     "position": "A6",
+     "title": "Little Boy",
+     "duration": "2:52"
+    },
+    {
+     "position": "B1",
+     "title": "Cry",
+     "duration": "2:06"
+    },
+    {
+     "position": "B2",
+     "title": "L8r Boi",
+     "duration": "2:23"
+    },
+    {
+     "position": "B3",
+     "title": "Good While It Lasted",
+     "duration": "3:02"
+    },
+    {
+     "position": "B4",
+     "title": "Clitoris! The Musical",
+     "duration": "1:36"
+    }
+   ],
+   "country": "USA & Europe",
+   "released": "15 Jan 2021",
+   "uri": "https://www.discogs.com/release/17004009-Ashnikko-Demidevil"
+  },
+  {
+   "id": 27324762,
+   "artist": "The Midnight",
+   "title": "Kids",
+   "year": 2022,
+   "label": "Not On Label (The Midnight (2) Self-released)",
+   "catno": "MDNT004",
+   "formatText": "Magenta Transparent",
+   "descriptions": [
+    "LP",
+    "Album",
+    "Reissue"
+   ],
+   "genres": [
+    "Electronic"
+   ],
+   "styles": [
+    "Synthwave",
+    "Synth-pop"
+   ],
+   "cover": "covers/27324762.jpg",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-06-28T23:18:41-07:00",
+   "tracklist": [
+    {
+     "position": "A1",
+     "title": "Youth",
+     "duration": ""
+    },
+    {
+     "position": "A2",
+     "title": "Wave",
+     "duration": ""
+    },
+    {
+     "position": "A3",
+     "title": "Kids (Prelude)",
+     "duration": ""
+    },
+    {
+     "position": "A4",
+     "title": "Lost Boy",
+     "duration": ""
+    },
+    {
+     "position": "B1",
+     "title": "Saturday Mornings (Interlude)",
+     "duration": ""
+    },
+    {
+     "position": "B2",
+     "title": "Explorers",
+     "duration": ""
+    },
+    {
+     "position": "B3",
+     "title": "America 2",
+     "duration": ""
+    },
+    {
+     "position": "B4",
+     "title": "Arcade Dreams",
+     "duration": ""
+    },
+    {
+     "position": "B5",
+     "title": "Kids (Reprise)",
+     "duration": ""
+    }
+   ],
+   "country": "US",
+   "released": "2022",
+   "uri": "https://www.discogs.com/release/27324762-The-Midnight-2-Kids"
+  },
+  {
+   "id": 30444731,
+   "artist": "Taylor Swift",
+   "title": "The Tortured Poets Department",
+   "year": 2024,
+   "label": "Republic Records",
+   "catno": "602458933314",
+   "formatText": "White [Ghosted White], \"The Manuscript\", Vantiva Pressing",
+   "descriptions": [
+    "2×Vinyl",
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "genres": [
+    "Pop"
+   ],
+   "styles": [
+    "Ballad"
+   ],
+   "cover": "covers/30444731.jpg",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-06-28T23:17:11-07:00",
+   "tracklist": [
+    {
+     "position": "A1",
+     "title": "Fortnight",
+     "duration": ""
+    },
+    {
+     "position": "A2",
+     "title": "The Tortured Poets Department",
+     "duration": ""
+    },
+    {
+     "position": "A3",
+     "title": "My Boy Only Breaks His Favorite Toys",
+     "duration": ""
+    },
+    {
+     "position": "A4",
+     "title": "Down Bad",
+     "duration": ""
+    },
+    {
+     "position": "B1",
+     "title": "So Long, London",
+     "duration": ""
+    },
+    {
+     "position": "B2",
+     "title": "But Daddy I Love Him",
+     "duration": ""
+    },
+    {
+     "position": "B3",
+     "title": "Fresh Out The Slammer",
+     "duration": ""
+    },
+    {
+     "position": "B4",
+     "title": "Florida!!!",
+     "duration": ""
+    },
+    {
+     "position": "C1",
+     "title": "Guilty As Sin?",
+     "duration": ""
+    },
+    {
+     "position": "C2",
+     "title": "Who's Afraid Of Little Old Me?",
+     "duration": ""
+    },
+    {
+     "position": "C3",
+     "title": "I Can Fix Him (No Really I Can)",
+     "duration": ""
+    },
+    {
+     "position": "C4",
+     "title": "loml",
+     "duration": ""
+    },
+    {
+     "position": "D1",
+     "title": "I Can Do It With A Broken Heart",
+     "duration": ""
+    },
+    {
+     "position": "D2",
+     "title": "The Smallest Man Who Ever Lived",
+     "duration": ""
+    },
+    {
+     "position": "D3",
+     "title": "The Alchemy",
+     "duration": ""
+    },
+    {
+     "position": "D4",
+     "title": "Clara Bow",
+     "duration": ""
+    },
+    {
+     "position": "D5",
+     "title": "The Manuscript",
+     "duration": ""
+    }
+   ],
+   "country": "US",
+   "released": "19 Apr 2024",
+   "uri": "https://www.discogs.com/release/30444731-Taylor-Swift-The-Tortured-Poets-Department"
+  },
+  {
+   "id": 30725072,
+   "artist": "Sasha Sloan",
+   "title": "Me Again",
+   "year": 2024,
+   "label": "Sue Perb Records",
+   "catno": "00196922862311",
+   "formatText": "White, Signed",
+   "descriptions": [
+    "LP",
+    "Album",
+    "Limited Edition"
+   ],
+   "genres": [
+    "Pop"
+   ],
+   "styles": [
+    "Indie Pop",
+    "Vocal"
+   ],
+   "cover": "covers/30725072.jpg",
+   "signed": true,
+   "notes": "Signed on Cover",
+   "rating": 0,
+   "added": "2026-06-28T23:14:24-07:00",
+   "tracklist": [
+    {
+     "position": "A1",
+     "title": "Me Again",
+     "duration": ""
+    },
+    {
+     "position": "A2",
+     "title": "Cowboys Cry",
+     "duration": ""
+    },
+    {
+     "position": "A3",
+     "title": "Kids",
+     "duration": ""
+    },
+    {
+     "position": "A4",
+     "title": "Glad You Did",
+     "duration": ""
+    },
+    {
+     "position": "A5",
+     "title": "Oxygen Mask",
+     "duration": ""
+    },
+    {
+     "position": "A6",
+     "title": "Highlights",
+     "duration": ""
+    },
+    {
+     "position": "A7",
+     "title": "Falling Out Of Like",
+     "duration": ""
+    },
+    {
+     "position": "B8",
+     "title": "Tiny's Song (Demo)",
+     "duration": ""
+    },
+    {
+     "position": "B9",
+     "title": "Deep",
+     "duration": ""
+    },
+    {
+     "position": "B10",
+     "title": "Only You Can",
+     "duration": ""
+    },
+    {
+     "position": "B11",
+     "title": "Don't Laugh I'll Cry",
+     "duration": ""
+    },
+    {
+     "position": "B12",
+     "title": "Good Enough",
+     "duration": ""
+    },
+    {
+     "position": "B13",
+     "title": "Picked First",
+     "duration": ""
+    }
+   ],
+   "country": "US",
+   "released": "17 May 2024",
+   "uri": "https://www.discogs.com/release/30725072-Sasha-Alex-Sloan-Me-Again"
+  },
+  {
+   "id": 27847812,
+   "artist": "The 1975",
+   "title": "10 Year Anniversary (2012 - 2013)",
+   "year": 2023,
+   "label": "Dirty Hit",
+   "catno": "DH01704",
+   "formatText": "",
+   "descriptions": [
+    "4×Vinyl",
+    "LP",
+    "Compilation",
+    "Deluxe Edition",
+    "Limited Edition"
+   ],
+   "genres": [
+    "Rock",
+    "Pop"
+   ],
+   "styles": [
+    "Indie Rock",
+    "Pop Rock",
+    "Alternative Rock"
+   ],
+   "cover": "covers/27847812.jpg",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-06-28T23:13:21-07:00",
+   "tracklist": [
+    {
+     "position": "A1",
+     "title": "Facedown",
+     "duration": "2:49"
+    },
+    {
+     "position": "A2",
+     "title": "The City (EP Version)",
+     "duration": "3:41"
+    },
+    {
+     "position": "A3",
+     "title": "Antichrist",
+     "duration": "4:42"
+    },
+    {
+     "position": "A4",
+     "title": "Woman",
+     "duration": "3:01"
+    },
+    {
+     "position": "B1",
+     "title": "Intro / Set 3",
+     "duration": "3:08"
+    },
+    {
+     "position": "B2",
+     "title": "Undo",
+     "duration": "4:05"
+    },
+    {
+     "position": "B3",
+     "title": "Sex (EP Version)",
+     "duration": "3:26"
+    },
+    {
+     "position": "C1",
+     "title": "Anobrain ",
+     "duration": "1:54"
+    },
+    {
+     "position": "C2",
+     "title": "Chocolate",
+     "duration": "3:44"
+    },
+    {
+     "position": "C3",
+     "title": "Hnscc ",
+     "duration": "2:31"
+    },
+    {
+     "position": "C4",
+     "title": "Heads.Cars.Bending",
+     "duration": "3:28"
+    },
+    {
+     "position": "C5",
+     "title": "Me",
+     "duration": "4:34"
+    },
+    {
+     "position": "D1",
+     "title": "The City (Single Version)",
+     "duration": "3:44"
+    },
+    {
+     "position": "D2",
+     "title": "Haunt // Bed",
+     "duration": "5:05"
+    },
+    {
+     "position": "D3",
+     "title": "So Far (It’s Alright)",
+     "duration": "4:00"
+    },
+    {
+     "position": "D4",
+     "title": "Fallingforyou ",
+     "duration": "4:00"
+    },
+    {
+     "position": "E1",
+     "title": "The 1975",
+     "duration": "1:20"
+    },
+    {
+     "position": "E2",
+     "title": "The City (Album Version)",
+     "duration": "3:27"
+    },
+    {
+     "position": "E3",
+     "title": "M.O.N.E.Y",
+     "duration": "3:37"
+    },
+    {
+     "position": "E4",
+     "title": "Chocolate",
+     "duration": "3:47"
+    },
+    {
+     "position": "F5",
+     "title": "Sex (Album Version)",
+     "duration": "3:27"
+    },
+    {
+     "position": "F6",
+     "title": "Talk!",
+     "duration": "2:48"
+    },
+    {
+     "position": "F7",
+     "title": "An Encounter",
+     "duration": "1:15"
+    },
+    {
+     "position": "F8",
+     "title": "Heart Out",
+     "duration": "3:22"
+    },
+    {
+     "position": "G9",
+     "title": "Settle Down",
+     "duration": "4:00"
+    },
+    {
+     "position": "G10",
+     "title": "Robbers",
+     "duration": "4:15"
+    },
+    {
+     "position": "G11",
+     "title": "Girls",
+     "duration": "4:15"
+    },
+    {
+     "position": "G12",
+     "title": "12",
+     "duration": "1:20"
+    },
+    {
+     "position": "H13",
+     "title": "She Way Out",
+     "duration": "3:59"
+    },
+    {
+     "position": "H14",
+     "title": "Menswear",
+     "duration": "3:27"
+    },
+    {
+     "position": "H15",
+     "title": "Pressure",
+     "duration": "3:41"
+    },
+    {
+     "position": "H16",
+     "title": "Is There Somebody Who Can Watch You",
+     "duration": "2:54"
+    }
+   ],
+   "country": "Worldwide",
+   "released": "01 Sep 2023",
+   "uri": "https://www.discogs.com/release/27847812-The-1975-10-Year-Anniversary-2012-2013"
+  },
+  {
+   "id": 32696685,
+   "artist": "Ed Sheeran",
+   "title": "+-=÷× (Tour Collection)",
+   "year": 2024,
+   "label": "Gingerbread Man Records",
+   "catno": "5021732492012",
+   "formatText": "Multi Splatter",
+   "descriptions": [
+    "2×Vinyl",
+    "LP",
+    "Compilation",
+    "Limited Edition",
+    "Numbered"
+   ],
+   "genres": [
+    "Hip Hop",
+    "Rock",
+    "Pop"
+   ],
+   "styles": [
+    "Pop Rock"
+   ],
+   "cover": "covers/32696685.jpg",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-06-28T23:12:43-07:00",
+   "tracklist": [
+    {
+     "position": "A1",
+     "title": "The A Team",
+     "duration": "4:18"
+    },
+    {
+     "position": "A2",
+     "title": "Lego House",
+     "duration": "3:05"
+    },
+    {
+     "position": "A3",
+     "title": "Give Me Love",
+     "duration": "8:46"
+    },
+    {
+     "position": "A4",
+     "title": "Sing",
+     "duration": "3:55"
+    },
+    {
+     "position": "A5",
+     "title": "Don't",
+     "duration": "3:40"
+    },
+    {
+     "position": "B1",
+     "title": "Thinking Out Loud",
+     "duration": "4:42"
+    },
+    {
+     "position": "B2",
+     "title": "Bloodstream",
+     "duration": "5:00"
+    },
+    {
+     "position": "B3",
+     "title": "Photograph",
+     "duration": "4:19"
+    },
+    {
+     "position": "B4",
+     "title": "Tenerife Sea",
+     "duration": "4:01"
+    },
+    {
+     "position": "B5",
+     "title": "I See Fire",
+     "duration": "4:59"
+    },
+    {
+     "position": "C1",
+     "title": "Castle On The Hill",
+     "duration": "4:21"
+    },
+    {
+     "position": "C2",
+     "title": "Shape Of You",
+     "duration": "3:51"
+    },
+    {
+     "position": "C3",
+     "title": "Galway Girl",
+     "duration": "2:49"
+    },
+    {
+     "position": "C4",
+     "title": "Perfect",
+     "duration": "4:22"
+    },
+    {
+     "position": "C5",
+     "title": "Happier",
+     "duration": "3:26"
+    },
+    {
+     "position": "C6",
+     "title": "Dive",
+     "duration": "3:57"
+    },
+    {
+     "position": "D1",
+     "title": "I Don't Care",
+     "duration": "3:39"
+    },
+    {
+     "position": "D2",
+     "title": "Beautiful People",
+     "duration": "3:17"
+    },
+    {
+     "position": "D3",
+     "title": "Afterglow",
+     "duration": "3:05"
+    },
+    {
+     "position": "D4",
+     "title": "Bad Habits",
+     "duration": "3:50"
+    },
+    {
+     "position": "D5",
+     "title": "Shivers",
+     "duration": "3:27"
+    },
+    {
+     "position": "D6",
+     "title": "Eyes Closed",
+     "duration": "3:14"
+    }
+   ],
+   "country": "UK",
+   "released": "27 Dec 2024",
+   "uri": "https://www.discogs.com/release/32696685-Ed-Sheeran---Tour-Collection"
+  },
+  {
+   "id": 33471746,
+   "artist": "The Marías",
+   "title": "No One Noticed",
+   "year": 2025,
+   "label": "Nice Life",
+   "catno": "075678601057",
+   "formatText": "Milky Clear",
+   "descriptions": [
+    "10\"",
+    "33 ⅓ RPM",
+    "Maxi-Single"
+   ],
+   "genres": [
+    "Rock",
+    "Pop"
+   ],
+   "styles": [
+    "Alt-Pop",
+    "Indie Pop"
+   ],
+   "cover": "covers/33471746.jpg",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-06-28T23:12:07-07:00",
+   "tracklist": [
+    {
+     "position": "A1",
+     "title": "No One Noticed",
+     "duration": "3:56"
+    },
+    {
+     "position": "A2",
+     "title": "No One Noticed (Underwater)",
+     "duration": "4:04"
+    },
+    {
+     "position": "A3",
+     "title": "No One Noticed (Acoustic)",
+     "duration": "4:44"
+    },
+    {
+     "position": "B1",
+     "title": "No One Noticed (Extended English)",
+     "duration": "4:44"
+    },
+    {
+     "position": "B2",
+     "title": "No One Noticed (Extended Spanish)",
+     "duration": "4:44"
+    }
+   ],
+   "country": "UK & Europe",
+   "released": "21 Mar 2025",
+   "uri": "https://www.discogs.com/release/33471746-The-Marías-No-One-Noticed"
+  },
+  {
+   "id": 25937089,
+   "artist": "Lorde",
+   "title": "Melodrama",
+   "year": 2022,
+   "label": "Universal Music Group New Zealand",
+   "catno": "5754710",
+   "formatText": "",
+   "descriptions": [
+    "LP",
+    "Album",
+    "Reissue"
+   ],
+   "genres": [
+    "Pop"
+   ],
+   "styles": [
+    "Indie Pop"
+   ],
+   "cover": "covers/25937089.jpg",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-06-28T23:11:25-07:00",
+   "tracklist": [
+    {
+     "position": "A1",
+     "title": "Green Light",
+     "duration": "3:55"
+    },
+    {
+     "position": "A2",
+     "title": "Sober",
+     "duration": "3:17"
+    },
+    {
+     "position": "A3",
+     "title": "Homemade Dynamite",
+     "duration": "3:09"
+    },
+    {
+     "position": "A4",
+     "title": "The Louvre",
+     "duration": "4:31"
+    },
+    {
+     "position": "A5",
+     "title": "Liability",
+     "duration": "2:52"
+    },
+    {
+     "position": "A6",
+     "title": "Hard Feelings",
+     "duration": "3:54"
+    },
+    {
+     "position": "B1",
+     "title": "Loveless",
+     "duration": "2:13"
+    },
+    {
+     "position": "B2",
+     "title": "Sober II (Melodrama)",
+     "duration": "2:58"
+    },
+    {
+     "position": "B3",
+     "title": "Writer In The Dark",
+     "duration": "3:36"
+    },
+    {
+     "position": "B4",
+     "title": "Supercut",
+     "duration": "4:37"
+    },
+    {
+     "position": "B5",
+     "title": "Liability (Reprise)",
+     "duration": "2:16"
+    },
+    {
+     "position": "B6",
+     "title": "Perfect Places",
+     "duration": "3:41"
+    }
+   ],
+   "country": "USA & Europe",
+   "released": "2022",
+   "uri": "https://www.discogs.com/release/25937089-Lorde-Melodrama"
+  },
+  {
+   "id": 31909588,
+   "artist": "The Midnight",
+   "title": "Nocturnal",
+   "year": 2024,
+   "label": "Not On Label (The Midnight (2) Self-released)",
+   "catno": "MDNT003",
+   "formatText": "Translucent Blue",
+   "descriptions": [
+    "LP",
+    "Album",
+    "Repress"
+   ],
+   "genres": [
+    "Electronic",
+    "Pop"
+   ],
+   "styles": [
+    "Synthwave",
+    "Synth-pop"
+   ],
+   "cover": "covers/31909588.jpg",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-06-28T23:10:24-07:00",
+   "tracklist": [
+    {
+     "position": "A1",
+     "title": "Shadows",
+     "duration": "6:27"
+    },
+    {
+     "position": "A2",
+     "title": "Crystalline",
+     "duration": "6:02"
+    },
+    {
+     "position": "A3",
+     "title": "Collateral",
+     "duration": "5:46"
+    },
+    {
+     "position": "B1",
+     "title": "River Of Darkness",
+     "duration": "6:05"
+    },
+    {
+     "position": "B2",
+     "title": "Nocturnal",
+     "duration": "7:03"
+    },
+    {
+     "position": "B3",
+     "title": "Light Years",
+     "duration": "5:21"
+    },
+    {
+     "position": "B4",
+     "title": "Tokyo Night Train",
+     "duration": "5:36"
+    }
+   ],
+   "country": "US",
+   "released": "2024",
+   "uri": "https://www.discogs.com/release/31909588-The-Midnight-2-Nocturnal"
+  },
+  {
+   "id": 31614772,
+   "artist": "Valley",
+   "title": "Water The Flowers, Pray For A Garden",
+   "year": 2024,
+   "label": "Universal Music Canada",
+   "catno": "6584030",
+   "formatText": "Water Colour",
+   "descriptions": [
+    "LP",
+    "Album",
+    "Limited Edition"
+   ],
+   "genres": [
+    "Pop"
+   ],
+   "styles": [
+    "Indie Pop"
+   ],
+   "cover": "covers/31614772.jpg",
+   "signed": true,
+   "notes": "Signed on Cover",
+   "rating": 0,
+   "added": "2026-06-28T23:08:04-07:00",
+   "tracklist": [
+    {
+     "position": "A1",
+     "title": "Water The Flowers, Pray For A Garden",
+     "duration": "3:26"
+    },
+    {
+     "position": "A2",
+     "title": "A Little More",
+     "duration": "3:38"
+    },
+    {
+     "position": "A3",
+     "title": "Growing (Apart)",
+     "duration": "2:59"
+    },
+    {
+     "position": "A4",
+     "title": "When You Know Someone",
+     "duration": "3:41"
+    },
+    {
+     "position": "A5",
+     "title": "Let It Rain",
+     "duration": "3:30"
+    },
+    {
+     "position": "A6",
+     "title": "Crawlspace",
+     "duration": "3:24"
+    },
+    {
+     "position": "B1",
+     "title": "Mosquito",
+     "duration": "3:12"
+    },
+    {
+     "position": "B2",
+     "title": "Bop Ba",
+     "duration": "3:33"
+    },
+    {
+     "position": "B3",
+     "title": "I Didn't Even Ask For This",
+     "duration": "0:53"
+    },
+    {
+     "position": "B4",
+     "title": "Bass Player's Brother",
+     "duration": "3:06"
+    },
+    {
+     "position": "B5",
+     "title": "Life Goes On Without Me",
+     "duration": "3:52"
+    },
+    {
+     "position": "B6",
+     "title": "Cocoon",
+     "duration": "3:02"
+    }
+   ],
+   "country": "Canada",
+   "released": "30 Aug 2024",
+   "uri": "https://www.discogs.com/release/31614772-Valley-16-Water-The-Flowers-Pray-For-A-Garden"
+  },
+  {
+   "id": 30836868,
+   "artist": "The Marías",
+   "title": "Submarine",
+   "year": 2024,
+   "label": "Nice Life",
+   "catno": "075678608971",
+   "formatText": "Metallic Silver, Alternate Artwork",
+   "descriptions": [
+    "LP",
+    "Album",
+    "Limited Edition"
+   ],
+   "genres": [
+    "Rock",
+    "Pop"
+   ],
+   "styles": [],
+   "cover": "covers/30836868.jpg",
+   "signed": true,
+   "notes": "Signed on Cover",
+   "rating": 0,
+   "added": "2026-06-28T23:02:10-07:00",
+   "tracklist": [
+    {
+     "position": "A1",
+     "title": "Ride",
+     "duration": ""
+    },
+    {
+     "position": "A2",
+     "title": "Hamptons",
+     "duration": ""
+    },
+    {
+     "position": "A3",
+     "title": "Echo",
+     "duration": ""
+    },
+    {
+     "position": "A4",
+     "title": "Run Your Mouth",
+     "duration": ""
+    },
+    {
+     "position": "A5",
+     "title": "Real Life",
+     "duration": ""
+    },
+    {
+     "position": "A6",
+     "title": "Blur",
+     "duration": ""
+    },
+    {
+     "position": "A7",
+     "title": "Paranoia",
+     "duration": ""
+    },
+    {
+     "position": "B1",
+     "title": "Lejos De Ti",
+     "duration": ""
+    },
+    {
+     "position": "B2",
+     "title": "Love You Anyway",
+     "duration": ""
+    },
+    {
+     "position": "B3",
+     "title": "Ay No Puedo",
+     "duration": ""
+    },
+    {
+     "position": "B4",
+     "title": "No One Noticed",
+     "duration": ""
+    },
+    {
+     "position": "B5",
+     "title": "Vicious Sensitive Robot",
+     "duration": ""
+    },
+    {
+     "position": "B6",
+     "title": "If Only",
+     "duration": ""
+    },
+    {
+     "position": "B7",
+     "title": "Sienna",
+     "duration": ""
+    }
+   ],
+   "country": "US",
+   "released": "31 May 2024",
+   "uri": "https://www.discogs.com/release/30836868-The-Marías-Submarine"
+  },
+  {
+   "id": 34753775,
+   "artist": "Ethel Cain",
+   "title": "Willoughby Tucker, I'll Always Love You",
+   "year": 2025,
+   "label": "Daughters Of Cain Records",
+   "catno": "DOCLP02",
+   "formatText": "",
+   "descriptions": [
+    "2×Vinyl",
+    "LP",
+    "Album"
+   ],
+   "genres": [
+    "Rock"
+   ],
+   "styles": [
+    "Slowcore",
+    "Post Rock",
+    "Dream Pop",
+    "Ethereal",
+    "Alternative Rock",
+    "Indie Rock"
+   ],
+   "cover": "covers/34753775.jpg",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-06-28T22:50:15-07:00",
+   "tracklist": [
+    {
+     "position": "A1",
+     "title": "Janie",
+     "duration": ""
+    },
+    {
+     "position": "A2",
+     "title": "Willoughby's Theme",
+     "duration": ""
+    },
+    {
+     "position": "A3",
+     "title": "Fuck Me Eyes",
+     "duration": ""
+    },
+    {
+     "position": "B1",
+     "title": "Nettles",
+     "duration": ""
+    },
+    {
+     "position": "B2",
+     "title": "Willoughby's Interlude",
+     "duration": ""
+    },
+    {
+     "position": "B3",
+     "title": "Dust Bowl",
+     "duration": ""
+    },
+    {
+     "position": "C1",
+     "title": "A Knock At The Door",
+     "duration": ""
+    },
+    {
+     "position": "C2",
+     "title": "Radio Towers",
+     "duration": ""
+    },
+    {
+     "position": "C3",
+     "title": "Tempest",
+     "duration": ""
+    },
+    {
+     "position": "D",
+     "title": "Waco, Texas",
+     "duration": ""
+    }
+   ],
+   "country": "US",
+   "released": "08 Aug 2025",
+   "uri": "https://www.discogs.com/release/34753775-Ethel-Cain-Willoughby-Tucker-Ill-Always-Love-You"
+  },
+  {
+   "id": 31898998,
+   "artist": "The 1975",
+   "title": "Being Funny In A Foreign Language",
+   "year": 2024,
+   "label": "Dirty Hit",
+   "catno": "none",
+   "formatText": "Clear w/ Blue Liquid Fill",
+   "descriptions": [
+    "LP",
+    "Album",
+    "Limited Edition",
+    "Reissue"
+   ],
+   "genres": [
+    "Rock",
+    "Pop"
+   ],
+   "styles": [
+    "Pop Rock",
+    "Soft Rock",
+    "Indie Pop",
+    "Folk"
+   ],
+   "cover": "covers/31898998.jpg",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-06-28T22:40:34-07:00",
+   "tracklist": [
+    {
+     "position": "A1",
+     "title": "The 1975",
+     "duration": ""
+    },
+    {
+     "position": "A2",
+     "title": "Happiness",
+     "duration": ""
+    },
+    {
+     "position": "A3",
+     "title": "Looking For Somebody (To Love)",
+     "duration": ""
+    },
+    {
+     "position": "A4",
+     "title": "Part Of The Band",
+     "duration": ""
+    },
+    {
+     "position": "A5",
+     "title": "Oh Caroline",
+     "duration": ""
+    },
+    {
+     "position": "B1",
+     "title": "I'm In Love With You",
+     "duration": ""
+    },
+    {
+     "position": "B2",
+     "title": "All I Need To Hear",
+     "duration": ""
+    },
+    {
+     "position": "B3",
+     "title": "Wintering",
+     "duration": ""
+    },
+    {
+     "position": "B4",
+     "title": "Human Too",
+     "duration": ""
+    },
+    {
+     "position": "B5",
+     "title": "About You",
+     "duration": ""
+    },
+    {
+     "position": "B6",
+     "title": "When We Are Together",
+     "duration": ""
+    }
+   ],
+   "country": "UK",
+   "released": "30 Sep 2024",
+   "uri": "https://www.discogs.com/release/31898998-The-1975-Being-Funny-In-A-Foreign-Language"
+  },
+  {
+   "id": 25665778,
+   "artist": "Cigarettes After Sex",
+   "title": "Cigarettes After Sex",
+   "year": 2022,
+   "label": "Partisan Records",
+   "catno": "PTKF2146-1",
+   "formatText": "",
+   "descriptions": [
+    "LP",
+    "Album",
+    "Repress"
+   ],
+   "genres": [
+    "Rock"
+   ],
+   "styles": [
+    "Indie Rock",
+    "Slowcore"
+   ],
+   "cover": "covers/25665778.jpg",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-06-28T22:38:49-07:00",
+   "tracklist": [
+    {
+     "position": "A1",
+     "title": "K.",
+     "duration": ""
+    },
+    {
+     "position": "A2",
+     "title": "Each Time You Fall In Love",
+     "duration": ""
+    },
+    {
+     "position": "A3",
+     "title": "Sunsetz",
+     "duration": ""
+    },
+    {
+     "position": "A4",
+     "title": "Apocalypse",
+     "duration": ""
+    },
+    {
+     "position": "A5",
+     "title": "Flash",
+     "duration": ""
+    },
+    {
+     "position": "B1",
+     "title": "Sweet",
+     "duration": ""
+    },
+    {
+     "position": "B2",
+     "title": "Opera House",
+     "duration": ""
+    },
+    {
+     "position": "B3",
+     "title": "Truly",
+     "duration": ""
+    },
+    {
+     "position": "B4",
+     "title": "John Wayne",
+     "duration": ""
+    },
+    {
+     "position": "B5",
+     "title": "Young & Dumb",
+     "duration": ""
+    }
+   ],
+   "country": "USA & Canada",
+   "released": "2022",
+   "uri": "https://www.discogs.com/release/25665778-Cigarettes-After-Sex-Cigarettes-After-Sex"
+  },
+  {
+   "id": 27141000,
+   "artist": "Taylor Swift",
+   "title": "1989",
+   "year": 2023,
+   "label": "Big Machine Records",
+   "catno": "BMRBD0500E",
+   "formatText": "Vantiva Pressing",
+   "descriptions": [
+    "2×Vinyl",
+    "LP",
+    "Album",
+    "Reissue"
+   ],
+   "genres": [
+    "Pop"
+   ],
+   "styles": [
+    "Synth-pop",
+    "Ballad"
+   ],
+   "cover": "covers/27141000.jpg",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-06-28T22:37:12-07:00",
+   "tracklist": [
+    {
+     "position": "A1",
+     "title": "Welcome To New York",
+     "duration": ""
+    },
+    {
+     "position": "A2",
+     "title": "Blank Space",
+     "duration": ""
+    },
+    {
+     "position": "A3",
+     "title": "Style",
+     "duration": ""
+    },
+    {
+     "position": "B4",
+     "title": "Out Of The Woods",
+     "duration": ""
+    },
+    {
+     "position": "B5",
+     "title": "All You Had To Do Was Stay",
+     "duration": ""
+    },
+    {
+     "position": "B6",
+     "title": "Shake It Off",
+     "duration": ""
+    },
+    {
+     "position": "C7",
+     "title": "I Wish You Would",
+     "duration": ""
+    },
+    {
+     "position": "C8",
+     "title": "Bad Blood",
+     "duration": ""
+    },
+    {
+     "position": "C9",
+     "title": "Wildest Dreams",
+     "duration": ""
+    },
+    {
+     "position": "D10",
+     "title": "How You Get The Girl",
+     "duration": ""
+    },
+    {
+     "position": "D11",
+     "title": "This Love",
+     "duration": ""
+    },
+    {
+     "position": "D12",
+     "title": "I Know Places",
+     "duration": ""
+    },
+    {
+     "position": "D13",
+     "title": "Clean",
+     "duration": ""
+    }
+   ],
+   "country": "US",
+   "released": "2023",
+   "uri": "https://www.discogs.com/release/27141000-Taylor-Swift-1989"
+  }
+ ]
+}
