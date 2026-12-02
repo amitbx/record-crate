@@ -11,44 +11,6 @@ const rng = (seed) => () => { seed |= 0; seed = (seed + 0x6d2b79f5) | 0; let t =
 const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
 const isHex = (s) => /^#[0-9a-f]{3,8}$/i.test(s || "");
 
-// ---------- vinyl colour from Discogs format text ----------
-const COLORS = [
-  ["black", "#141114", "Black"], ["white", "#ece9e4", "White"], ["bone|cream|ivory", "#e8dcc4", "Cream"],
-  ["oxblood|maroon|burgundy", "#5e1620", "Oxblood"], ["red|crimson|cherry", "#c3202b", "Red"],
-  ["magenta|fuchsia", "#d0308a", "Magenta"], ["pink|rose|bubblegum", "#f28bb3", "Pink"],
-  ["orange|tangerine", "#f07a24", "Orange"], ["yellow|mustard|gold|lemon", "#f1c232", "Yellow"],
-  ["teal|turquoise|aqua|cyan", "#22a3a8", "Teal"], ["green|mint|olive|seafoam|emerald", "#3fa86a", "Green"],
-  ["blue|cobalt|sky|navy|baby blue", "#3460d6", "Blue"], ["purple|violet|lilac|lavender", "#8a5ad8", "Purple"],
-  ["grey|gray|silver|smoke", "#8d8d92", "Grey"], ["brown|coke bottle|tan|cola", "#7a4b2a", "Brown"],
-];
-const rgba = (hex, a) => { const h = hex.replace("#", ""); const n = parseInt(h.length === 3 ? h.replace(/./g, "$&$&") : h.slice(0, 6), 16); return `rgba(${n >> 16 & 255},${n >> 8 & 255},${n & 255},${a})`; };
-
-function vinyl(r) {
-  const t = ((isHex(r.color) ? "" : r.color || "") + " " + (r.formatText || "")).toLowerCase();
-  const found = COLORS.filter(([re]) => new RegExp("\\b(" + re + ")\\b").test(t));
-  const translucent = /translucent|transparent|clear|crystal|see.?through/.test(t);
-  let base = isHex(r.color) ? r.color : found[0]?.[1];
-  let name = found.map((f) => f[2]).slice(0, 2).join(" / ");
-  if (!base && translucent) { base = "#e6e8f0"; name = "Clear"; }
-  if (!base) { base = "#141114"; name = name || "Black"; }
-  if (isHex(r.color)) name = r.colorName || "Custom";
-  const second = found[1]?.[1] || (base === "#ece9e4" ? "#141114" : "#f4f1ec");
-  const kind = /splatter|splash/.test(t) ? "splatter" : /marble|swirl|smoke|galaxy/.test(t) ? "marble" : /split|half|side.?by/.test(t) ? "split" : "solid";
-  const fill = translucent ? rgba(base, base === "#e6e8f0" ? 0.35 : 0.62) : base;
-  let css = fill;
-  if (kind === "splatter") {
-    const rand = rng(hash(r.id));
-    const dots = Array.from({ length: 16 }, () => { const x = 10 + rand() * 80, y = 10 + rand() * 80, s = 1.5 + rand() * 4; return `radial-gradient(circle at ${x.toFixed(1)}% ${y.toFixed(1)}%,${second} 0 ${s.toFixed(1)}%,transparent ${(s + 0.6).toFixed(1)}%)`; });
-    css = dots.join(",") + "," + fill;
-  } else if (kind === "marble") {
-    css = `conic-gradient(from ${hash(r.id) % 360}deg,${fill},${second} 12%,${fill} 24%,${fill} 40%,${second} 52%,${fill} 66%,${second} 82%,${fill}),${fill}`;
-  } else if (kind === "split") {
-    css = `linear-gradient(90deg,${fill} 50%,${second} 50%),${fill}`;
-  }
-  const finish = [translucent && "translucent", kind !== "solid" && kind].filter(Boolean).join(", ");
-  return { css, name: name + (finish ? ` (${finish})` : ""), coloured: name !== "Black" || kind !== "solid" || translucent, base };
-}
-
 // ---------- art ----------
 function genCover(r) {
   const h = hash(r.artist + r.title), rand = rng(h), hue = h % 360;
@@ -60,9 +22,9 @@ function genCover(r) {
   return `<div class="gen" style="background:${bg}">${shapes}<small>${esc(r.artist)}</small><b>${esc(r.title)}</b></div>`;
 }
 const sleeveHTML = (r, extra = "") => `<div class="sleeve ${extra}">${r.cover ? `<img src="${esc(r.cover)}" alt="" loading="lazy" draggable="false">` : genCover(r)}${r.signed ? '<span class="signed-tag">Signed</span>' : ""}</div>`;
-function discHTML(r, extra = "") {
-  const v = vinyl(r), lab = `hsl(${hash(r.title) % 360} 55% 60%)`;
-  return `<div class="disc ${extra}" style="--vinyl:${v.css}"><div class="label" style="--labelbg:${lab}">${r.cover ? `<img src="${esc(r.cover)}" alt="" draggable="false">` : ""}</div></div>`;
+const discHTML = (r, extra = "", side = "A", id) => Vinyl.html(r, { className: extra, side, id });
+function ensureDisc(slotEl, r) {
+  if (slotEl && !slotEl.firstChild) { slotEl.innerHTML = discHTML(r); void slotEl.offsetWidth; }
 }
 
 // ---------- state ----------
@@ -77,7 +39,9 @@ function normalise(data, overrides) {
     const rec = { ...r, ...o };
     rec.signed = !!rec.signed;
     rec.year = Number(rec.year) || 0;
-    rec._v = vinyl(rec);
+    for (const role of ["disc", "discB", "labelA", "labelB"]) if (rec[role] && o[role + "Crop"]) rec[role] = { ...rec[role], crop: o[role + "Crop"] };
+    const sp = Vinyl.spec(rec);
+    rec._v = { name: Vinyl.describe(sp), source: rec.disc ? Vinyl.describe(sp, rec) : "Drawn from the pressing notes", coloured: Vinyl.isColoured(rec), base: sp.colors[0].hex, photo: !!rec.disc };
     rec._search = [rec.artist, rec.title, rec.label, rec.catno, rec.year || "", ...(rec.genres || []), ...(rec.styles || []), rec._v.name].join(" ").toLowerCase();
     return rec;
   });
@@ -119,8 +83,8 @@ function render(keepId) {
   $("#chips").innerHTML = filters().map(([k, label, n]) => `<button class="chip${k === filter ? " on" : ""}" type="button" data-f="${esc(k)}">${esc(label)}<i>${n}</i></button>`).join("");
   const signed = all.filter((r) => r.signed).length, artists = new Set(all.map((r) => r.artist)).size;
   $("#stats").innerHTML = `<b>${all.length}</b> records · <b>${signed}</b> signed · <b>${artists}</b> artists` + (list.length !== all.length ? ` · showing ${list.length}` : "");
-  crate.innerHTML = list.map((r, i) => `<div class="slot" data-i="${i}"><div class="rec">${discHTML(r)}${sleeveHTML(r)}</div></div>`).join("");
-  wall.innerHTML = list.map((r, i) => `<button class="tile" type="button" data-i="${i}"><div class="art">${discHTML(r)}${sleeveHTML(r)}</div><p>${esc(r.title)}<span>${esc(r.artist)}${r.year ? " · " + r.year : ""}</span></p></button>`).join("");
+  crate.innerHTML = list.map((r, i) => `<div class="slot" data-i="${i}"><div class="rec"><div class="dslot"></div>${sleeveHTML(r)}</div></div>`).join("");
+  wall.innerHTML = list.map((r, i) => `<button class="tile" type="button" data-i="${i}"><div class="art"><div class="dslot"></div>${sleeveHTML(r)}</div><p>${esc(r.title)}<span>${esc(r.artist)}${r.year ? " · " + r.year : ""}</span></p></button>`).join("");
   slots = [...crate.children];
   $("#empty").hidden = list.length > 0;
   $("#scrub").max = Math.max(0, list.length - 1);
@@ -144,6 +108,7 @@ function setActive(i) {
   if (i === idx || !list[i]) return;
   slots[idx]?.firstChild.classList.remove("active");
   idx = i;
+  ensureDisc(slots[i].querySelector(".dslot"), list[i]);
   slots[i].firstChild.classList.add("active");
   const r = list[i];
   const meta = [r.year || "", r.label || "", r._v.coloured ? r._v.name + " vinyl" : ""].filter(Boolean);
@@ -229,6 +194,9 @@ $("#scrub").addEventListener("input", (e) => scrollToIndex(Number(e.target.value
 
 // ---------- wall interaction ----------
 wall.addEventListener("click", (e) => { const t = e.target.closest(".tile"); if (t) { idx = Number(t.dataset.i); open(idx); } });
+const wallDisc = (e) => { const t = e.target.closest?.(".tile"); if (t) ensureDisc(t.querySelector(".dslot"), list[Number(t.dataset.i)]); };
+wall.addEventListener("pointerover", wallDisc);
+wall.addEventListener("focusin", wallDisc);
 wall.addEventListener("pointermove", (e) => {
   const t = e.target.closest(".tile");
   if (!t || e.pointerType !== "mouse") return;
@@ -256,23 +224,42 @@ function randomPull() {
 }
 
 // ---------- detail sheet ----------
-let detail = -1, playing = false, lastFocus = null;
+let detail = -1, playing = false, lastFocus = null, curSide = "A";
 const tt = $("#tt");
+
+function drawDisc(r, flipIn) {
+  const el = $("#d-disc");
+  el.outerHTML = discHTML(r, "big" + (flipIn ? " flipping" : "") + (playing ? " spin" : ""), curSide, "d-disc");
+  if (flipIn) requestAnimationFrame(() => requestAnimationFrame(() => $("#d-disc")?.classList.remove("flipping")));
+  const sides = Vinyl.sides(r), next = sides[(sides.indexOf(curSide) + 1) % sides.length];
+  $("#flip").textContent = `Flip to side ${next}`;
+  $("#flip").hidden = sides.length < 2;
+  document.querySelectorAll("#d-tracks h3").forEach((h) => h.classList.toggle("cur", h.dataset.side === curSide));
+  const mats = r.matrix || [], m = mats.find((x) => new RegExp(`\\bside ?${curSide}\\b`, "i").test(x.side)) || mats[sides.indexOf(curSide)];
+  $("#d-matrix").textContent = m ? `Side ${curSide} run-out: ${m.value}` : "";
+}
+function flip() {
+  const r = list[detail]; if (!r) return;
+  const sides = Vinyl.sides(r);
+  $("#d-disc").classList.add("flipping");
+  setTimeout(() => { curSide = sides[(sides.indexOf(curSide) + 1) % sides.length]; drawDisc(r, true); }, 230);
+}
 
 function fill(r) {
   const v = r._v;
+  curSide = Vinyl.sides(r)[0];
   $("#d-artist").textContent = r.artist;
   $("#d-title").textContent = r.title;
-  $("#d-disc").outerHTML = discHTML(r, "big").replace('class="disc big"', 'class="disc big" id="d-disc"');
   $("#d-sleeve").outerHTML = sleeveHTML(r, "big").replace('class="sleeve big"', 'class="sleeve big" id="d-sleeve"');
   const badges = [];
   if (r.signed) badges.push('<span class="badge signed">✍ Signed copy</span>');
   badges.push(`<span class="badge" style="--vinyl:${v.base}"><span class="dot"></span>${esc(v.name)} vinyl</span>`);
+  if (r.discCount > 1) badges.push(`<span class="badge">${r.discCount} discs</span>`);
   (r.descriptions || []).slice(0, 4).forEach((d) => badges.push(`<span class="badge">${esc(d)}</span>`));
   $("#d-badges").innerHTML = badges.join("");
   const facts = [
     ["Released", r.released || r.year || ""], ["Label", r.label], ["Cat. no.", r.catno], ["Country", r.country],
-    ["Genre", [...(r.genres || []), ...(r.styles || [])].join(", ")], ["Pressing", r.formatText],
+    ["Genre", [...(r.genres || []), ...(r.styles || [])].join(", ")], ["Pressing", r.formatText], ["Disc image", v.source],
     ["Rating", r.rating ? "★".repeat(r.rating) + "☆".repeat(5 - r.rating) : ""],
     ["Added", r.added ? new Date(r.added).toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" }) : ""],
   ].filter(([, val]) => val);
@@ -282,14 +269,14 @@ function fill(r) {
   if (tracks.length) {
     const sides = {};
     tracks.forEach((t) => { const s = (String(t.position || "").match(/^[A-Z]/i) || ["Tracks"])[0].toUpperCase(); (sides[s] = sides[s] || []).push(t); });
-    $("#d-tracks").innerHTML = Object.entries(sides).map(([s, ts]) => `<h3>${s.length === 1 ? "Side " + esc(s) : esc(s)}</h3><ol>${ts.map((t) => `<li><span>${esc(t.position)}</span><span>${esc(t.title)}</span><span>${esc(t.duration)}</span></li>`).join("")}</ol>`).join("");
+    $("#d-tracks").innerHTML = Object.entries(sides).map(([s, ts]) => `<h3 data-side="${esc(s)}">${s.length === 1 ? "Side " + esc(s) : esc(s)}</h3><ol>${ts.map((t) => `<li><span>${esc(t.position)}</span><span>${esc(t.title)}</span><span>${esc(t.duration)}</span></li>`).join("")}</ol>`).join("");
   } else {
     $("#d-tracks").innerHTML = `<p class="soon">${meta.demo ? "Tracklists appear here once your crate syncs from Discogs." : "No tracklist on Discogs for this release."}</p>`;
   }
   const link = $("#d-link");
   link.hidden = !!meta.demo;
   link.href = r.uri || `https://www.discogs.com/release/${encodeURIComponent(r.id)}`;
-  if (playing) $("#d-disc").classList.add("spin");
+  drawDisc(r);
 }
 
 function open(i) {
@@ -323,6 +310,7 @@ sheet.addEventListener("click", (e) => { if (e.target.closest("[data-close]")) c
 $("#d-prev").onclick = () => step(-1);
 $("#d-next").onclick = () => step(1);
 $("#needle").onclick = () => needle(!playing);
+$("#flip").onclick = flip;
 
 let sx = null;
 $("#card").addEventListener("pointerdown", (e) => { if (e.pointerType !== "mouse") sx = { x: e.clientX, y: e.clientY }; });
@@ -378,6 +366,7 @@ document.addEventListener("keydown", (e) => {
     else if (e.key === "ArrowRight") step(1);
     else if (e.key === "ArrowLeft") step(-1);
     else if (e.key === " " && e.target.tagName !== "BUTTON") { e.preventDefault(); needle(!playing); }
+    else if (e.key === "f" || e.key === "F") flip();
     return;
   }
   if (typing) { if (e.key === "Escape") e.target.blur(); return; }
@@ -401,6 +390,7 @@ async function getJSON(url) { try { const r = await fetch(url, { cache: "no-cach
   $("#note").textContent = meta.demo
     ? "Sample records. Connect your Discogs account to fill the crate with your real collection."
     : `Synced from Discogs${meta.username ? " (" + meta.username + ")" : ""}${meta.updated ? " on " + new Date(meta.updated).toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" }) : ""}.`;
+  $("#picklink").hidden = meta.demo;
   render();
   const m = location.hash.match(/^#r-(.+)$/);
   if (m) { const i = list.findIndex((r) => String(r.id) === decodeURIComponent(m[1])); if (i >= 0) setTimeout(() => { scrollToIndex(i, false); open(i); }, 50); }

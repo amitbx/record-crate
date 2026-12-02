@@ -51,7 +51,7 @@
   </section>
 
   <p class="empty" id="empty" hidden>No records match that. Try clearing the search or filters.</p>
-  <p class="note" id="note"></p>
+  <p class="note"><span id="note"></span> <a href="picker.html" id="picklink" hidden>Fix disc photos</a></p>
 </main>
 
 <div class="sheet" id="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="d-title">
@@ -71,10 +71,12 @@
       <div class="badges" id="d-badges"></div>
       <div class="actions">
         <button class="pill accent" id="needle" type="button">Drop the needle</button>
+        <button class="pill" id="flip" type="button" title="Flip the record (F)">Flip to side B</button>
         <button class="pill" id="d-prev" type="button" aria-label="Previous record">‹ Prev</button>
         <button class="pill" id="d-next" type="button" aria-label="Next record">Next ›</button>
       </div>
       <dl class="facts" id="d-facts"></dl>
+      <p class="matrix" id="d-matrix"></p>
       <div id="d-notes"></div>
       <div class="tracks" id="d-tracks"></div>
       <a class="discogs" id="d-link" target="_blank" rel="noopener">View on Discogs ↗</a>
@@ -82,6 +84,7 @@
   </article>
 </div>
 
+<script src="assets/vinyl.js"></script>
 <script src="assets/demo-data.js"></script>
 <script src="assets/app.js"></script>
 </body>

@@ -18,13 +18,15 @@ concurrency:
 
 jobs:
   sync:
-    if: github.event_name != 'push'
+    # Runs on every push too, so new photos in discs/ and edits to overrides.json are picked up.
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+      - name: Install image tools
+        run: npm install --no-audit --no-fund
       - name: Pull collection from Discogs
         run: node scripts/sync-discogs.mjs
         env:
@@ -39,7 +41,6 @@ jobs:
 
   deploy:
     needs: sync
-    if: always() && (needs.sync.result == 'success' || needs.sync.result == 'skipped')
     runs-on: ubuntu-latest
     environment:
       name: github-pages

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Record photo picker</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+<style>
+.pk{display:grid;grid-template-columns:minmax(220px,300px) minmax(0,1fr);gap:0;min-height:100vh}
+.side{border-right:1px solid var(--line);padding:18px 14px;position:sticky;top:0;height:100vh;overflow:auto;background:var(--bg2)}
+.side h1{font-size:30px;margin:0 0 4px}
+.side p{color:var(--mute);font-size:14px;margin:0 0 12px}
+.side input{width:100%;height:44px;border-radius:22px;border:1px solid var(--line);background:var(--bg);padding:0 14px;font-size:16px;margin-bottom:8px}
+.side .chips{padding:0 0 8px;flex-wrap:wrap}
+.rl{list-style:none;margin:0;padding:0}
+.rl button{all:unset;box-sizing:border-box;display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:10px;align-items:center;width:100%;padding:8px;border-radius:10px;cursor:pointer}
+.rl button:hover,.rl button.on{background:var(--bg)}
+.rl button:focus-visible{outline:2px solid var(--accent)}
+.rl img,.rl .ph{width:40px;height:40px;border-radius:4px;object-fit:cover;background:var(--line)}
+.rl b{display:block;font-weight:500;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rl small{color:var(--mute);font-size:12px}
+.tag{font-size:11px;padding:2px 7px;border-radius:9px;border:1px solid var(--line);color:var(--mute);white-space:nowrap}
+.tag.ok{background:#2f8f5b;border-color:#2f8f5b;color:#fff}.tag.own{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.main{padding:clamp(16px,3vw,36px);display:grid;gap:22px;align-content:start}
+.head h2{font:400 clamp(28px,3.4vw,40px)/1.05 var(--serif);margin:0}
+.head p{margin:2px 0 0;color:var(--mute)}
+.edit{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:28px;align-items:start}
+.stage{position:relative;aspect-ratio:1;border-radius:14px;background:radial-gradient(circle,#2a2326,#120d0f);padding:6%}
+.stage .disc{position:relative;width:100%;aspect-ratio:1;--hole:#120d0f}
+.stage .disc.spin .face{animation:spin 2.4s linear infinite}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.lbl{font-weight:600;margin:0 0 8px}
+.roles button{height:40px}
+.roles button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:10px}
+.th{all:unset;cursor:pointer;position:relative;border-radius:8px;overflow:hidden;border:2px solid transparent;background:var(--bg2);aspect-ratio:1}
+.th img{width:100%;height:100%;object-fit:contain;display:block}
+.th span{position:absolute;left:6px;top:6px;font-size:11px;padding:2px 6px;border-radius:8px;background:rgba(0,0,0,.65);color:#fff}
+.th em{position:absolute;right:6px;bottom:6px;font-style:normal;font-size:11px;font-weight:700;padding:2px 6px;border-radius:8px;background:var(--accent);color:var(--accent-ink)}
+.th.on{border-color:var(--accent)}
+.th:focus-visible{outline:2px solid var(--accent)}
+.crop{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:18px;align-items:start}
+.cropbox{position:relative;background:#000;border-radius:8px;overflow:hidden;touch-action:none;user-select:none}
+.cropbox img{display:block;width:100%;pointer-events:none}
+.cropbox .ring{position:absolute;border:2px solid var(--accent);border-radius:50%;box-shadow:0 0 0 9999px rgba(0,0,0,.5);cursor:move}
+.sliders label{display:grid;grid-template-columns:4.5em minmax(0,1fr);align-items:center;gap:8px;font-size:14px;margin-bottom:6px}
+.sliders input{accent-color:var(--accent);height:28px}
+.look{display:grid;gap:10px}
+.look select,.look input[type=color]{height:40px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);padding:0 8px}
+.look input[type=color]{width:52px;padding:2px}
+.out textarea{width:100%;min-height:180px;font:13px/1.45 ui-monospace,Menlo,Consolas,monospace;background:var(--bg2);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:12px}
+.hint{color:var(--mute);font-size:14px;margin:0}
+.panel{border:1px solid var(--line);border-radius:14px;padding:16px}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:20px;font-size:14px}
+@media (max-width:860px){.pk{grid-template-columns:minmax(0,1fr)}.side{position:static;height:auto;max-height:46vh}.edit,.crop{grid-template-columns:minmax(0,1fr)}.stage{max-width:340px}}
+</style>
+</head>
+<body>
+<div class="pk">
+  <aside class="side">
+    <h1>Photo picker</h1>
+    <p>Choose which photo is the disc and the labels, and line up the crop. <a href="./">Back to the crate</a></p>
+    <input id="q" type="search" placeholder="Find a record" aria-label="Find a record">
+    <div class="chips" id="fchips"></div>
+    <ul class="rl" id="rl"></ul>
+  </aside>
+  <main class="main" id="main">
+    <p class="hint" id="empty">Loading your collection…</p>
+  </main>
+</div>
+<div class="toast" id="toast" hidden></div>
+<script src="assets/vinyl.js"></script>
+<script src="assets/picker.js"></script>
+</body>
+</html>

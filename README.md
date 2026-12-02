@@ -3,45 +3,59 @@
 A swipeable, interactive site for my vinyl collection, synced from Discogs and hosted free on GitHub Pages.
 
 - **Crate view**: flip through sleeves like a coverflow. Swipe on a phone, drag or scroll the wheel on desktop, or use ← →. The record in front slides out of its sleeve.
-- **Turntable**: tap a record to open it on a turntable. *Drop the needle* swings the tonearm, spins the disc in its real vinyl colour and plays a soft crackle.
+- **Turntable**: tap a record to open it on a turntable. *Drop the needle* swings the tonearm, spins the disc and plays a soft crackle. **Flip** (or press F) turns the record over to side B, C, D…
 - **Wall view**: every sleeve on one wall, with hover tilt.
-- **Signed badge**, coloured-vinyl rendering (solid, translucent, marble, splatter, split), search, filters (signed, coloured, decade, artist), sort, **Random pull** (or press R), deep links (`#r-<release id>`).
+- **Signed badge**, search, filters, sort, **Random pull** (or press R), deep links (`#r-<release id>`).
 
-Until the first sync, the site shows sample records.
+## How each disc is drawn
 
-## Setup (about 10 minutes)
+Every record in your Discogs collection is a specific pressing (release ID), and the site shows that pressing as closely as it can, in this order:
 
-1. **Create the repo.** On GitHub, make a new public repo (e.g. `record-crate`) and push this folder to `main`:
-   ```bash
-   git init && git add . && git commit -m "Record crate"
-   git branch -M main
-   git remote add origin https://github.com/<you>/record-crate.git
-   git push -u origin main
-   ```
-2. **Get a Discogs token.** Discogs → Settings → Developers → *Generate new token*.
-3. **Add it to the repo.** Repo → Settings → Secrets and variables → Actions:
-   - *Secrets* tab → New secret `DISCOGS_TOKEN` = your token
-   - *Variables* tab → New variable `DISCOGS_USERNAME` = your Discogs username
-4. **Turn on Pages.** Repo → Settings → Pages → Source: **GitHub Actions**.
-5. **Run the first sync.** Actions tab → *Sync Discogs and deploy* → *Run workflow*. The first run takes about 1–2 seconds per record (Discogs rate limit). Later runs only fetch new records.
+1. **Your own photo**, if you've added one (see below). This is the most exact.
+2. **A photo of the pressing from Discogs.** The sync downloads each release's photos and works out which ones show the disc and the centre labels, and where the circle is. Side B uses the side B label photo.
+3. **A detailed drawing from the pressing notes** (e.g. "Clear with Red Splatter", "Blue & White Marble", "Pink In Clear", "Smoke", "Galaxy", "Half/Half", picture discs, glitter). The drawing includes:
+   - grooves spaced by the real track lengths on each side
+   - a printed centre label with the record label, catalogue number and side's tracklist
+   - the matrix/run-out etching from Discogs
+   - a light reflection that stays still while the record spins
 
-Your site will be at `https://<you>.github.io/record-crate/`. It re-syncs every night, and every push to `main` redeploys.
+Discogs only shares release photos with signed-in requests, so photo matching needs the `DISCOGS_TOKEN` secret.
+
+## Fixing a disc: the photo picker
+
+Open `https://<you>.github.io/record-crate/picker.html`. There's also a "Fix disc photos" link at the bottom of the site.
+
+1. Pick a record on the left.
+2. Choose what you're setting: **Disc**, **Disc, side B**, **Label A** or **Label B**.
+3. Click the photo that shows it, then drag the circle to line it up with the edge of the record or label.
+4. For drawn discs, adjust the style and colours under **Drawn vinyl look**.
+5. Click **Copy**, paste over everything in `data/overrides.json`, then commit and push. The sync runs automatically, downloads the full-size photos and updates the site in a few minutes.
+
+## Adding your own photos (most exact)
+
+1. Lay the record on a plain, contrasting surface (a table or sheet of paper) and take a photo from straight above. Fill most of the frame, avoid strong reflections, and use daylight if you can.
+2. Save it as a **JPG** named after the release ID (the number in the Discogs URL): `discs/15873642.jpg`. For side B, add `discs/15873642-b.jpg`. iPhone users: set Camera → Formats → *Most Compatible* so photos save as JPG.
+3. Commit and push. The sync finds the circle and crops it automatically. Fine-tune it in the picker if needed.
+
+## Setup
+
+1. Push this folder to a GitHub repo (`main` branch).
+2. Repo → Settings → Secrets and variables → Actions: add secret `DISCOGS_TOKEN` (your Discogs personal token) and variable `DISCOGS_USERNAME`.
+3. Settings → Actions → General → Workflow permissions → **Read and write**.
+4. Settings → Pages → Source: **GitHub Actions**.
+5. Actions → *Sync Discogs and deploy* → **Run workflow**.
+
+The sync runs every night and on every push. After a sync, click **Sync Changes** in VS Code before editing, because the bot commits new data.
 
 ## Marking signed copies
 
-Choose either option:
-
-- **In Discogs (recommended):** Collection → Settings → add a custom field named **Signed** (dropdown Yes/No or text). Set it to *Yes* on signed records. Writing "signed" in a **Notes** field also works.
-- **In this repo:** add the release ID to `data/overrides.json`:
-  ```json
-  { "15873642": { "signed": true, "notes": "Signed at the Vancouver show" } }
-  ```
-
-`overrides.json` can also fix the vinyl colour (`"color": "#f28bb3", "colorName": "Baby pink"`) or any other field. The colour is otherwise read from the Discogs format text (e.g. "Pink Translucent", "Yellow Splatter").
+- **In Discogs:** add a collection custom field named **Signed** and set it to *Yes*, or write "signed" in a Notes field.
+- **In this repo:** `data/overrides.json` → `{ "15873642": { "signed": true, "notes": "Signed copy" } }`
 
 ## Run locally
 
 ```bash
+npm install
 DISCOGS_USERNAME=you DISCOGS_TOKEN=xxxx node scripts/sync-discogs.mjs   # Node 20+
 python3 -m http.server 8000   # then open http://localhost:8000
 ```
@@ -50,10 +64,13 @@ python3 -m http.server 8000   # then open http://localhost:8000
 
 | Path | What it does |
 | --- | --- |
-| `index.html`, `assets/` | The site (plain HTML/CSS/JS, no build step) |
-| `assets/demo-data.js` | Sample records shown before the first sync |
-| `scripts/sync-discogs.mjs` | Pulls the collection, tracklists and cover art from the Discogs API |
+| `index.html`, `assets/app.js`, `assets/styles.css` | The site |
+| `assets/vinyl.js` | The disc renderer (photos, pressing-note drawing, grooves, labels) |
+| `picker.html`, `assets/picker.js` | Photo picker |
+| `scripts/sync-discogs.mjs` | Pulls collection, tracklists, matrix etchings, cover art and pressing photos |
+| `scripts/image-tools.mjs` | Finds the disc/label circle in photos |
 | `data/collection.json` | Generated by the sync |
-| `data/overrides.json` | Your manual edits (signed, notes, colours) |
-| `covers/` | Cached cover art, so the site never hotlinks Discogs |
-| `.github/workflows/sync.yml` | Nightly sync + GitHub Pages deploy |
+| `data/overrides.json` | Your edits: signed, notes, photo picks, crops, vinyl look |
+| `discs/` | Your own photos of your records |
+| `covers/` | Cached cover art and pressing photos |
+| `.github/workflows/sync.yml` | Nightly and on-push sync, plus the Pages deploy |

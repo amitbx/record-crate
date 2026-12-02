@@ -63,8 +63,6 @@ select{padding-right:10px}
 .slot{flex:none;width:calc(var(--s)*.58);height:var(--s);scroll-snap-align:center;position:relative;transform-style:preserve-3d}
 .rec{position:absolute;left:50%;top:0;width:var(--s);height:var(--s);margin-left:calc(var(--s)/-2);
   transform-style:preserve-3d;transition:transform .12s linear;will-change:transform}
-.rec .disc{position:absolute;inset:3%;transition:transform .55s cubic-bezier(.2,.8,.2,1)}
-.rec.active .disc{transform:translateY(-38%) rotate(var(--spin,0deg))}
 .rec .sleeve{position:absolute;inset:0}
 .rec .reflect{position:absolute;left:0;right:0;top:100%;height:30%;margin-top:4px;
   background:inherit;opacity:.18;transform:scaleY(-1);
@@ -82,20 +80,24 @@ select{padding-right:10px}
   font:600 12px/1 var(--sans);padding:6px 9px 6px 8px;border-radius:12px;transform:rotate(-6deg);box-shadow:0 3px 10px rgba(0,0,0,.35)}
 .signed-tag::before{content:"✍ "}
 
-/* disc */
-.disc{border-radius:50%;
+/* disc: .face spins, .sheen (the light reflection) stays still, like a real record under a lamp */
+.disc{position:relative;border-radius:50%;--hole:var(--bg);filter:drop-shadow(0 10px 18px rgba(0,0,0,.45))}
+.disc .face{position:absolute;inset:0;border-radius:50%;will-change:transform}
+.disc svg{display:block;width:100%;height:100%;overflow:visible;transition:transform .23s ease-in}
+.disc.flipping svg{transform:scaleX(0)}
+.disc .sheen{position:absolute;inset:0;border-radius:50%;pointer-events:none;mix-blend-mode:screen;
   background:
-    radial-gradient(circle at 50% 50%,transparent 0 31%,rgba(255,255,255,.07) 31.5%,transparent 32.5%),
-    repeating-radial-gradient(circle at 50% 50%,rgba(255,255,255,0) 0 2px,rgba(255,255,255,.05) 2.5px,rgba(0,0,0,.08) 3px),
-    conic-gradient(from 30deg,rgba(255,255,255,.0),rgba(255,255,255,.18) 8%,rgba(255,255,255,0) 18%,rgba(255,255,255,0) 50%,rgba(255,255,255,.14) 58%,rgba(255,255,255,0) 68%),
-    var(--vinyl,#111);
-  box-shadow:0 10px 30px -10px rgba(0,0,0,.6),inset 0 0 0 1px rgba(255,255,255,.06)}
-.disc .label{position:absolute;inset:33%;border-radius:50%;overflow:hidden;background:var(--labelbg,#ddd);box-shadow:0 0 0 2px rgba(0,0,0,.25)}
-.disc .label img{width:100%;height:100%;object-fit:cover}
-.disc .label::after{content:"";position:absolute;left:50%;top:50%;width:8%;height:8%;margin:-4%;border-radius:50%;background:var(--bg)}
-.disc.clear{--vinyl:rgba(235,235,240,.35)}
-.disc.splatter{background-blend-mode:normal}
-
+    conic-gradient(from 28deg,transparent 0 3%,rgba(255,255,255,.26) 8%,rgba(255,255,255,.05) 12%,transparent 16% 50%,rgba(255,255,255,.2) 57%,rgba(255,255,255,.04) 61%,transparent 66%),
+    radial-gradient(circle at 34% 28%,rgba(255,255,255,.12),transparent 45%);
+  -webkit-mask:radial-gradient(circle,transparent 0 33.4%,#000 34% 98.6%,transparent 99.4%);mask:radial-gradient(circle,transparent 0 33.4%,#000 34% 98.6%,transparent 99.4%)}
+.disc.is-light .sheen{mix-blend-mode:soft-light;opacity:.9}
+.disc.is-clear .sheen{opacity:.75}
+.disc.is-photo .sheen{opacity:.35}
+.disc.is-metal .sheen{opacity:1;filter:brightness(1.3)}
+.dslot{position:absolute;inset:3%}
+.dslot .disc{position:absolute;inset:0}
+.rec .dslot{transition:transform .55s cubic-bezier(.2,.8,.2,1)}
+.rec.active .dslot{transform:translateY(-38%)}
 /* now playing line */
 .now{text-align:center;padding:4px 16px 0;min-height:92px}
 .now .a{color:var(--mute);margin:0}
@@ -108,6 +110,7 @@ select{padding-right:10px}
 .nav.prev{left:max(2vw,8px)}.nav.next{right:max(2vw,8px)}
 .empty,.note{text-align:center;color:var(--mute);padding:0 16px}
 .note{font-size:13px;margin:24px 0 32px}
+.note a{color:var(--ink)}
 
 /* wall */
 .wall{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:clamp(14px,2vw,26px);align-items:start}
@@ -116,8 +119,10 @@ select{padding-right:10px}
 .tile .sleeve{position:absolute;inset:0;transition:transform .2s ease;transform:perspective(700px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}
 .now .sig{color:var(--accent);font-weight:600}
 .tile:hover .sleeve,.tile:focus-visible .sleeve{transform:perspective(700px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateZ(24px)}
-.tile .disc{position:absolute;inset:4%;transition:transform .35s ease}
-.tile:hover .disc{transform:translateX(26%) rotate(40deg)}
+.tile .dslot{inset:4%;transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.tile .dslot .face{transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.tile:hover .dslot,.tile:focus-visible .dslot{transform:translateX(30%)}
+.tile:hover .dslot .face,.tile:focus-visible .dslot .face{transform:rotate(70deg)}
 .tile p{margin:8px 0 0;font-size:14px;line-height:1.3}
 .tile p span{display:block;color:var(--mute);font-size:13px}
 
@@ -131,10 +136,17 @@ select{padding-right:10px}
 .x{position:absolute;right:12px;top:10px;width:44px;height:44px;border:0;background:transparent;font-size:30px;cursor:pointer;z-index:5}
 .deck{position:relative;aspect-ratio:1/1.02;align-self:start}
 .turntable{position:absolute;inset:0;border-radius:14px;background:linear-gradient(145deg,#3a2a30,#1a1114);box-shadow:inset 0 1px 0 rgba(255,255,255,.08)}
-.platter{position:absolute;left:6%;top:6%;width:80%;aspect-ratio:1;border-radius:50%;background:#0c0809;box-shadow:0 0 0 6px #2b1f24,0 10px 30px rgba(0,0,0,.5)}
-.disc.big{position:absolute;inset:2%;transform:translateX(140%) rotate(0deg);transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.platter{position:absolute;left:6%;top:6%;width:80%;aspect-ratio:1;border-radius:50%;box-shadow:0 0 0 6px #2b1f24,0 10px 30px rgba(0,0,0,.5);
+  background:radial-gradient(circle,#3a3236 0 4%,transparent 4.5%),repeating-radial-gradient(circle,rgba(255,255,255,.035) 0 1px,transparent 1px 7px),radial-gradient(circle,#2a2326,#1b1517 70%,#120d0f)}
+.platter::after{content:"";position:absolute;inset:27%;border-radius:50%;border:1px solid rgba(255,255,255,.06)}
+.disc.big{position:absolute;inset:2%;transform:translateX(140%);transition:transform .8s cubic-bezier(.2,.8,.2,1);--hole:#0c0809}
+.disc.big .face{transform:rotate(-160deg);transition:transform .9s cubic-bezier(.2,.8,.2,1)}
 .sheet.in .disc.big{transform:none}
-.disc.big.spin{animation:spin 1.8s linear infinite}
+.sheet.in .disc.big .face{transform:none}
+.disc.big.spin .face{animation:spin 1.8s linear infinite}
+.matrix{font:13px/1.4 ui-monospace,Menlo,Consolas,monospace;color:var(--mute);margin:-6px 0 12px;overflow-wrap:anywhere}
+.matrix:empty{display:none}
+.tracks h3.cur{color:var(--accent)}
 .arm{position:absolute;right:7%;top:8%;width:4%;height:58%;transform-origin:50% 6%;transform:rotate(-4deg);transition:transform 1s cubic-bezier(.3,.7,.2,1);z-index:3}
 .arm::before{content:"";position:absolute;left:-60%;top:-4%;width:220%;aspect-ratio:1;border-radius:50%;background:radial-gradient(#d9d3d5,#8b8286)}
 .arm::after{content:"";position:absolute;left:30%;top:4%;width:40%;height:92%;background:linear-gradient(90deg,#9c9497,#e9e4e6,#9c9497);border-radius:3px}

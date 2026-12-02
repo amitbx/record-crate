@@ -1,0 +1,7 @@
+{
+  "name": "record-crate",
+  "private": true,
+  "type": "module",
+  "scripts": { "sync": "node scripts/sync-discogs.mjs" },
+  "dependencies": { "jpeg-js": "0.4.4" }
+}
