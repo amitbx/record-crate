@@ -1,7 +1,428 @@
 {
  "username": "amitbx",
- "updated": "2026-12-06T19:21:06.894Z",
+ "updated": "2026-12-08T00:34:09.366Z",
  "records": [
+  {
+   "id": 30417755,
+   "artist": "The 1975",
+   "title": "Live At Gorilla, Manchester 01.02.2023",
+   "year": 2024,
+   "label": "Dirty Hit",
+   "catno": "DH01886",
+   "formatText": "White",
+   "descriptions": [
+    "2×Vinyl",
+    "LP",
+    "Album",
+    "Record Store Day"
+   ],
+   "discCount": 2,
+   "genres": [
+    "Rock",
+    "Pop"
+   ],
+   "styles": [
+    "Indie Rock"
+   ],
+   "cover": "covers/30417755.jpg",
+   "coverColor": "#bebec0",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-12-06T15:32:08-08:00",
+   "tracklist": [
+    {
+     "position": "A1",
+     "title": "The 1975",
+     "duration": ""
+    },
+    {
+     "position": "A2",
+     "title": "The City",
+     "duration": ""
+    },
+    {
+     "position": "A3",
+     "title": "M.O.N.E.Y",
+     "duration": ""
+    },
+    {
+     "position": "A4",
+     "title": "Chocolate",
+     "duration": ""
+    },
+    {
+     "position": "B1",
+     "title": "Sex",
+     "duration": ""
+    },
+    {
+     "position": "B2",
+     "title": "Talk!",
+     "duration": ""
+    },
+    {
+     "position": "B3",
+     "title": "An Encounter",
+     "duration": ""
+    },
+    {
+     "position": "B4",
+     "title": "Heart Out",
+     "duration": ""
+    },
+    {
+     "position": "C1",
+     "title": "Settle Down",
+     "duration": ""
+    },
+    {
+     "position": "C2",
+     "title": "Robbers",
+     "duration": ""
+    },
+    {
+     "position": "C3",
+     "title": "Girls",
+     "duration": ""
+    },
+    {
+     "position": "C4",
+     "title": "12",
+     "duration": ""
+    },
+    {
+     "position": "D1",
+     "title": "She Way Out",
+     "duration": ""
+    },
+    {
+     "position": "D2",
+     "title": "Menswear",
+     "duration": ""
+    },
+    {
+     "position": "D3",
+     "title": "Pressure",
+     "duration": ""
+    },
+    {
+     "position": "D4",
+     "title": "Is There Somebody Who Can Watch You",
+     "duration": ""
+    }
+   ],
+   "country": "Worldwide",
+   "released": "20 Apr 2024",
+   "uri": "https://www.discogs.com/release/30417755-The-1975-Live-At-Gorilla-Manchester-01022023",
+   "matrix": [
+    {
+     "value": "DH01886 A MD Live on stage in show and concert 24 96 Mastering 0602458644340 [MPO logo]® 24 331413",
+     "side": "Side A runout"
+    },
+    {
+     "value": "DH01886 B MD Live on stage in show and concert 24 96 Mastering 0602458644340 [MPO logo]® 24 331047",
+     "side": "Side B runout"
+    },
+    {
+     "value": "DH01886 A MD Live on stage in show and concert 24 96 Mastering 0602458644567 [MPO logo]® 24 334226",
+     "side": "Side C runout"
+    },
+    {
+     "value": "DH01886 A MD Live on stage in show and concert  24 96 Mastering 0602458644357",
+     "side": "Side D runout"
+    }
+   ],
+   "pressingNotes": "Record Store Day 'RSD First' release, pressed to a quantity of 7,500 copies.\n\nA UMR release. \nMade In The EU.\n\"Made in France\" sticker on rear shrinkwrap.\n\nRunouts are hand-etched, except for MPO etchings which are stamped. · White",
+   "photos": [
+    {
+     "key": "d1",
+     "uri": "https://i.discogs.com/jko95fBUBrPxfOU05Y-sWIx1wDw_ZxhS1VCE9pLp2S0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNDE3/NzU1LTE3MTMyOTg3/NjUtNzc1OS5qcGVn.jpeg",
+     "thumb": "covers/thumbs/30417755-d1.jpg",
+     "w": 600,
+     "h": 600,
+     "kind": "other",
+     "score": 0,
+     "crop": [
+      0.5,
+      0.5,
+      0.4875
+     ]
+    },
+    {
+     "key": "d2",
+     "uri": "https://i.discogs.com/WsADvDcWRSDaVfSENmSIImt46I19dxIuvNRZjCLgaWI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNDE3/NzU1LTE3MTMyOTg3/NjUtMTgyOS5qcGVn.jpeg",
+     "thumb": "covers/thumbs/30417755-d2.jpg",
+     "w": 600,
+     "h": 600,
+     "kind": "other",
+     "score": 0.363,
+     "crop": [
+      0.5,
+      0.5,
+      0.3281
+     ]
+    }
+   ],
+   "photoVersion": 2,
+   "disc": null,
+   "discB": null,
+   "labelA": null,
+   "labelB": null
+  },
+  {
+   "id": 26822489,
+   "artist": "The 1975",
+   "title": "Live With The BBC Philharmonic Orchestra",
+   "year": 2023,
+   "label": "Dirty Hit",
+   "catno": "DH00303",
+   "formatText": "Clear",
+   "descriptions": [
+    "2×Vinyl",
+    "LP",
+    "Album",
+    "Record Store Day",
+    "Stereo"
+   ],
+   "discCount": 2,
+   "genres": [
+    "Rock",
+    "Pop"
+   ],
+   "styles": [
+    "Pop Rock"
+   ],
+   "cover": "covers/26822489.jpg",
+   "coverColor": "#bacce1",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-12-06T15:31:59-08:00",
+   "tracklist": [
+    {
+     "position": "A1",
+     "title": "I Like It When You Sleep, For You Are So Beautiful Yet So Unaware Of It",
+     "duration": ""
+    },
+    {
+     "position": "A2",
+     "title": "Love Me",
+     "duration": ""
+    },
+    {
+     "position": "B1",
+     "title": "A Change Of Heart",
+     "duration": ""
+    },
+    {
+     "position": "B2",
+     "title": "Somebody Else",
+     "duration": ""
+    },
+    {
+     "position": "B3",
+     "title": "Loving Someone",
+     "duration": ""
+    },
+    {
+     "position": "C1",
+     "title": "Please Be Naked",
+     "duration": ""
+    },
+    {
+     "position": "C2",
+     "title": "Lostmyhead",
+     "duration": ""
+    },
+    {
+     "position": "D1",
+     "title": "If I Believe You",
+     "duration": ""
+    },
+    {
+     "position": "D2",
+     "title": "Chocolate",
+     "duration": ""
+    },
+    {
+     "position": "D3",
+     "title": "The Sound",
+     "duration": ""
+    }
+   ],
+   "country": "Worldwide",
+   "released": "22 Apr 2023",
+   "uri": "https://www.discogs.com/release/26822489-The-1975-Live-With-The-BBC-Philharmonic-Orchestra",
+   "matrix": [
+    {
+     "value": "BH10651-01 A1 DH00303 A 6730531 Modernity Has Failed Us",
+     "side": "Side A runout, variant 1"
+    },
+    {
+     "value": "BH 10651-01 B1 Modernity Has Failed Us 6730531 DH 00303 B",
+     "side": "Side B runout, variant 1"
+    },
+    {
+     "value": "BH 10651-02 C1 Modernity Has Failed Us 6730532 DH 00303 C",
+     "side": "Side C runout, variant 1"
+    },
+    {
+     "value": "BH10651-02 D1 DH00303 D 6730532 Modernity Has Failed Us",
+     "side": "Side D runout, variant 1"
+    },
+    {
+     "value": "BH10651-01 A1 DH00303 A 6730531 Modernity Has Failed Us Kr SST ",
+     "side": "Side A runout, variant 2"
+    },
+    {
+     "value": "6730531 DH00303 B BH 10651-01 B1 Modernity Has Failed Us 1△ Kr SST",
+     "side": "Side B runout, variant 2"
+    },
+    {
+     "value": "6730532 DH00303 C BH 10651-02 C1 Modernity Has Failed Us Kr SST",
+     "side": "Side C runout, variant 2"
+    },
+    {
+     "value": "DH00303 D 670532 Modernity Has Failed Us BH10651-02 D1 Kr SST",
+     "side": "Side D runout, variant 2"
+    }
+   ],
+   "pressingNotes": "Record Store Day 2023 Exclusive. Limited to 2,500 copies in the US and 4,500 copies in the U.K.  \n\nIssued in gatefold jacket with printed inner sleeves.\n\nPromoted as 'clear' on the RSD website, the first LP is tinted blue while the second LP is tinted gray.\n\nMade in Germany.\n\n1st catalog number on rear cover, inner sleeves, & labels\n2nd catalog number on spine & rear cover\n\nRunouts are etched.\nFor variant 2, \"1△\" is mirrored on Side B. · Clear",
+   "photos": [
+    {
+     "key": "d1",
+     "uri": "https://i.discogs.com/czF7JEr8jjSZNpaEwy18zPbJ2lnb0KxqJYnoepzSKfQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODIy/NDg5LTE2ODIwMDE3/MDYtNDE2MC5qcGVn.jpeg",
+     "thumb": "covers/thumbs/26822489-d1.jpg",
+     "w": 600,
+     "h": 600,
+     "kind": "other",
+     "score": 0,
+     "crop": [
+      0.5,
+      0.5,
+      0.4875
+     ]
+    },
+    {
+     "key": "d2",
+     "uri": "https://i.discogs.com/LuqJg1Su55BETxgOcBelB_wrv8XXhGT32NqHFDca2Rs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODIy/NDg5LTE2ODIwMDE3/MDYtNjAyOC5qcGVn.jpeg",
+     "thumb": "covers/thumbs/26822489-d2.jpg",
+     "w": 600,
+     "h": 600,
+     "kind": "other",
+     "score": 0,
+     "crop": [
+      0.5,
+      0.5,
+      0.4875
+     ]
+    },
+    {
+     "key": "d3",
+     "uri": "https://i.discogs.com/--TuNgc9YvCIqpQI8ZGAb15RTjw3oZNuoAmod4NiBGw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODIy/NDg5LTE3MzkxMjI0/OTctMzU3OS5qcGVn.jpeg",
+     "thumb": "covers/thumbs/26822489-d3.jpg",
+     "w": 600,
+     "h": 600,
+     "kind": "other",
+     "score": 0.083,
+     "crop": [
+      0.55,
+      0.5,
+      0.4387
+     ]
+    },
+    {
+     "key": "d4",
+     "uri": "https://i.discogs.com/iM-7BQ2n-mf_C6_E8KEX5ziwubdQNHlZ91RcHuM3k4o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODIy/NDg5LTE3MzkxMjIw/MjgtNzQxNS5qcGVn.jpeg",
+     "thumb": "covers/thumbs/26822489-d4.jpg",
+     "w": 600,
+     "h": 600,
+     "kind": "other",
+     "score": 0.117,
+     "crop": [
+      0.5,
+      0.5,
+      0.4875
+     ]
+    },
+    {
+     "key": "d5",
+     "uri": "https://i.discogs.com/6rnoCm0BHxQlltJKY8DAOWA7rSJL87qHAqGASbkh3Gc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODIy/NDg5LTE3MzkxMjIw/MjgtNzY0MS5qcGVn.jpeg",
+     "thumb": "covers/thumbs/26822489-d5.jpg",
+     "w": 600,
+     "h": 600,
+     "kind": "other",
+     "score": 0.085,
+     "crop": [
+      0.625,
+      0.625,
+      0.3305
+     ]
+    },
+    {
+     "key": "d6",
+     "uri": "https://i.discogs.com/5gakM_NnQmdIatHUiNlQAsa31D4o7HQv1b9i9-OrFqc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODIy/NDg5LTE3MzkxMjIw/MjctNTYyMS5qcGVn.jpeg",
+     "thumb": "covers/thumbs/26822489-d6.jpg",
+     "w": 600,
+     "h": 600,
+     "kind": "other",
+     "score": 0.1,
+     "crop": [
+      0.5,
+      0.5,
+      0.4875
+     ]
+    },
+    {
+     "key": "d7",
+     "uri": "https://i.discogs.com/GibwfAj6acaZ69ETgxp2PLcnqQEy1N0h9VG14F2Ul1o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODIy/NDg5LTE3MzkxMjIw/MjgtNjQ4NS5qcGVn.jpeg",
+     "thumb": "covers/thumbs/26822489-d7.jpg",
+     "w": 600,
+     "h": 600,
+     "kind": "other",
+     "score": 0.084,
+     "crop": [
+      0.4,
+      0.6,
+      0.3525
+     ]
+    },
+    {
+     "key": "d8",
+     "uri": "https://i.discogs.com/_WJcaDcgSpdhvrxJc-NRzatHB5NUWNbbQb3YMKLt2oI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODIy/NDg5LTE2ODIwMDE3/MjUtNDA1MC5qcGVn.jpeg",
+     "thumb": "covers/thumbs/26822489-d8.jpg",
+     "w": 600,
+     "h": 600,
+     "kind": "other",
+     "score": 0.134,
+     "crop": [
+      0.475,
+      0.625,
+      0.3656
+     ]
+    },
+    {
+     "key": "d9",
+     "uri": "https://i.discogs.com/hwMYqgTZstdLt-FAbH-_T4zL0n96owifb1qZSt_edTw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODIy/NDg5LTE2ODIwMDE3/MjUtMjY2Mi5qcGVn.jpeg",
+     "thumb": "covers/thumbs/26822489-d9.jpg",
+     "w": 600,
+     "h": 600,
+     "kind": "other",
+     "score": 0.34,
+     "crop": [
+      0.525,
+      0.525,
+      0.1692
+     ]
+    }
+   ],
+   "photoVersion": 2,
+   "disc": null,
+   "discB": null,
+   "labelA": null,
+   "labelB": null
+  },
   {
    "id": 4883505,
    "artist": "Arctic Monkeys",
