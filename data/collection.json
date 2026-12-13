@@ -1,7 +1,279 @@
 {
  "username": "amitbx",
- "updated": "2026-12-12T04:17:51.329Z",
+ "updated": "2026-12-13T02:59:17.067Z",
  "records": [
+  {
+   "id": 15483049,
+   "artist": "Phoebe Bridgers",
+   "title": "Punisher",
+   "year": 2020,
+   "label": "Dead Oceans",
+   "catno": "DOC200",
+   "formatText": "Blue With Kind Of Swirly Silver",
+   "descriptions": [
+    "LP",
+    "Album",
+    "Limited Edition"
+   ],
+   "discCount": 1,
+   "genres": [
+    "Rock",
+    "Folk, World, & Country"
+   ],
+   "styles": [
+    "Indie Rock",
+    "Folk"
+   ],
+   "cover": "covers/15483049.jpg",
+   "coverColor": "#2a1f20",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-12-12T12:44:24-08:00",
+   "tracklist": [
+    {
+     "position": "A1",
+     "title": "DVD Menu",
+     "duration": ""
+    },
+    {
+     "position": "A2",
+     "title": "Garden Song",
+     "duration": ""
+    },
+    {
+     "position": "A3",
+     "title": "Kyoto",
+     "duration": ""
+    },
+    {
+     "position": "A4",
+     "title": "Punisher",
+     "duration": ""
+    },
+    {
+     "position": "A5",
+     "title": "Halloween",
+     "duration": ""
+    },
+    {
+     "position": "A6",
+     "title": "Chinese Satellite",
+     "duration": ""
+    },
+    {
+     "position": "B7",
+     "title": "Moon Song",
+     "duration": ""
+    },
+    {
+     "position": "B8",
+     "title": "Savior Complex",
+     "duration": ""
+    },
+    {
+     "position": "B9",
+     "title": "ICU",
+     "duration": ""
+    },
+    {
+     "position": "B10",
+     "title": "Graceland Too",
+     "duration": ""
+    },
+    {
+     "position": "B11",
+     "title": "I Know The End",
+     "duration": ""
+    }
+   ],
+   "country": "US",
+   "released": "19 Jun 2020",
+   "uri": "https://www.discogs.com/release/15483049-Phoebe-Bridgers-Punisher",
+   "matrix": [
+    {
+     "value": "DOC200LP-A cut 3-11-20 ♡ CM ♡",
+     "side": "Side A"
+    },
+    {
+     "value": "DOC200LP-B CM",
+     "side": "Side B"
+    }
+   ],
+   "pressingNotes": "Secretly Store/bandcamp exclusive.\n\n\"LP pre-orders will come with an exclusive 12x12 print featuring artwork from Open Sea on one side, and a piece entitled 'Yesterday, Tomorrow.' written by the venerable Carmen Maria Machado on the other.\"\n\nGatefold sleeve.\nIncludes a download code.\nIncludes a lyrics booklet.\nTracks are numbered sequentially across sides on the release.\n\n©&℗ 2020 Dead Oceans, Inc.\n\nRecorded at Sound City Studios, Van Nuys, CA\nMixed [...]  at ARC Studios, Omaha, NE\nMastered [...] at Gateway Mastering Studios, Portland, ME\n\nPublishers:\nPhoebe Bridgers, Whatever Mom Music | ASCA",
+   "photos": [
+    {
+     "key": "d1",
+     "uri": "https://i.discogs.com/JGnlWWAztjOGSdsAi-j53yZNXL9zYE7gyJ-4e5pQgRI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDgz/MDQ5LTE3MjA1NTA5/NjQtMTA4Mi5qcGVn.jpeg",
+     "thumb": "covers/thumbs/15483049-d1.jpg",
+     "w": 600,
+     "h": 600,
+     "kind": "other",
+     "score": 0.128,
+     "crop": [
+      0.5,
+      0.7,
+      0.2925
+     ]
+    },
+    {
+     "key": "d2",
+     "uri": "https://i.discogs.com/LeTnOJHVDhtRpXLV6_aeKHuxkxe6dCnfBwHt1zDlYv0/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDgz/MDQ5LTE3MjA1NTA5/NjUtNDkxOC5qcGVn.jpeg",
+     "thumb": "covers/thumbs/15483049-d2.jpg",
+     "w": 600,
+     "h": 595,
+     "kind": "other",
+     "score": 0.029,
+     "crop": [
+      0.5,
+      0.5,
+      0.4875
+     ]
+    },
+    {
+     "key": "d3",
+     "uri": "https://i.discogs.com/V703_XjEKufpdZXqKtjnQhE9x4_BerqO3oZrziVrMaw/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDgz/MDQ5LTE3MjA1NTA5/NjQtNTIyNC5qcGVn.jpeg",
+     "thumb": "covers/thumbs/15483049-d3.jpg",
+     "w": 600,
+     "h": 592,
+     "kind": "other",
+     "score": 0.058,
+     "crop": [
+      0.55,
+      0.5,
+      0.4449
+     ]
+    },
+    {
+     "key": "d4",
+     "uri": "https://i.discogs.com/bUGEdyOqbRWKgv5m5B76brQZRrEhLwz9Egpt3Haxt38/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDgz/MDQ5LTE3MjA1NTA5/NjUtMjM3My5qcGVn.jpeg",
+     "thumb": "covers/thumbs/15483049-d4.jpg",
+     "w": 600,
+     "h": 598,
+     "kind": "other",
+     "score": 0.043,
+     "crop": [
+      0.475,
+      0.45,
+      0.4388
+     ]
+    },
+    {
+     "key": "d5",
+     "uri": "https://i.discogs.com/N22EJHbxVFOQoPWAOcZvK7CVjpBRhpAZywctZIoZr7c/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDgz/MDQ5LTE3MjA1NTA5/NjQtODYwMy5qcGVn.jpeg",
+     "thumb": "covers/thumbs/15483049-d5.jpg",
+     "w": 600,
+     "h": 597,
+     "kind": "other",
+     "score": 0.051,
+     "crop": [
+      0.55,
+      0.5,
+      0.4387
+     ]
+    },
+    {
+     "key": "d6",
+     "uri": "https://i.discogs.com/iWLdb6sbMYW4HAnoNx-SPcFLmvDQ29gg9teDakN9Ndo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDgz/MDQ5LTE1OTIzMjA0/NTMtNjU3NS5qcGVn.jpeg",
+     "thumb": "covers/thumbs/15483049-d6.jpg",
+     "w": 600,
+     "h": 600,
+     "kind": "other",
+     "score": 0.168,
+     "crop": [
+      0.35,
+      0.65,
+      0.3412
+     ]
+    },
+    {
+     "key": "d7",
+     "uri": "https://i.discogs.com/tsgjl2esD0XWNDUnfplTzPhEO-nqTLMlhP5SoBwLoNQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDgz/MDQ5LTE1OTIzMjA0/NTctMzc1MC5qcGVn.jpeg",
+     "thumb": "covers/thumbs/15483049-d7.jpg",
+     "w": 600,
+     "h": 600,
+     "kind": "other",
+     "score": 0,
+     "crop": [
+      0.5,
+      0.5,
+      0.4875
+     ]
+    },
+    {
+     "key": "d8",
+     "uri": "https://i.discogs.com/QtnEeq5BkIvcpfLC_afaq1x144xOdw631iqq7sP2EOg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDgz/MDQ5LTE3MjA1NTA5/NjQtNjAyMC5qcGVn.jpeg",
+     "thumb": "covers/thumbs/15483049-d8.jpg",
+     "w": 600,
+     "h": 600,
+     "kind": "disc",
+     "score": 0.591,
+     "crop": [
+      0.5,
+      0.5,
+      0.4594
+     ]
+    },
+    {
+     "key": "d9",
+     "uri": "https://i.discogs.com/KPrHqocmB5UsHQANmHsgMeG07OQZLPV7TbWiEKLLyGA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDgz/MDQ5LTE3MjA1NTA5/NjQtNzM4OS5qcGVn.jpeg",
+     "thumb": "covers/thumbs/15483049-d9.jpg",
+     "w": 600,
+     "h": 600,
+     "kind": "disc",
+     "score": 0.67,
+     "crop": [
+      0.5,
+      0.5,
+      0.4406
+     ]
+    },
+    {
+     "key": "d10",
+     "uri": "https://i.discogs.com/Rf8ZwPWVstbCcnsMHQp0RESvLcVrH1gMuDqxYgLroGI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDgz/MDQ5LTE3MjA1NTA5/NjQtODQ1Ni5qcGVn.jpeg",
+     "thumb": "covers/thumbs/15483049-d10.jpg",
+     "w": 600,
+     "h": 600,
+     "kind": "disc",
+     "score": 0.576,
+     "crop": [
+      0.5,
+      0.5,
+      0.4406
+     ]
+    },
+    {
+     "key": "d11",
+     "uri": "https://i.discogs.com/vyjGua47LzRXAB1BbwkmYNTpXDieiE-hAcLKlcmCSsU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDgz/MDQ5LTE3MjA1NTA5/NjQtMjQzMi5qcGVn.jpeg",
+     "thumb": "covers/thumbs/15483049-d11.jpg",
+     "w": 600,
+     "h": 600,
+     "kind": "disc",
+     "score": 0.565,
+     "crop": [
+      0.5,
+      0.5,
+      0.4594
+     ]
+    }
+   ],
+   "photoVersion": 2,
+   "disc": {
+    "key": "d9",
+    "src": "covers/15483049-disc.jpg",
+    "w": 600,
+    "h": 600,
+    "crop": [
+     0.5,
+     0.5,
+     0.4406
+    ],
+    "auto": true
+   },
+   "discB": null,
+   "labelA": null,
+   "labelB": null
+  },
   {
    "id": 30417755,
    "artist": "The 1975",
