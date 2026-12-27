@@ -1,7 +1,816 @@
 {
  "username": "amitbx",
- "updated": "2026-12-26T16:52:49.209Z",
+ "updated": "2026-12-27T17:25:12.396Z",
  "records": [
+  {
+   "id": 15063478,
+   "artist": "The Strokes",
+   "title": "The New Abnormal",
+   "year": 2020,
+   "label": "RCA",
+   "catno": "19439-70588-1SLV1",
+   "formatText": "180g",
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "discCount": 1,
+   "genres": [
+    "Rock"
+   ],
+   "styles": [
+    "Alternative Rock",
+    "Synth-pop"
+   ],
+   "cover": "covers/15063478.jpg",
+   "coverColor": "#8f8978",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-12-26T19:01:36-08:00",
+   "tracklist": [
+    {
+     "position": "A1",
+     "title": "The Adults Are Talking",
+     "duration": ""
+    },
+    {
+     "position": "A2",
+     "title": "Selfless",
+     "duration": ""
+    },
+    {
+     "position": "A3",
+     "title": "Brooklyn Bridge To Chorus",
+     "duration": ""
+    },
+    {
+     "position": "A4",
+     "title": "Bad Decisions",
+     "duration": ""
+    },
+    {
+     "position": "A5",
+     "title": "Eternal Summer",
+     "duration": ""
+    },
+    {
+     "position": "B1",
+     "title": "At The Door",
+     "duration": ""
+    },
+    {
+     "position": "B2",
+     "title": "Why Are Sundays So Depressing",
+     "duration": ""
+    },
+    {
+     "position": "B3",
+     "title": "Not The Same Anymore",
+     "duration": ""
+    },
+    {
+     "position": "B4",
+     "title": "Ode To The Mets",
+     "duration": ""
+    }
+   ],
+   "country": "USA & Canada",
+   "released": "10 Apr 2020",
+   "uri": "https://www.discogs.com/release/15063478-The-Strokes-The-New-Abnormal",
+   "matrix": [
+    {
+     "value": "19439-70588-1SA",
+     "side": "Side A label"
+    },
+    {
+     "value": "19439-70588-1SB",
+     "side": "Side B label"
+    },
+    {
+     "value": "19439-70588-1-SA  34232.1(3)... BG",
+     "side": "Side A runout"
+    },
+    {
+     "value": "19439-70588-1-SB  34232.2(3)... BG",
+     "side": "Side B runout"
+    }
+   ],
+   "pressingNotes": "Packaged in a hard plastic (PVC) outer sleeve with cling plastic wrap.\nIncludes a custom inner sleeve, a foldout poster, and a download card.\nTrack numbering is sequential across sides.\n\nAll songs [...] © 2020 The Strokes Band Music (ASCAP), all rights administered by BMG Rights Management (US) LLC d/b/a BMG Gold Songs\nExcept\n\"Eternal Summer\" [...] © 2020 BMG Gold Songs / The Strokes Band Music (ASCAP) and EMI Songs Ltd. c/o EMI Blackwood Music Inc. (BMI) - All rights administered by BMG Rights Management (US) LLC and Sony/ATV Music Publishing\n\"At The Door\" [...] © 2020 The Strokes Band Music ",
+   "photos": [
+    {
+     "key": "d1",
+     "uri": "https://i.discogs.com/2L78vPc3Z_bQitR_mS-88Kzh8OZ7hirsDC-2ZKCgk_c/rs:fit/g:sm/q:90/h:583/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MDYz/NDc4LTE1OTI2ODcx/MjktMTc2NC5qcGVn.jpeg",
+     "thumb": "covers/thumbs/15063478-d1.jpg",
+     "w": 600,
+     "h": 583,
+     "kind": "disc",
+     "score": 0.461,
+     "crop": [
+      0.5,
+      0.525,
+      0.1514
+     ]
+    },
+    {
+     "key": "d2",
+     "uri": "https://i.discogs.com/IuoRCSI3TZDZoLSqKT9Q3kzxN8-5KavP8O7cYz53_UQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MDYz/NDc4LTE1OTI2ODcx/MzAtMzI2Mi5qcGVn.jpeg",
+     "thumb": "covers/thumbs/15063478-d2.jpg",
+     "w": 600,
+     "h": 600,
+     "kind": "other",
+     "score": 0.123,
+     "crop": [
+      0.5,
+      0.5,
+      0.4594
+     ]
+    },
+    {
+     "key": "d3",
+     "uri": "https://i.discogs.com/nnSt1HNShq-EjEBW0Jj1htedXkh7iBTQUOlESm2XIZ8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MDYz/NDc4LTE1OTI2ODcx/MzAtNDE1OS5qcGVn.jpeg",
+     "thumb": "covers/thumbs/15063478-d3.jpg",
+     "w": 600,
+     "h": 600,
+     "kind": "other",
+     "score": 0.126,
+     "crop": [
+      0.5,
+      0.5,
+      0.3469
+     ]
+    },
+    {
+     "key": "d4",
+     "uri": "https://i.discogs.com/e53x8B41RsmRXCroMaDG5iDZY044qf9ZNU5Z_A-IC10/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MDYz/NDc4LTE1OTI2ODcx/MzEtOTMzMC5qcGVn.jpeg",
+     "thumb": "covers/thumbs/15063478-d4.jpg",
+     "w": 600,
+     "h": 594,
+     "kind": "other",
+     "score": 0.029,
+     "crop": [
+      0.5,
+      0.5,
+      0.4594
+     ]
+    },
+    {
+     "key": "d5",
+     "uri": "https://i.discogs.com/bAlkYGbmjpqpj1REdGVH7sqrl5VN5T5YD16oWwhnnoc/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MDYz/NDc4LTE1OTI2ODcx/MjgtNTk0My5qcGVn.jpeg",
+     "thumb": "covers/thumbs/15063478-d5.jpg",
+     "w": 600,
+     "h": 587,
+     "kind": "other",
+     "score": 0.002,
+     "crop": [
+      0.5,
+      0.5,
+      0.4875
+     ]
+    },
+    {
+     "key": "d6",
+     "uri": "https://i.discogs.com/wwQ2hIv5Yd8mpOVPy9IpmKcFkcjjy22L7nP5IaI4peo/rs:fit/g:sm/q:90/h:578/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MDYz/NDc4LTE1OTI2ODcx/MjktODU1OC5qcGVn.jpeg",
+     "thumb": "covers/thumbs/15063478-d6.jpg",
+     "w": 600,
+     "h": 578,
+     "kind": "disc",
+     "score": 0.526,
+     "crop": [
+      0.5,
+      0.5,
+      0.1594
+     ]
+    },
+    {
+     "key": "d7",
+     "uri": "https://i.discogs.com/FUkKEOYb6cN1i8S4XUFGSJzWW6ZwUAJ5Y4VYhSJna1E/rs:fit/g:sm/q:90/h:582/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MDYz/NDc4LTE1OTI2ODcx/MjktNjU4Ni5qcGVn.jpeg",
+     "thumb": "covers/thumbs/15063478-d7.jpg",
+     "w": 600,
+     "h": 582,
+     "kind": "label",
+     "score": 0.57,
+     "crop": [
+      0.5,
+      0.5,
+      0.1577
+     ]
+    },
+    {
+     "key": "d8",
+     "uri": "https://i.discogs.com/un9Bz14-ZfhqcqiTiw5YER2bcAQ3LaHNL_PTpfxiZJc/rs:fit/g:sm/q:90/h:400/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MDYz/NDc4LTE1OTI0OTQy/ODQtNjI2MS5qcGVn.jpeg",
+     "thumb": "covers/thumbs/15063478-d8.jpg",
+     "w": 600,
+     "h": 400,
+     "kind": "other",
+     "score": 0.03,
+     "crop": [
+      0.475,
+      0.5,
+      0.4594
+     ]
+    },
+    {
+     "key": "d9",
+     "uri": "https://i.discogs.com/em5iJSkuxaqo5UTMTWT8dcmZsgztk_5cfY9nwmmLP_A/rs:fit/g:sm/q:90/h:600/w:411/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MDYz/NDc4LTE1OTI0OTQy/ODItMzA3Ni5qcGVn.jpeg",
+     "thumb": "covers/thumbs/15063478-d9.jpg",
+     "w": 411,
+     "h": 600,
+     "kind": "other",
+     "score": 0.129,
+     "crop": [
+      0.35,
+      0.675,
+      0.2034
+     ]
+    },
+    {
+     "key": "d10",
+     "uri": "https://i.discogs.com/2gwnQL8WruutomFgYAZGtE155t5DDmobIdkm-FIzA34/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MDYz/NDc4LTE1OTI2ODcx/MzEtMTkzNC5qcGVn.jpeg",
+     "thumb": "covers/thumbs/15063478-d10.jpg",
+     "w": 600,
+     "h": 595,
+     "kind": "other",
+     "score": 0.094,
+     "crop": [
+      0.3,
+      0.425,
+      0.1069
+     ]
+    },
+    {
+     "key": "d11",
+     "uri": "https://i.discogs.com/-pnCQkqIpbLbteXMnwl3oJqOyenQOOPCnwOfINFnn3w/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MDYz/NDc4LTE1OTI2ODcx/MjktNzk5MC5qcGVn.jpeg",
+     "thumb": "covers/thumbs/15063478-d11.jpg",
+     "w": 600,
+     "h": 594,
+     "kind": "other",
+     "score": 0.017,
+     "crop": [
+      0.5,
+      0.5,
+      0.2156
+     ]
+    }
+   ],
+   "photoVersion": 2,
+   "disc": {
+    "key": "d6",
+    "src": "covers/15063478-disc.jpg",
+    "w": 600,
+    "h": 578,
+    "crop": [
+     0.5,
+     0.5,
+     0.1594
+    ],
+    "auto": true
+   },
+   "discB": null,
+   "labelA": {
+    "key": "d7",
+    "src": "covers/15063478-labelA.jpg",
+    "w": 600,
+    "h": 582,
+    "crop": [
+     0.5,
+     0.5,
+     0.1577
+    ],
+    "auto": true
+   },
+   "labelB": null
+  },
+  {
+   "id": 33601662,
+   "artist": "Pink Floyd",
+   "title": "The Dark Side Of The Moon",
+   "year": 2025,
+   "label": "Columbia",
+   "catno": "19658720271",
+   "formatText": "50th Anniversary, Gatefold, 180 g",
+   "descriptions": [
+    "LP",
+    "Album",
+    "Limited Edition",
+    "Reissue",
+    "Remastered",
+    "Stereo"
+   ],
+   "discCount": 1,
+   "genres": [
+    "Rock"
+   ],
+   "styles": [
+    "Prog Rock",
+    "Art Rock"
+   ],
+   "cover": "covers/33601662.jpg",
+   "coverColor": "#30302c",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-12-26T19:01:04-08:00",
+   "tracklist": [
+    {
+     "position": "A1a",
+     "title": "Speak To Me",
+     "duration": "1:30"
+    },
+    {
+     "position": "A1b",
+     "title": "Breathe (In The Air)",
+     "duration": "2:43"
+    },
+    {
+     "position": "A2",
+     "title": "On The Run",
+     "duration": "3:30"
+    },
+    {
+     "position": "A3",
+     "title": "Time",
+     "duration": "6:53"
+    },
+    {
+     "position": "A4",
+     "title": "The Great Gig In The Sky",
+     "duration": "4:15"
+    },
+    {
+     "position": "B1",
+     "title": "Money",
+     "duration": "6:30"
+    },
+    {
+     "position": "B2",
+     "title": "Us And Them",
+     "duration": "7:51"
+    },
+    {
+     "position": "B3",
+     "title": "Any Colour You Like",
+     "duration": "3:24"
+    },
+    {
+     "position": "B4",
+     "title": "Brain Damage",
+     "duration": "3:50"
+    },
+    {
+     "position": "B5",
+     "title": "Eclipse",
+     "duration": "1:45"
+    }
+   ],
+   "country": "Worldwide",
+   "released": "28 Mar 2025",
+   "uri": "https://www.discogs.com/release/33601662-Pink-Floyd-The-Dark-Side-Of-The-Moon",
+   "matrix": [
+    {
+     "value": "19658720271A",
+     "side": "Label, side A"
+    },
+    {
+     "value": "19658720271B",
+     "side": "Label, side B"
+    },
+    {
+     "value": "37720 15A [stamped] BG LI ▽ 19658720271-A 50TH [etched]",
+     "side": "Runout, side A, variant 1"
+    },
+    {
+     "value": "37720 13B [stamped] BG LI ▽ D 19658720271-B 50TH [etched]",
+     "side": "Runout, side B, variant 1"
+    },
+    {
+     "value": "37720 15A [stamped] BG LI ▽ 19658720271-A C 50TH [etched]",
+     "side": "Runout, side A, variant 2"
+    },
+    {
+     "value": "37720 13B [stamped] BG LI ▽ D 19658720271-B 50TH [etched]",
+     "side": "Runout, side B, variant 2"
+    },
+    {
+     "value": "37720 17A [stamped] BG ▽ 19658720271-A 50TH [etched]",
+     "side": "Runout, side A, variant 3"
+    },
+    {
+     "value": "37720 15B [stamped] BG ▽ 19658720271-B 50TH [etched]",
+     "side": "Runout, side B, variant 3"
+    }
+   ],
+   "pressingNotes": "2025 version of the 2023 James Guthrie remaster of The Dark Side Of The Moon, initially only available in the 50th Anniversary Box Set. 180 g vinyl in gatefold sleeve, with original posters and stickers.\n\n2025 reissue with Columbia and Sony Music (new logo) as labels. Available globally, in Europe this reissue replaced Parlophone-labeled pressings after Sony Music acquired Pink Floyd Music Limited in October 2024.\n\nDistributed in the U.S.A. by Sony Music Entertainment, 25 Madison Avenue, New York, NY 10010-6801 / Distributed in Europe by Sony Music Entertainment International Services GmbH and",
+   "photos": [
+    {
+     "key": "d1",
+     "uri": "https://i.discogs.com/N3CoWVTIIw3WK3487xHAOGjp1g_jrLhbstqwQUkZ6xc/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNjAx/NjYyLTE3NDM3Nzgx/NDUtODI3Mi5wbmc.jpeg",
+     "thumb": "covers/thumbs/33601662-d1.jpg",
+     "w": 600,
+     "h": 596,
+     "kind": "other",
+     "score": 0.064,
+     "crop": [
+      0.6,
+      0.65,
+      0.2297
+     ]
+    },
+    {
+     "key": "d2",
+     "uri": "https://i.discogs.com/0OID1rU3VtrVBNQr901cgXfKo0d-nLBTYJsJKDQg7nU/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNjAx/NjYyLTE3NDM3Nzgx/NDMtNTMxMC5wbmc.jpeg",
+     "thumb": "covers/thumbs/33601662-d2.jpg",
+     "w": 595,
+     "h": 600,
+     "kind": "other",
+     "score": 0.025,
+     "crop": [
+      0.5,
+      0.5,
+      0.4875
+     ]
+    },
+    {
+     "key": "d3",
+     "uri": "https://i.discogs.com/eEAElKPQgQwuMMezQJGOcZbS2-zPgvzcovpgCYo3cqc/rs:fit/g:sm/q:90/h:566/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNjAx/NjYyLTE3NDQ5OTYx/MDEtNDcwNS5qcGVn.jpeg",
+     "thumb": "covers/thumbs/33601662-d3.jpg",
+     "w": 600,
+     "h": 566,
+     "kind": "other",
+     "score": 0.123,
+     "crop": [
+      0.3,
+      0.7,
+      0.2925
+     ]
+    },
+    {
+     "key": "d4",
+     "uri": "https://i.discogs.com/lF7cOe1oyYwdfI2HEkNPhzAwOUoTdOx94Ge_ymM6904/rs:fit/g:sm/q:90/h:579/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNjAx/NjYyLTE3NDQ5OTYx/MDEtNzY1Mi5qcGVn.jpeg",
+     "thumb": "covers/thumbs/33601662-d4.jpg",
+     "w": 600,
+     "h": 579,
+     "kind": "other",
+     "score": 0.046,
+     "crop": [
+      0.5,
+      0.475,
+      0.4631
+     ]
+    },
+    {
+     "key": "d5",
+     "uri": "https://i.discogs.com/uxWv0uaMt2sMGS_pEd0nRwmu07wRY5kEmUViOSrm5_c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNjAx/NjYyLTE3NTk5OTI4/NzAtNjk1OS5wbmc.jpeg",
+     "thumb": "covers/thumbs/33601662-d5.jpg",
+     "w": 600,
+     "h": 600,
+     "kind": "other",
+     "score": 0.192,
+     "crop": [
+      0.5,
+      0.5,
+      0.4031
+     ]
+    },
+    {
+     "key": "d6",
+     "uri": "https://i.discogs.com/wyHgvlswMTvJRswSEtAxUad7uFXpp12096ZrsPI5Io4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNjAx/NjYyLTE3NTk5OTI4/NzAtNTcxNi5wbmc.jpeg",
+     "thumb": "covers/thumbs/33601662-d6.jpg",
+     "w": 600,
+     "h": 600,
+     "kind": "other",
+     "score": 0.192,
+     "crop": [
+      0.5,
+      0.5,
+      0.4219
+     ]
+    },
+    {
+     "key": "d7",
+     "uri": "https://i.discogs.com/3CAFevyvVPvF964t4d1nBcCsHGXYoAyQjJErrp7rUj0/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNjAx/NjYyLTE3NDQ5OTU4/NTYtODEwMC5qcGVn.jpeg",
+     "thumb": "covers/thumbs/33601662-d7.jpg",
+     "w": 600,
+     "h": 450,
+     "kind": "other",
+     "score": 0.175,
+     "crop": [
+      0.475,
+      0.65,
+      0.1509
+     ]
+    },
+    {
+     "key": "d8",
+     "uri": "https://i.discogs.com/UHxNXXY7zChVLEMbDTThQ5EU8_LO3qgUEgCBAGUIKfM/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNjAx/NjYyLTE3NDQ5OTU4/NTQtOTI3MS5qcGVn.jpeg",
+     "thumb": "covers/thumbs/33601662-d8.jpg",
+     "w": 600,
+     "h": 450,
+     "kind": "other",
+     "score": 0.075,
+     "crop": [
+      0.375,
+      0.5,
+      0.4875
+     ]
+    },
+    {
+     "key": "d9",
+     "uri": "https://i.discogs.com/yfrchn3TcCo5NN4QvuPmKdV0_UZ4__cZ2J90BEv5XKA/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNjAx/NjYyLTE3NDQ5OTU4/NTUtMjE2OC5qcGVn.jpeg",
+     "thumb": "covers/thumbs/33601662-d9.jpg",
+     "w": 600,
+     "h": 450,
+     "kind": "other",
+     "score": 0.172,
+     "crop": [
+      0.5,
+      0.6,
+      0.3525
+     ]
+    },
+    {
+     "key": "d10",
+     "uri": "https://i.discogs.com/yj3fahhINBhxhxcDNlPxkRqTs0oKrORte6K-yOVIhTo/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNjAx/NjYyLTE3NDQ5OTU4/NTUtMjU4NC5qcGVn.jpeg",
+     "thumb": "covers/thumbs/33601662-d10.jpg",
+     "w": 600,
+     "h": 450,
+     "kind": "other",
+     "score": 0.128,
+     "crop": [
+      0.65,
+      0.5,
+      0.3762
+     ]
+    },
+    {
+     "key": "d11",
+     "uri": "https://i.discogs.com/FKrijA3NG0UG3X9-SW4id5-jYmrePcRY5Ctw7AhXt1Y/rs:fit/g:sm/q:90/h:600/w:391/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNjAx/NjYyLTE3NDM3Nzgx/NDQtNDY4OC5wbmc.jpeg",
+     "thumb": "covers/thumbs/33601662-d11.jpg",
+     "w": 391,
+     "h": 600,
+     "kind": "other",
+     "score": 0.166,
+     "crop": [
+      0.35,
+      0.675,
+      0.2953
+     ]
+    }
+   ],
+   "photoVersion": 2,
+   "disc": null,
+   "discB": null,
+   "labelA": null,
+   "labelB": null
+  },
+  {
+   "id": 23452175,
+   "artist": "The Chainsmokers",
+   "title": "So Far So Good",
+   "year": 2022,
+   "label": "Sony Music",
+   "catno": "19439931431",
+   "formatText": "Crème",
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "discCount": 1,
+   "genres": [
+    "Electronic",
+    "Pop"
+   ],
+   "styles": [
+    "Dance-pop",
+    "Synth-pop",
+    "Future Bass",
+    "Trap",
+    "Electro"
+   ],
+   "cover": "covers/23452175.jpg",
+   "coverColor": "#6b64ac",
+   "signed": false,
+   "notes": "",
+   "rating": 0,
+   "added": "2026-12-26T18:59:37-08:00",
+   "tracklist": [
+    {
+     "position": "A1",
+     "title": "Riptide",
+     "duration": "2:51"
+    },
+    {
+     "position": "A2",
+     "title": "High",
+     "duration": "2:55"
+    },
+    {
+     "position": "A3",
+     "title": "Ipad",
+     "duration": "3:22"
+    },
+    {
+     "position": "A4",
+     "title": "Maradona",
+     "duration": "3:43"
+    },
+    {
+     "position": "A5",
+     "title": "Solo Mission",
+     "duration": "4:25"
+    },
+    {
+     "position": "A6",
+     "title": "Something Different",
+     "duration": "2:34"
+    },
+    {
+     "position": "B1",
+     "title": "I Love U",
+     "duration": "3:05"
+    },
+    {
+     "position": "B2",
+     "title": "If You're Serious",
+     "duration": "3:44"
+    },
+    {
+     "position": "B3",
+     "title": "Channel 1",
+     "duration": "3:19"
+    },
+    {
+     "position": "B4",
+     "title": "Testing",
+     "duration": "3:39"
+    },
+    {
+     "position": "B5",
+     "title": "In Too Deep",
+     "duration": "3:14"
+    },
+    {
+     "position": "B6",
+     "title": "I Hope You Change Your Mind",
+     "duration": "3:24"
+    },
+    {
+     "position": "B7",
+     "title": "Cyanide",
+     "duration": "4:33"
+    }
+   ],
+   "country": "Europe",
+   "released": "03 Jun 2022",
+   "uri": "https://www.discogs.com/release/23452175-The-Chainsmokers-So-Far-So-Good",
+   "matrix": [],
+   "pressingNotes": "C & P 2022 Disrupto Records/Columbia Records. Distribued By Sony Music Entertainment. Sony Music Entertainment International Services GMBH, PO Box 510, 33311 Gütersloh, Germany. Columbia Is The Exclusive Trademark Of Sony Music Entertainment. All Trademarks And Logos Are Protected. All Rights Reserved. Made In The EU. LC00162 / 19439991431\n\nTHECHAINSMOKERS.COM / DISRUPTORRECORDS.COM / COLUMBIARECORDS.COM · Crème",
+   "photos": [
+    {
+     "key": "d1",
+     "uri": "https://i.discogs.com/FJUEoe2kyJPyrkSRSoKX9fD1F40j-ZKgUPx0897hhqU/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNDUy/MTc1LTE2NTQ1MDMz/NTctODIzOS5qcGVn.jpeg",
+     "thumb": "covers/thumbs/23452175-d1.jpg",
+     "w": 596,
+     "h": 600,
+     "kind": "other",
+     "score": 0.09,
+     "crop": [
+      0.5,
+      0.5,
+      0.4031
+     ]
+    },
+    {
+     "key": "d2",
+     "uri": "https://i.discogs.com/0FAnKPkaIYYDgR8rxL2MH1f4Q9_dEQpUKHAbj9sftX4/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNDUy/MTc1LTE2NTQ1MDMz/NTgtNjIzMi5qcGVn.jpeg",
+     "thumb": "covers/thumbs/23452175-d2.jpg",
+     "w": 597,
+     "h": 600,
+     "kind": "other",
+     "score": 0.148,
+     "crop": [
+      0.45,
+      0.45,
+      0.2109
+     ]
+    },
+    {
+     "key": "d3",
+     "uri": "https://i.discogs.com/Ok3YL60Guh205GAvb7ac0VtVNRPjpM195y8zJgwNT1g/rs:fit/g:sm/q:90/h:600/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNDUy/MTc1LTE2NTQ1MDMz/NTUtOTE5MS5qcGVn.jpeg",
+     "thumb": "covers/thumbs/23452175-d3.jpg",
+     "w": 450,
+     "h": 600,
+     "kind": "other",
+     "score": 0.051,
+     "crop": [
+      0.45,
+      0.65,
+      0.4388
+     ]
+    },
+    {
+     "key": "d4",
+     "uri": "https://i.discogs.com/vcknDp6QEuH_Br8b-JJIMo-45sZtH0vJCvjM773O8gg/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNDUy/MTc1LTE2NTQ1MDMz/NTgtMjQ2MS5qcGVn.jpeg",
+     "thumb": "covers/thumbs/23452175-d4.jpg",
+     "w": 600,
+     "h": 596,
+     "kind": "other",
+     "score": 0.25,
+     "crop": [
+      0.5,
+      0.3,
+      0.2419
+     ]
+    },
+    {
+     "key": "d5",
+     "uri": "https://i.discogs.com/Upgyq-CM6w7v8XPY21ON2qX118XHWZS06xsSSwrCXbE/rs:fit/g:sm/q:90/h:600/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNDUy/MTc1LTE2NTQ1MDMz/ODYtMTA5MC5qcGVn.jpeg",
+     "thumb": "covers/thumbs/23452175-d5.jpg",
+     "w": 450,
+     "h": 600,
+     "kind": "other",
+     "score": 0.022,
+     "crop": [
+      0.5,
+      0.45,
+      0.3844
+     ]
+    },
+    {
+     "key": "d6",
+     "uri": "https://i.discogs.com/EpQ_KikiWHdTLuUi77JubaIrvzNEHSl4zO-DgbMgQMY/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNDUy/MTc1LTE2NTQ1MDM0/MTUtMTg1NC5qcGVn.jpeg",
+     "thumb": "covers/thumbs/23452175-d6.jpg",
+     "w": 600,
+     "h": 598,
+     "kind": "other",
+     "score": 0.531,
+     "crop": [
+      0.5,
+      0.5,
+      0.1594
+     ]
+    },
+    {
+     "key": "d7",
+     "uri": "https://i.discogs.com/8V6tat9w-XkT6XltRdBbkb_lYBXVm-FLHhd9y6RSBQk/rs:fit/g:sm/q:90/h:600/w:564/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNDUy/MTc1LTE2NTQ1MDMz/ODctMTc5NC5qcGVn.jpeg",
+     "thumb": "covers/thumbs/23452175-d7.jpg",
+     "w": 564,
+     "h": 600,
+     "kind": "label",
+     "score": 0.556,
+     "crop": [
+      0.5,
+      0.475,
+      0.1577
+     ]
+    },
+    {
+     "key": "d8",
+     "uri": "https://i.discogs.com/taG01Spjuc9V6ZND2lrMlDkX9m5vf8cG9KJKbvb9drM/rs:fit/g:sm/q:90/h:600/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNDUy/MTc1LTE2NTQ1MDMz/ODYtMjIyNi5qcGVn.jpeg",
+     "thumb": "covers/thumbs/23452175-d8.jpg",
+     "w": 450,
+     "h": 600,
+     "kind": "other",
+     "score": 0.304,
+     "crop": [
+      0.5,
+      0.625,
+      0.4031
+     ]
+    },
+    {
+     "key": "d9",
+     "uri": "https://i.discogs.com/KtpwtkPrOdxpKH58ITMbe7tfVSq02VFSKPAhln-LCbA/rs:fit/g:sm/q:90/h:600/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNDUy/MTc1LTE2NTQ1MDMz/ODUtOTY4MC5qcGVn.jpeg",
+     "thumb": "covers/thumbs/23452175-d9.jpg",
+     "w": 450,
+     "h": 600,
+     "kind": "other",
+     "score": 0.318,
+     "crop": [
+      0.5,
+      0.6,
+      0.3656
+     ]
+    }
+   ],
+   "photoVersion": 2,
+   "disc": null,
+   "discB": null,
+   "labelA": {
+    "key": "d7",
+    "src": "covers/23452175-labelA.jpg",
+    "w": 564,
+    "h": 600,
+    "crop": [
+     0.5,
+     0.475,
+     0.1577
+    ],
+    "auto": true
+   },
+   "labelB": null
+  },
   {
    "id": 15483049,
    "artist": "Phoebe Bridgers",
